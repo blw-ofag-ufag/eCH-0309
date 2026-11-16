@@ -136,21 +136,21 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Animal keeper"@en,
             "Détenteur d'animaux"@fr,
             "Detentore di animali"@it ;
-        # Not an Objektkatalog row: the catalogue's «örtliche Einheit» block
-        # refers to eCH-0261 for every attribute. See also issue #12.
+
         :animalTracingTerm "LocalUnitOwnResponse.mainUid" ;
         :echTerm "eCH-0108:localUnitMasterDataType/mainUid" ;
-        sh:description "Zuordnung der örtlichen Einheit zum Tierhaltenden. Nach eCH-0108, Kapitel 1.5, ist eine örtliche Einheit immer einer rechtlichen Einheit (bzw. einem Unternehmen) zugeordnet; die Stammdaten der örtlichen Einheit führen dafür das optionale Merkmal «mainUid» mit der UID der rechtlichen Haupteinheit. Da der Tierhaltende nur eine Sonderform der rechtlichen Einheit ist, ist diese Zuordnung nicht zwingend."@de,
-            "Assignment of the local unit to the animal keeper. According to eCH-0108, chapter 1.5, a local unit is always assigned to a legal unit (or enterprise); the master data of the local unit carries the optional attribute «mainUid» holding the UID of the main legal unit. Because the animal keeper is only a special form of the legal unit, this assignment is not mandatory."@en,
-            "Rattachement de l'unité locale au détenteur d'animaux. Selon l'eCH-0108, chapitre 1.5, une unité locale est toujours rattachée à une unité juridique (ou entreprise) ; les données de base de l'unité locale comportent à cet effet l'attribut facultatif «mainUid» contenant l'IDE de l'unité juridique principale. Le détenteur d'animaux n'étant qu'une forme particulière de l'unité juridique, ce rattachement n'est pas obligatoire."@fr,
-            "Assegnazione dell'unità locale al detentore di animali. Secondo l'eCH-0108, capitolo 1.5, un'unità locale è sempre assegnata a un'unità giuridica (o impresa); i dati di base dell'unità locale riportano a tal fine l'attributo facoltativo «mainUid» con l'IDI dell'unità giuridica principale. Poiché il detentore di animali è soltanto una forma particolare dell'unità giuridica, questa assegnazione non è obbligatoria."@it ;
+        sh:description "Zuordnung der örtlichen Einheit zum Tierhaltenden. Nach eCH-0108, Kapitel 1.5, ist eine örtliche Einheit immer einer rechtlichen Einheit (bzw. einem Unternehmen) zugeordnet; die örtliche Einheit führt dafür den Fremdschlüssel «mainUid» mit der UID der rechtlichen Haupteinheit."@de,
+            "Assignment of the local unit to the animal keeper. According to eCH-0108, chapter 1.5, a local unit is always assigned to a legal unit (or enterprise); the local unit carries the foreign key «mainUid» holding the UID of the main legal unit."@en,
+            "Rattachement de l'unité locale au détenteur d'animaux. Selon l'eCH-0108, chapitre 1.5, une unité locale est toujours rattachée à une unité juridique (ou entreprise) ; l'unité locale comporte à cet effet la clé étrangère «mainUid» contenant l'IDE de l'unité juridique principale."@fr,
+            "Assegnazione dell'unità locale al detentore di animali. Secondo l'eCH-0108, capitolo 1.5, un'unità locale è sempre assegnata a un'unità giuridica (o impresa); l'unità locale riporta a tal fine la chiave esterna «mainUid» con l'IDI dell'unità giuridica principale."@it ;
         sh:path :animalKeeper ;
         sh:class :AnimalKeeper ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
-        sh:message "Eine örtliche Einheit ist höchstens einem Tierhaltenden zugeordnet."@de,
-            "A local unit is assigned to at most one animal keeper."@en,
-            "Une unité locale est rattachée à au plus un détenteur d'animaux."@fr,
-            "Un'unità locale è assegnata al massimo a un detentore di animali."@it ;
+        sh:message "Eine örtliche Einheit ist genau einem Tierhaltenden zugeordnet."@de,
+            "A local unit is assigned to exactly one animal keeper."@en,
+            "Une unité locale est rattachée à exactement un détenteur d'animaux."@fr,
+            "Un'unità locale è assegnata esattamente a un detentore di animali."@it ;
     ] ;
     # The health status of a local unit, as AnimalTracing holds it: one field
     # per disease on the local unit itself. The values are the enum members;
