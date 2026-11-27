@@ -20,6 +20,7 @@
 @prefix localunit:     <https://agriculture.ld.admin.ch/eCH-0309/1/localunit/> .
 @prefix animal:        <https://agriculture.ld.admin.ch/eCH-0309/1/animal/> .
 @prefix notification:  <https://agriculture.ld.admin.ch/eCH-0309/1/notification/> .
+@prefix stay:          <https://agriculture.ld.admin.ch/eCH-0309/1/stay/> .
 @prefix legalunit:     <https://agriculture.ld.admin.ch/eCH-0309/1/legalunit/> .
 @prefix genus:         <https://agriculture.ld.admin.ch/eCH-0309/1/genus/> .
 @prefix animalhistorystate: <https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/> .
@@ -27,6 +28,7 @@
 @prefix equidnotificationstate: <https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/> .
 @prefix equidtypeofusage: <https://agriculture.ld.admin.ch/eCH-0309/1/equidtypeofusage/> .
 @prefix equidwithersclass: <https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/> .
+@prefix equidspecies: <https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/> .
 
 # A keeper with two holdings. The keeper satisfies the sh:sparql constraint on
 # :AnimalKeeper only because at least one local unit points back at it.
@@ -59,7 +61,8 @@ animal:3 a :Ruminant ;
     :lsdVaccinationState "Vaccinated" ;
     :lsdVaccinationDate "2026-02-15"^^xsd:date ;
     :mother animal:1 ;
-    :father animal:2 .
+    :father animal:2 ;
+    :currentLocalUnit localunit:2 .
 
 # The equid's owner is a plain legal unit: chapter 3.1.1 makes the owner, not
 # the keeper, responsible for reporting equids.
@@ -71,6 +74,11 @@ animal:4 a :Equid ;
     :notificationState equidnotificationstate:Ok ;
     :typeOfEquidUsage equidtypeofusage:FarmAnimal ;
     :withersClass equidwithersclass:GreaterThan148cm ;
+    :species equidspecies:Horse ;
+    :placeOfBirth "Bütschelegg" ;
+    :name "Gaia du Marais" ;
+    :breed "Akhal_Teke_Partbred" ;
+    :microchipNumber "250259806201493" ;
     :owner legalunit:1 .
 
 # Two load-bearing assertions. :owner requires sh:class eCH-0261:LegalUnit, but
@@ -86,6 +94,7 @@ animal:5 a :Equid ;
     :notificationState equidnotificationstate:Ok ;
     :typeOfEquidUsage equidtypeofusage:FarmAnimal ;
     :withersClass equidwithersclass:GreaterThan148cm ;
+    :species equidspecies:Mule ;
     :owner animalkeeper:1 ;
     :mother animal:4 .
 
@@ -108,3 +117,23 @@ notification:2 a :GroupNotification ;
     :eventDate "2026-03-01"^^xsd:date ;
     :notificationDate "2026-03-02"^^xsd:date ;
     :localUnit localunit:1 .
+
+# The history of animal:3 that notification:1 produces: a closed stay on
+# localunit:1 and the ongoing stay on localunit:2. stay:3 is an equid's stay
+# abroad, which has no local unit.
+stay:1 a :Stay ;
+    :animal animal:3 ;
+    :localUnit localunit:1 ;
+    :dateOfArrival "2025-04-12"^^xsd:date ;
+    :dateOfLeaving "2026-03-01"^^xsd:date .
+
+stay:2 a :Stay ;
+    :animal animal:3 ;
+    :localUnit localunit:2 ;
+    :dateOfArrival "2026-03-01"^^xsd:date .
+
+stay:3 a :Stay ;
+    :animal animal:4 ;
+    :dateOfArrival "2024-06-01"^^xsd:date ;
+    :dateOfLeaving "2024-09-15"^^xsd:date ;
+    :abroad true .

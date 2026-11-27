@@ -28,6 +28,8 @@ eCH-0261:LocalUnit a owl:Class .
 
 :GroupNotification a owl:Class .
 
+:Stay a owl:Class .
+
 # ==============================================================================
 # OBJECT PROPERTIES
 # ==============================================================================
@@ -41,6 +43,8 @@ eCH-0261:LocalUnit a owl:Class .
 :animal a owl:ObjectProperty .
 
 :mother a owl:ObjectProperty .
+
+:currentLocalUnit a owl:ObjectProperty .
 
 :father a owl:ObjectProperty .
 
@@ -61,6 +65,8 @@ eCH-0261:LocalUnit a owl:Class .
 :notificationState a owl:ObjectProperty .
 
 :typeOfEquidUsage a owl:ObjectProperty .
+
+:species a owl:ObjectProperty .
 
 :notificationType a owl:ObjectProperty .
 
@@ -85,6 +91,20 @@ eCH-0261:LocalUnit a owl:Class .
 :dateOfDeath a owl:DatatypeProperty .
 
 :castrated a owl:DatatypeProperty .
+
+:name a owl:DatatypeProperty .
+
+:breed a owl:DatatypeProperty .
+
+:microchipNumber a owl:DatatypeProperty .
+
+:placeOfBirth a owl:DatatypeProperty .
+
+:dateOfArrival a owl:DatatypeProperty .
+
+:dateOfLeaving a owl:DatatypeProperty .
+
+:abroad a owl:DatatypeProperty .
 
 :groupInformation a owl:DatatypeProperty .
 

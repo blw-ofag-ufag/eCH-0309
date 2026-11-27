@@ -51,6 +51,7 @@ NOT_ADOPTED = {
     },
     "EnumAnimalTypeOfUse": {"NotDefined": "nicht in Tabelle 3 aufgeführt"},
     "EquidTypeOfUsage": {"Undefined": "nicht in Tabelle 3 aufgeführt"},
+    "EquidSpecies": {"Undefined": "Platzhalter der Schnittstelle, keine Equidenart"},
 }
 
 @pytest.fixture(scope="module")

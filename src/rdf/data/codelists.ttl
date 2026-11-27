@@ -41,6 +41,7 @@
 @prefix animalhistorystate:     <https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/> .
 @prefix equidnotificationstate: <https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/> .
 @prefix equidwithersclass:      <https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/> .
+@prefix equidspecies:           <https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/> .
 @prefix notificationtype:       <https://agriculture.ld.admin.ch/eCH-0309/1/notificationtype/> .
 
 @prefix schema:                 <http://schema.org/> .
@@ -415,6 +416,75 @@ equidwithersclass:GreaterThan148cm a schema:CategoryCode ;
         "Equids with a height at the withers of more than 148 cm"@en,
         "Équidés d'une hauteur au garrot supérieure à 148 cm"@fr,
         "Equidi con un'altezza al garrese superiore a 148 cm"@it .
+
+
+# ------------------------------------------------------------------------------
+# Equidenart -- openAPI EquidSpecies
+# No Wertebereich table in the Hilfsmittel. The openAPI value Undefined is not
+# adopted (see tests/test_code_lists.py).
+# ------------------------------------------------------------------------------
+
+codelist:EquidSpecies a schema:CategoryCodeSet ;
+    schema:name "Equidenart"@de,
+        "Equid species"@en,
+        "Espèce d'équidé"@fr,
+        "Specie di equide"@it ;
+    schema:description "Einteilung der Equiden in Pferd, Esel und die beiden Kreuzungen Maultier und Maulesel."@de,
+        "Classification of equids into horse, donkey and the two crosses mule and hinny."@en,
+        "Classification des équidés en cheval, âne et les deux croisements mulet et bardot."@fr,
+        "Suddivisione degli equidi in cavallo, asino e i due incroci mulo e bardotto."@it ;
+    schema:hasCategoryCode equidspecies:Horse,
+        equidspecies:Donkey,
+        equidspecies:Mule,
+        equidspecies:Hinny .
+
+equidspecies:Horse a schema:CategoryCode ;
+    schema:inCodeSet codelist:EquidSpecies ;
+    schema:codeValue "Horse" ;
+    schema:name "Pferd"@de,
+        "Horse"@en,
+        "Cheval"@fr,
+        "Cavallo"@it ;
+    schema:description "Hauspferd (Equus caballus)"@de,
+        "Domestic horse (Equus caballus)"@en,
+        "Cheval domestique (Equus caballus)"@fr,
+        "Cavallo domestico (Equus caballus)"@it .
+
+equidspecies:Donkey a schema:CategoryCode ;
+    schema:inCodeSet codelist:EquidSpecies ;
+    schema:codeValue "Donkey" ;
+    schema:name "Esel"@de,
+        "Donkey"@en,
+        "Âne"@fr,
+        "Asino"@it ;
+    schema:description "Hausesel (Equus asinus)"@de,
+        "Domestic donkey (Equus asinus)"@en,
+        "Âne domestique (Equus asinus)"@fr,
+        "Asino domestico (Equus asinus)"@it .
+
+equidspecies:Mule a schema:CategoryCode ;
+    schema:inCodeSet codelist:EquidSpecies ;
+    schema:codeValue "Mule" ;
+    schema:name "Maultier"@de,
+        "Mule"@en,
+        "Mulet"@fr,
+        "Mulo"@it ;
+    schema:description "Kreuzung aus Eselhengst und Pferdestute"@de,
+        "Cross between a male donkey and a female horse"@en,
+        "Croisement d'un âne et d'une jument"@fr,
+        "Incrocio tra un asino e una cavalla"@it .
+
+equidspecies:Hinny a schema:CategoryCode ;
+    schema:inCodeSet codelist:EquidSpecies ;
+    schema:codeValue "Hinny" ;
+    schema:name "Maulesel"@de,
+        "Hinny"@en,
+        "Bardot"@fr,
+        "Bardotto"@it ;
+    schema:description "Kreuzung aus Pferdehengst und Eselstute"@de,
+        "Cross between a male horse and a female donkey"@en,
+        "Croisement d'un étalon et d'une ânesse"@fr,
+        "Incrocio tra uno stallone e un'asina"@it .
 
 
 # ------------------------------------------------------------------------------

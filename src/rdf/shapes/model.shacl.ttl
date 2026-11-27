@@ -288,6 +288,36 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         sh:path :castrated ;
         sh:datatype xsd:boolean ;
         sh:maxCount 1 ;
+    ],
+    [
+        sh:order 8 ;
+        sh:name "Name"@de,
+            "Name"@en,
+            "Nom"@fr,
+            "Nome"@it ;
+        :animalTracingTerm "CattleDetailV1Response.name", "EquidDetailsV1EquidResponse.name" ;
+        sh:description "Name des Tiers"@de,
+            "Name of the animal"@en,
+            "Nom de l'animal"@fr,
+            "Nome dell'animale"@it ;
+        sh:path :name ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 9 ;
+        sh:name "Rasse"@de,
+            "Breed"@en,
+            "Race"@fr,
+            "Razza"@it ;
+        :animalTracingTerm "CattleDetailV1Response.breed", "SheepDetailV1Response.breed", "GoatDetailV1Response.breed", "EquidDetailsV1EquidResponse.breed" ;
+        sh:description "Rasse des Tiers. Die TVD führt für jede Nutztierart einen eigenen Wertebereich mit mehreren Dutzend bis rund 200 Rassen. Diese Werte sind in diesem Hilfsmittel nicht aufgeführt; massgebend sind die Wertebereiche der TVD."@de,
+            "Breed of the animal. The TVD keeps a code list of its own for each livestock species, with several dozen to around 200 breeds. These values are not listed in this document; the TVD code lists are authoritative."@en,
+            "Race de l'animal. La BDTA tient pour chaque espèce d'animal de rente un domaine de valeurs propre comptant de plusieurs dizaines à environ 200 races. Ces valeurs ne sont pas énumérées dans le présent document ; les domaines de valeurs de la BDTA font foi."@fr,
+            "Razza dell'animale. La BDTA tiene per ogni specie di animale da reddito un dominio di valori proprio con da alcune decine a circa 200 razze. Questi valori non sono elencati nel presente documento; fanno fede i domini di valori della BDTA."@it ;
+        sh:path :breed ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
     ] ;
     sh:property [
         sh:order 1 ;
@@ -303,6 +333,25 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "An individual animal has at most one mother animal."@en,
             "Un animal individuel a au plus une mère."@fr,
             "Un animale singolo ha al massimo una madre."@it ;
+    ],
+    [
+        sh:order 2 ;
+        sh:name "Aktueller Standort"@de,
+            "Current location"@en,
+            "Emplacement actuel"@fr,
+            "Ubicazione attuale"@it ;
+        :animalTracingTerm "CattleDetailV1LocationResponse.currentLocalUnitLocalId", "SheepDetailV1LocationResponse.currentLocalUnitLocalId", "GoatDetailV1LocationResponse.currentLocalUnitLocalId", "EquidOwnershipListV1EquidResponse.currentFarm" ;
+        sh:description "Örtliche Einheit, auf der sich das Tier zurzeit befindet"@de,
+            "Local unit on which the animal is currently located"@en,
+            "Unité locale sur laquelle l'animal se trouve actuellement"@fr,
+            "Unità locale sulla quale l'animale si trova attualmente"@it ;
+        sh:path :currentLocalUnit ;
+        sh:class eCH-0261:LocalUnit ;
+        sh:maxCount 1 ;
+        sh:message "Ein Einzeltier befindet sich zurzeit auf höchstens einer örtlichen Einheit."@de,
+            "An individual animal is currently located on at most one local unit."@en,
+            "Un animal individuel se trouve actuellement sur au plus une unité locale."@fr,
+            "Un animale singolo si trova attualmente al massimo su un'unità locale."@it ;
     ] ;
     sh:sparql [
         a sh:SPARQLConstraint ;
@@ -566,6 +615,54 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             ]
         ] ;
         sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 7 ;
+        sh:name "Equidenart"@de,
+            "Equid species"@en,
+            "Espèce d'équidé"@fr,
+            "Specie di equide"@it ;
+        :animalTracingTerm "EquidSpecies" ;
+        sh:path :species ;
+        sh:class schema:CategoryCode ;
+        sh:node [
+            sh:property [
+                sh:path schema:inCodeSet ;
+                sh:hasValue codelist:EquidSpecies ;
+            ]
+        ] ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 8 ;
+        sh:name "Mikrochipnummer"@de,
+            "Microchip number"@en,
+            "Numéro de puce électronique"@fr,
+            "Numero del microchip"@it ;
+        :animalTracingTerm "EquidDetailsV1EquidResponse.microchipNumber" ;
+        sh:description "Nummer des implantierten Mikrochips, über den der Equide zusätzlich zur UELN identifiziert werden kann"@de,
+            "Number of the implanted microchip, through which the equid can be identified in addition to the UELN"@en,
+            "Numéro de la puce électronique implantée, qui permet d'identifier l'équidé en plus de l'UELN"@fr,
+            "Numero del microchip impiantato, tramite il quale l'equide può essere identificato oltre che con l'UELN"@it ;
+        sh:path :microchipNumber ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 9 ;
+        sh:name "Geburtsort"@de,
+            "Place of birth"@en,
+            "Lieu de naissance"@fr,
+            "Luogo di nascita"@it ;
+        :animalTracingTerm "EquidDetailsV1EquidResponse.placeOfBirth" ;
+        sh:description "Ort, an dem der Equide geboren wurde, als Freitext (z.B. ein Orts- oder Flurname). Bei Wiederkäuern ergibt sich der Geburtsort aus der örtlichen Einheit der Geburtsmeldung."@de,
+            "Place where the equid was born, as free text (e.g. the name of a locality or field). For ruminants, the place of birth follows from the local unit of the birth notification."@en,
+            "Lieu où l'équidé est né, sous forme de texte libre (p. ex. le nom d'une localité ou d'un lieu-dit). Pour les ruminants, le lieu de naissance découle de l'unité locale de la notification de naissance."@fr,
+            "Luogo in cui è nato l'equide, come testo libero (p. es. il nome di una località o di un toponimo). Per i ruminanti, il luogo di nascita risulta dall'unità locale della notifica di nascita."@it ;
+        sh:path :placeOfBirth ;
+        sh:datatype xsd:string ;
         sh:maxCount 1 ;
     ] ;
     sh:property [
@@ -958,4 +1055,102 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "A group notification states at most one local unit as its origin."@en,
             "Une notification de groupe indique au plus une unité locale comme provenance."@fr,
             "Una notifica di gruppo indica al massimo un'unità locale come provenienza."@it ;
+    ] .
+
+:Stay a sh:NodeShape, rdfs:Class ;
+    rdfs:label "Aufenthalt"@de,
+        "Stay"@en,
+        "Séjour"@fr,
+        "Soggiorno"@it ;
+    rdfs:comment "Der Zeitraum, während dem sich ein Einzeltier auf einer örtlichen Einheit befindet. Die TVD leitet die Aufenthalte aus den Zugangs- und Abgangsmeldungen ab. Aneinandergereiht ergeben sie den Verlauf eines Tiers, wie er etwa für die Rückverfolgung im Seuchenfall benötigt wird. Ein Aufenthalt ohne Abgangsdatum dauert noch an. Bei Equiden kann ein Aufenthalt im Ausland liegen; dann ist keine örtliche Einheit angegeben."@de,
+        "The period during which an individual animal is located on a local unit. The TVD derives stays from arrival and departure notifications. Taken in sequence, they form an animal's history, as needed for instance to trace animals in the event of a disease outbreak. A stay without a date of departure is still ongoing. For equids, a stay may be abroad; in that case no local unit is given."@en,
+        "La période pendant laquelle un animal individuel se trouve sur une unité locale. La BDTA déduit les séjours des notifications d'entrée et de sortie. Mis bout à bout, ils forment l'historique d'un animal, tel qu'il est nécessaire par exemple pour la traçabilité en cas d'épizootie. Un séjour sans date de sortie est encore en cours. Pour les équidés, un séjour peut avoir lieu à l'étranger ; aucune unité locale n'est alors indiquée."@fr,
+        "Il periodo durante il quale un animale singolo si trova su un'unità locale. La BDTA deduce i soggiorni dalle notifiche di entrata e di uscita. Messi in sequenza, formano lo storico di un animale, come è necessario ad esempio per la tracciabilità in caso di epizoozia. Un soggiorno senza data di uscita è ancora in corso. Per gli equidi un soggiorno può trovarsi all'estero; in tal caso non è indicata alcuna unità locale."@it ;
+    :animalTracingTerm "CattleDetailV1StaysResponse", "SheepDetailV1StaysResponse", "GoatDetailV1StaysResponse", "EquidDetailsV1FarmHistoryResponse" ;
+    sh:order 9 ;
+    sh:targetClass :Stay ;
+    sh:property
+    [
+        sh:order 3 ;
+        sh:name "Zugangsdatum"@de,
+            "Date of arrival"@en,
+            "Date d'entrée"@fr,
+            "Data di entrata"@it ;
+        :animalTracingTerm "CattleDetailV1StaysResponse.arrival", "EquidDetailsV1FarmHistoryResponse.dateOfArrival" ;
+        sh:description "Datum, an dem das Tier auf die örtliche Einheit gekommen ist"@de,
+            "Date on which the animal arrived on the local unit"@en,
+            "Date à laquelle l'animal est arrivé sur l'unité locale"@fr,
+            "Data in cui l'animale è arrivato sull'unità locale"@it ;
+        sh:path :dateOfArrival ;
+        sh:datatype xsd:date ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 4 ;
+        sh:name "Abgangsdatum"@de,
+            "Date of departure"@en,
+            "Date de sortie"@fr,
+            "Data di uscita"@it ;
+        :animalTracingTerm "CattleDetailV1StaysResponse.leaving", "EquidDetailsV1FarmHistoryResponse.dateOfLeaving" ;
+        sh:description "Datum, an dem das Tier die örtliche Einheit verlassen hat. Fehlt es, hält sich das Tier noch dort auf."@de,
+            "Date on which the animal left the local unit. If it is missing, the animal is still there."@en,
+            "Date à laquelle l'animal a quitté l'unité locale. Si elle manque, l'animal s'y trouve encore."@fr,
+            "Data in cui l'animale ha lasciato l'unità locale. Se manca, l'animale vi si trova ancora."@it ;
+        sh:path :dateOfLeaving ;
+        sh:datatype xsd:date ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 5 ;
+        sh:name "Im Ausland"@de,
+            "Abroad"@en,
+            "À l'étranger"@fr,
+            "All'estero"@it ;
+        :animalTracingTerm "EquidDetailsV1FarmHistoryResponse.isAbroad" ;
+        sh:description "Nur für Equiden: gibt an, ob sich der Equide während des Aufenthalts im Ausland befand"@de,
+            "Only for equids: states whether the equid was abroad during the stay"@en,
+            "Uniquement pour les équidés : indique si l'équidé se trouvait à l'étranger pendant le séjour"@fr,
+            "Solo per gli equidi: indica se l'equide si trovava all'estero durante il soggiorno"@it ;
+        sh:path :abroad ;
+        sh:datatype xsd:boolean ;
+        sh:maxCount 1 ;
+    ] ;
+    sh:property [
+        sh:order 1 ;
+        sh:name "Einzeltier"@de,
+            "Individual animal"@en,
+            "Animal individuel"@fr,
+            "Animale singolo"@it ;
+        sh:description "Einzeltier, das sich auf der örtlichen Einheit aufhält"@de,
+            "Individual animal that stays on the local unit"@en,
+            "Animal individuel qui séjourne sur l'unité locale"@fr,
+            "Animale singolo che soggiorna sull'unità locale"@it ;
+        sh:path :animal ;
+        sh:class :Animal ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Ein Aufenthalt bezieht sich auf genau ein Einzeltier."@de,
+            "A stay refers to exactly one individual animal."@en,
+            "Un séjour se rapporte à exactement un animal individuel."@fr,
+            "Un soggiorno si riferisce a esattamente un animale singolo."@it ;
+    ],
+    [
+        sh:order 2 ;
+        sh:name "Örtliche Einheit"@de,
+            "Local unit"@en,
+            "Unité locale"@fr,
+            "Unità locale"@it ;
+        :animalTracingTerm "CattleDetailV1StaysResponse.stayLocalUnit", "EquidDetailsV1FarmHistoryResponse.localId" ;
+        sh:description "Örtliche Einheit, auf der sich das Tier aufhält. Fehlt bei einem Aufenthalt im Ausland."@de,
+            "Local unit on which the animal stays. Missing for a stay abroad."@en,
+            "Unité locale sur laquelle l'animal séjourne. Manque pour un séjour à l'étranger."@fr,
+            "Unità locale sulla quale l'animale soggiorna. Manca per un soggiorno all'estero."@it ;
+        sh:path :localUnit ;
+        sh:class eCH-0261:LocalUnit ;
+        sh:maxCount 1 ;
+        sh:message "Ein Aufenthalt bezieht sich auf höchstens eine örtliche Einheit."@de,
+            "A stay refers to at most one local unit."@en,
+            "Un séjour se rapporte à au plus une unité locale."@fr,
+            "Un soggiorno si riferisce al massimo a un'unità locale."@it ;
     ] .

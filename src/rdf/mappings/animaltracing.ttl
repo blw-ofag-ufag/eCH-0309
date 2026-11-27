@@ -1,7 +1,7 @@
 # ==============================================================================
 # CODE LIST VALUES IN THE TVD INTERFACE
 #
-# Seven code lists take their codes from an enum of the TVD AnimalTracing
+# Eight code lists take their codes from an enum of the TVD AnimalTracing
 # openAPI; the property shapes of model.shacl.ttl name that enum with
 # :animalTracingTerm, and the code of a value is the enum member.
 #
