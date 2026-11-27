@@ -82,17 +82,17 @@ references:
   issued: 2023-12
   URL: https://www.ech.ch/de/ech/ech-0108/6.0.0
 
-- id: eCH-0261:1.0.0
-  citation-label: eCH-0261 1.0.0
+- id: eCH-0261:1.1.0
+  citation-label: eCH-0261 1.1.0
   type: report
   author:
   - literal: eCH-Fachgruppe AgriFood
   title: "eCH-0261 Datenstandard Agrardaten – Betriebs- und Unternehmensstammdaten"
   genre: eCH-Standard
-  version: 1.0.0
+  version: 1.1.0
   publisher: Verein eCH
-  issued: 2024-02
-  URL: https://www.ech.ch/de/ech/ech-0261/1.0.0
+  issued: 2026-10
+  URL: https://www.ech.ch/de/ech/ech-0261/1.1.0
 
 # --- W3C recommendations -------------------------------------------------------
 
