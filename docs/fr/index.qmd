@@ -4,6 +4,15 @@ abstract: Le présent document décrit sémantiquement les données de la banque
 date: today
 date-format: long
 lang: fr
+# Quarto's French translation names tables "Table"; references inside a sentence are lowercase in French
+language:
+  crossref-tbl-title: "Tableau"
+  crossref-lot-title: "Liste des tableaux"
+  crossref-lof-title: "Liste des figures"
+crossref:
+  fig-prefix: figure
+  tbl-prefix: tableau
+  sec-prefix: section
 ---
 
 # Remarque {#sec-note .unnumbered}
@@ -54,7 +63,7 @@ Le modèle de données décrit les données de la BDTA au niveau sémantique, c'
 
 ![Diagramme UML du modèle de données eCH-0309.](../assets/img/uml.png){#fig-uml width="100%" .lightbox}
 
-La @fig-uml présente les classes du modèle de données et leurs relations. Chaque rectangle représente une classe. Les classes contiennent une sélection d'attributs avec le nombre minimal et maximal de valeurs: `[1..1]` signifie exactement une valeur, `[0..1]` au plus une. Les flèches décrivent les relations entre deux classes. Une flèche mène de la classe qui possède la relation à la classe vers laquelle le renvoi est fait. Elle porte le nom de la relation tel qu'il est utilisé dans les tableaux consacrés aux différentes classes et dans les données. Le nombre s'applique dans le sens de la flèche: `:animal [1..1]` signifie qu'une notification d'animal individuel se rapporte à exactement un animal individuel. Aucun nombre n'est indiqué pour le sens inverse; le plus souvent, il peut y en avoir un nombre quelconque, ainsi un nombre quelconque de notifications peut se rapporter à un animal individuel. Lorsque le nombre dépend de l'espèce d'animal de rente, le diagramme montre le cas général; les règles exactes figurent dans les sections consacrées aux différentes classes. Plusieurs relations entre les mêmes classes sont représentées par une seule flèche. La ligne munie d'un triangle relie une classe à sa classe supérieure, vers laquelle le triangle pointe: un ruminant et un équidé sont chacun un animal individuel et possèdent, outre les attributs représentés, tous les attributs de l'animal individuel. Les attributs sont décrits dans les sections consacrées aux différentes classes, les valeurs admises des domaines de valeurs au @sec-code-lists.
+La @fig-uml présente les classes du modèle de données et leurs relations. Chaque rectangle représente une classe. Les classes contiennent une sélection d'attributs avec le nombre minimal et maximal de valeurs: `[1..1]` signifie exactement une valeur, `[0..1]` au plus une. Les flèches décrivent les relations entre deux classes. Une flèche mène de la classe qui possède la relation à la classe vers laquelle le renvoi est fait. Elle porte le nom de la relation tel qu'il est utilisé dans les tableaux consacrés aux différentes classes et dans les données. Le nombre s'applique dans le sens de la flèche: `:animal [1..1]` signifie qu'une notification d'animal individuel se rapporte à exactement un animal individuel. Aucun nombre n'est indiqué pour le sens inverse; le plus souvent, il peut y en avoir un nombre quelconque, ainsi un nombre quelconque de notifications peut se rapporter à un animal individuel. Lorsque le nombre dépend de l'espèce d'animal de rente, le diagramme montre le cas général; les règles exactes figurent dans les sections consacrées aux différentes classes. Plusieurs relations entre les mêmes classes sont représentées par une seule flèche. La ligne munie d'un triangle relie une classe à sa classe supérieure, vers laquelle le triangle pointe: un ruminant et un équidé sont chacun un animal individuel et possèdent, outre les attributs représentés, tous les attributs de l'animal individuel. Les attributs sont décrits dans les sections consacrées aux différentes classes, les valeurs admises des domaines de valeurs à la @sec-code-lists.
 
 {{< include entities.md >}}
 
