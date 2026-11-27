@@ -30,8 +30,7 @@
 @prefix equidwithersclass: <https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/> .
 @prefix equidspecies: <https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/> .
 
-# A keeper with two holdings. The keeper satisfies the sh:sparql constraint on
-# :AnimalKeeper only because at least one local unit points back at it.
+# A keeper with two holdings.
 animalkeeper:1 a :AnimalKeeper .
 
 localunit:1 a eCH-0261:LocalUnit ;
