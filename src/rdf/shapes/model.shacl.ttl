@@ -707,10 +707,10 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         "Individual animal notification"@en,
         "Notification d'animal individuel"@fr,
         "Notifica di animale singolo"@it ;
-    rdfs:comment "Ein Ereignis, das ein Einzeltier betrifft. Als Ereignisse gelten Bewegungsmeldungen, Meldungen von Grunddaten, Änderungen einzelner Attribute der Grunddaten sowie finale Meldungen. Eine Meldung bezieht sich immer auf die örtliche Einheit, auf welcher das Ereignis stattgefunden hat, und kann zusätzlich die örtliche Einheit der Herkunft angeben. Die Ereignisse werden durch die berechtigten Personen gemeldet mit Angabe der Tierhaltung, auf die sich die Meldung bezieht; bei Equiden werden sie durch die berechtigten Personen des verantwortlichen Equideneigentümers gemeldet."@de,
-        "An event concerning an individual animal. Events comprise movement notifications, notifications of basic data, changes to individual attributes of the basic data as well as final notifications. A notification always refers to the local unit at which the event took place and may in addition state the local unit of origin. Events are reported by the authorised persons, stating the animal holding to which the notification refers; for equids they are reported by the authorised persons of the responsible equid owner."@en,
-        "Un événement concernant un animal individuel. Sont considérées comme événements les notifications de mouvement, les notifications de données de base, les modifications d'attributs individuels des données de base ainsi que les notifications finales. Une notification se rapporte toujours à l'unité locale où l'événement a eu lieu et peut en outre indiquer l'unité locale de provenance. Les événements sont annoncés par les personnes autorisées, avec indication de l'unité d'élevage à laquelle la notification se rapporte ; pour les équidés, ils sont annoncés par les personnes autorisées du propriétaire d'équidés responsable."@fr,
-        "Un evento che riguarda un animale singolo. Sono considerati eventi le notifiche di movimento, le notifiche di dati di base, le modifiche di singoli attributi dei dati di base nonché le notifiche finali. Una notifica si riferisce sempre all'unità locale in cui si è verificato l'evento e può inoltre indicare l'unità locale di provenienza. Gli eventi sono notificati dalle persone autorizzate, con indicazione della detenzione di animali cui si riferisce la notifica; per gli equidi sono notificati dalle persone autorizzate del proprietario di equidi responsabile."@it ;
+    rdfs:comment "Ein Ereignis, das ein Einzeltier betrifft. Als Ereignisse gelten Bewegungsmeldungen, Meldungen von Grunddaten, Änderungen einzelner Attribute der Grunddaten sowie finale Meldungen. Bei Wiederkäuern bezieht sich eine Meldung immer auf die örtliche Einheit, auf der das Ereignis stattgefunden hat, und kann zusätzlich die örtliche Einheit der Herkunft angeben; gemeldet wird sie durch die berechtigten Personen der Tierhaltung. Bei Equiden liegt die Verantwortung für das Meldewesen beim Eigentümer oder bei der Eigentümerin: Eine Meldung bezieht sich immer auf den verantwortlichen Equideneigentümer, eine örtliche Einheit ist nicht in jedem Fall angegeben."@de,
+        "An event concerning an individual animal. Events comprise movement notifications, notifications of basic data, changes to individual attributes of the basic data as well as final notifications. For ruminants, a notification always refers to the local unit at which the event took place and may in addition state the local unit of origin; it is reported by the authorised persons of the animal holding. For equids, responsibility for reporting lies with the owner: a notification always refers to the responsible equid owner, and a local unit is not given in every case."@en,
+        "Un événement concernant un animal individuel. Sont considérées comme événements les notifications de mouvement, les notifications de données de base, les modifications d'attributs individuels des données de base ainsi que les notifications finales. Pour les ruminants, une notification se rapporte toujours à l'unité locale où l'événement a eu lieu et peut en outre indiquer l'unité locale de provenance ; elle est annoncée par les personnes autorisées de l'unité d'élevage. Pour les équidés, la responsabilité des notifications incombe au propriétaire : une notification se rapporte toujours au propriétaire d'équidés responsable, et une unité locale n'est pas indiquée dans tous les cas."@fr,
+        "Un evento che riguarda un animale singolo. Sono considerati eventi le notifiche di movimento, le notifiche di dati di base, le modifiche di singoli attributi dei dati di base nonché le notifiche finali. Per i ruminanti, una notifica si riferisce sempre all'unità locale in cui si è verificato l'evento e può inoltre indicare l'unità locale di provenienza; è notificata dalle persone autorizzate della detenzione di animali. Per gli equidi, la responsabilità delle notifiche spetta al proprietario: una notifica si riferisce sempre al proprietario di equidi responsabile, e un'unità locale non è indicata in tutti i casi."@it ;
     :animalTracingTerm "CattleDetailV1NotificationResponse", "SheepDetailV1NotificationResponse", "GoatDetailV1NotificationResponse" ;
     sh:order 7 ;
     sh:targetClass :AnimalNotification ;
@@ -818,18 +818,17 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Unité locale"@fr,
             "Unità locale"@it ;
         :animalTracingTerm "CattleDetailV1NotificationResponse.localId" ;
-        sh:description "BUR-Nummer der örtlichen Einheit, auf die sich die Meldung bezieht"@de,
-            "BUR number of the local unit to which the notification refers"@en,
-            "Numéro REE de l'unité locale à laquelle se rapporte la notification"@fr,
-            "Numero RIS dell'unità locale a cui si riferisce la notifica"@it ;
+        sh:description "BUR-Nummer der örtlichen Einheit, auf die sich die Meldung bezieht. Bei Wiederkäuern zwingend, bei Equiden optional."@de,
+            "BUR number of the local unit to which the notification refers. Mandatory for ruminants, optional for equids."@en,
+            "Numéro REE de l'unité locale à laquelle se rapporte la notification. Obligatoire pour les ruminants, facultatif pour les équidés."@fr,
+            "Numero RIS dell'unità locale a cui si riferisce la notifica. Obbligatorio per i ruminanti, facoltativo per gli equidi."@it ;
         sh:path :localUnit ;
         sh:class eCH-0261:LocalUnit ;
-        sh:minCount 1 ;
         sh:maxCount 1 ;
-        sh:message "Eine Meldung Einzeltier bezieht sich auf genau eine örtliche Einheit."@de,
-            "An individual animal notification refers to exactly one local unit."@en,
-            "Une notification d'animal individuel se rapporte à exactement une unité locale."@fr,
-            "Una notifica di animale singolo si riferisce a esattamente un'unità locale."@it ;
+        sh:message "Eine Meldung Einzeltier bezieht sich auf höchstens eine örtliche Einheit."@de,
+            "An individual animal notification refers to at most one local unit."@en,
+            "Une notification d'animal individuel se rapporte à au plus une unité locale."@fr,
+            "Una notifica di animale singolo si riferisce al massimo a un'unità locale."@it ;
     ],
     [
         sh:order 3 ;
@@ -849,6 +848,62 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "An individual animal notification states at most one local unit as its origin."@en,
             "Une notification d'animal individuel indique au plus une unité locale comme provenance."@fr,
             "Una notifica di animale singolo indica al massimo un'unità locale come provenienza."@it ;
+    ],
+    [
+        sh:order 4 ;
+        sh:name "Eigentümer oder Eigentümerin"@de,
+            "Owner"@en,
+            "Propriétaire"@fr,
+            "Proprietario o proprietaria"@it ;
+        sh:description "Equideneigentümer, der für die Meldung verantwortlich ist. Nur für Equiden, bei diesen zwingend."@de,
+            "Equid owner responsible for the notification. Only for equids, for which it is mandatory."@en,
+            "Propriétaire d'équidés responsable de la notification. Uniquement pour les équidés, pour lesquels il est obligatoire."@fr,
+            "Proprietario di equidi responsabile della notifica. Solo per gli equidi, per i quali è obbligatorio."@it ;
+        sh:path :owner ;
+        sh:class eCH-0261:LegalUnit ;
+        sh:maxCount 1 ;
+        sh:message "Eine Meldung Einzeltier bezieht sich auf höchstens einen Equideneigentümer."@de,
+            "An individual animal notification refers to at most one equid owner."@en,
+            "Une notification d'animal individuel se rapporte à au plus un propriétaire d'équidés."@fr,
+            "Una notifica di animale singolo si riferisce al massimo a un proprietario di equidi."@it ;
+    ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:description "Eine Meldung zu einem Wiederkäuer bezieht sich auf genau eine örtliche Einheit und gibt keinen Eigentümer an."@de,
+            "A notification about a ruminant refers to exactly one local unit and states no owner."@en,
+            "Une notification concernant un ruminant se rapporte à exactement une unité locale et n'indique pas de propriétaire."@fr,
+            "Una notifica relativa a un ruminante si riferisce a esattamente un'unità locale e non indica alcun proprietario."@it ;
+        sh:message "Eine Meldung zu einem Wiederkäuer muss eine örtliche Einheit und darf keinen Eigentümer angeben."@de,
+            "A notification about a ruminant must state a local unit and must not state an owner."@en,
+            "Une notification concernant un ruminant doit indiquer une unité locale et ne doit pas indiquer de propriétaire."@fr,
+            "Una notifica relativa a un ruminante deve indicare un'unità locale e non deve indicare alcun proprietario."@it ;
+        sh:prefixes : ;
+        sh:select """
+            SELECT $this
+            WHERE {
+                $this :animal/a :Ruminant .
+                FILTER (NOT EXISTS { $this :localUnit ?localUnit . } || EXISTS { $this :owner ?owner . })
+            }
+        """ ;
+    ],
+    [
+        a sh:SPARQLConstraint ;
+        sh:description "Eine Meldung zu einem Equiden bezieht sich auf genau einen Equideneigentümer."@de,
+            "A notification about an equid refers to exactly one equid owner."@en,
+            "Une notification concernant un équidé se rapporte à exactement un propriétaire d'équidés."@fr,
+            "Una notifica relativa a un equide si riferisce a esattamente un proprietario di equidi."@it ;
+        sh:message "Eine Meldung zu einem Equiden muss den verantwortlichen Equideneigentümer angeben."@de,
+            "A notification about an equid must state the responsible equid owner."@en,
+            "Une notification concernant un équidé doit indiquer le propriétaire d'équidés responsable."@fr,
+            "Una notifica relativa a un equide deve indicare il proprietario di equidi responsabile."@it ;
+        sh:prefixes : ;
+        sh:select """
+            SELECT $this
+            WHERE {
+                $this :animal/a :Equid .
+                FILTER NOT EXISTS { $this :owner ?owner . }
+            }
+        """ ;
     ] .
 
 :GroupNotification a sh:NodeShape, rdfs:Class ;

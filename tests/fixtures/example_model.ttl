@@ -98,8 +98,9 @@ animal:5 a :Equid ;
     :owner animalkeeper:1 ;
     :mother animal:4 .
 
-# A move of animal:3 from localunit:1 to localunit:2, and a group notification
-# for a herd of pigs or poultry on localunit:1.
+# A move of animal:3 from localunit:1 to localunit:2, a location change of the
+# equid animal:4 reported by its owner without a local unit, and a group
+# notification for a herd of pigs or poultry on localunit:1.
 notification:1 a :AnimalNotification ;
     :id "1" ;
     :genus genus:Cattle ;
@@ -109,6 +110,15 @@ notification:1 a :AnimalNotification ;
     :animal animal:3 ;
     :localUnit localunit:2 ;
     :originLocalUnit localunit:1 .
+
+notification:3 a :AnimalNotification ;
+    :id "3" ;
+    :genus genus:Equid ;
+    :notificationType notificationtype:LocationChange ;
+    :eventDate "2024-06-01"^^xsd:date ;
+    :notificationDate "2024-06-03"^^xsd:date ;
+    :animal animal:4 ;
+    :owner legalunit:1 .
 
 notification:2 a :GroupNotification ;
     :id "2" ;
