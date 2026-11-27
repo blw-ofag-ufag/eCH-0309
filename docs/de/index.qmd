@@ -42,9 +42,9 @@ Die technische Schnittstellenbeschreibung in diesem Dokument basiert auf der tec
 
 Schnittstellen: AnimalTracing API, Technische Servicebeschreibung AnimalTracing
 
-# Namespaces {#sec-namespaces}
+# Kurznamen und Namespaces {#sec-namespaces}
 
-@tbl-namespaces listet die Präfixe und Namespaces, die in diesem Dokument verwendet werden. Ein Präfix steht stellvertretend für eine Namespace-IRI, den gemeinsamen Anfang der IRIs eines Vokabulars. Die Turtle-Spezifikation beschreibt, wie solche [*Prefixed Names*](https://www.w3.org/TR/turtle/#prefixed-name) aufgelöst werden [@Turtle].
+Im Diagramm und in den Tabellen sind Klassen, Attribute und Werte mit Kurznamen bezeichnet, z.B. `:animal` oder `eCH-0261:LocalUnit`. Der Teil vor dem Doppelpunkt ist ein Präfix. Es steht für den Anfang eines weltweit eindeutigen Namens, einer sogenannten IRI, die wie eine Webadresse aufgebaut ist. @tbl-namespaces zeigt alle Präfixe, die in diesem Hilfsmittel verwendet werden. Die vollständige IRI von `genus:Cattle` lautet <https://agriculture.ld.admin.ch/eCH-0309/1/genus/Cattle>. Die IRIs dieses Hilfsmittels (mit dem Namespace <https://agriculture.ld.admin.ch/eCH-0309/1/>) lassen sich aufrufen und verweisen auf Einträge auf LINDAS, dem Linked-Data-Dienst des Bundes. Präfixe wie `eCH-0261:` zeigen, dass ein Begriff aus einem anderen Standard übernommen ist, hier aus eCH-0261 [@eCH-0261:1.0.0]. Solche IRIs sind nicht immer aufrufbar, jene aus eCH-0261 z.B. nicht. Die Turtle-Spezifikation beschreibt, wie solche [*Prefixed Names*](https://www.w3.org/TR/turtle/#prefixed-name) aufgelöst werden [@Turtle].
 
 {{< include namespaces.md >}}
 

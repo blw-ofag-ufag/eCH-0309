@@ -42,9 +42,9 @@ The technical interface description in this document is based on the technical s
 
 Interfaces: AnimalTracing API, technical service description AnimalTracing
 
-# Namespaces {#sec-namespaces}
+# Short names and namespaces {#sec-namespaces}
 
-@tbl-namespaces lists the prefixes and namespaces used in this document. A prefix stands for a namespace IRI, the common beginning of the IRIs of a vocabulary. The Turtle specification describes how such [*prefixed names*](https://www.w3.org/TR/turtle/#prefixed-name) are resolved [@Turtle].
+In the diagram and the tables, classes, attributes and values are referred to by short names, e.g. `:animal` or `eCH-0261:LocalUnit`. The part before the colon is a prefix. It stands for the beginning of a globally unique name, a so-called IRI, which is structured like a web address. @tbl-namespaces shows all prefixes used in this document. The full IRI of `genus:Cattle` is <https://agriculture.ld.admin.ch/eCH-0309/1/genus/Cattle>. The IRIs of this document (with the namespace <https://agriculture.ld.admin.ch/eCH-0309/1/>) can be opened and lead to entries on LINDAS, the federal Linked Data Service. Prefixes such as `eCH-0261:` show that a term is taken from another standard, in this case eCH-0261 [@eCH-0261:1.0.0]. Such IRIs cannot always be opened; those from eCH-0261, for example, cannot. The Turtle specification describes how such [*prefixed names*](https://www.w3.org/TR/turtle/#prefixed-name) are resolved [@Turtle].
 
 {{< include namespaces.md >}}
 
