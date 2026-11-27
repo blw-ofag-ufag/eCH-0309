@@ -111,3 +111,218 @@ term:AnimalHolding a skos:Concept ;
         "In the animal movement database, local units are called «animal holdings»; they are additionally identified by their TVD number."@en,
         "Dans la banque de données sur le trafic des animaux, les unités locales sont appelées «unités d'élevage»; elles sont en outre identifiées par leur numéro BDTA."@fr .
 
+# ==============================================================================
+# ABKÜRZUNGEN
+#
+# Abkürzungen, die im Text, in den Klassenbeschreibungen oder in Abbildung 1
+# vorkommen (Prüfkommentar Agroscope). schema:alternateName führt das Kürzel,
+# das in der jeweiligen Sprachfassung steht.
+# ==============================================================================
+
+term:FederalOfficeForAgriculture a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Bundesamt für Landwirtschaft"@de,
+        "Federal Office for Agriculture"@en,
+        "Office fédéral de l'agriculture"@fr ;
+    schema:alternateName "BLW"@de,
+        "FOAG"@en,
+        "OFAG"@fr ;
+    schema:description "Das Bundesamt, das für die Agrarpolitik des Bundes zuständig ist."@de,
+        "The federal office responsible for the Confederation's agricultural policy."@en,
+        "L'office fédéral chargé de la politique agricole de la Confédération."@fr .
+
+term:FederalStatisticalOffice a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Bundesamt für Statistik"@de,
+        "Federal Statistical Office"@en,
+        "Office fédéral de la statistique"@fr ;
+    schema:alternateName "BFS"@de,
+        "FSO"@en,
+        "OFS"@fr ;
+    schema:description "Das Bundesamt, das unter anderem das UID-Register und das Betriebs- und Unternehmensregister führt."@de,
+        "The federal office that, among other things, keeps the UID register and the Business and Enterprise Register."@en,
+        "L'office fédéral qui tient notamment le registre IDE et le Registre des entreprises et des établissements."@fr .
+
+term:AnimalMovementDatabase a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Tierverkehrsdatenbank"@de,
+        "Animal movement database"@en,
+        "Banque de données sur le trafic des animaux"@fr ;
+    schema:alternateName "TVD"@de,
+        "TVD"@en,
+        "BDTA"@fr ;
+    schema:description "Die nationale Datenbank, in der Nutztiere registriert und ihre Bewegungen und weiteren Ereignisse gemeldet werden. Sie wird von der Identitas AG betrieben."@de,
+        "The national database in which livestock is registered and its movements and other events are notified. It is operated by Identitas AG."@en,
+        "La banque de données nationale dans laquelle les animaux de rente sont enregistrés et leurs mouvements et autres événements sont annoncés. Elle est exploitée par Identitas SA."@fr .
+
+term:BusinessAndEnterpriseRegister a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Betriebs- und Unternehmensregister"@de,
+        "Business and Enterprise Register"@en,
+        "Registre des entreprises et des établissements"@fr ;
+    schema:alternateName "BUR"@de,
+        "BUR"@en,
+        "REE"@fr ;
+    schema:description "Das Register des Bundesamts für Statistik mit den Unternehmen und Arbeitsstätten der Schweiz. Die BUR-Nummer identifiziert eine örtliche Einheit."@de,
+        "The Federal Statistical Office's register of the enterprises and local units in Switzerland. The BUR number identifies a local unit."@en,
+        "Le registre de l'Office fédéral de la statistique qui recense les entreprises et les établissements de Suisse. Le numéro REE identifie une unité locale."@fr .
+
+term:BusinessIdentificationNumber a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Unternehmens-Identifikationsnummer"@de,
+        "Business identification number"@en,
+        "Numéro d'identification des entreprises"@fr ;
+    schema:alternateName "UID"@de,
+        "UID"@en,
+        "IDE"@fr ;
+    schema:description "Die Nummer, mit der eine rechtliche Einheit im UID-Register des Bundesamts für Statistik eindeutig identifiziert wird."@de,
+        "The number that uniquely identifies a legal unit in the Federal Statistical Office's UID register."@en,
+        "Le numéro qui identifie de manière univoque une unité juridique dans le registre IDE de l'Office fédéral de la statistique."@fr .
+
+term:FederalBuildingIdentifier a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Eidgenössischer Gebäudeidentifikator"@de,
+        "Federal building identifier"@en,
+        "Identificateur fédéral de bâtiment"@fr ;
+    schema:alternateName "EGID"@de,
+        "EGID"@en,
+        "EGID"@fr ;
+    schema:description "Die Nummer, mit der ein Gebäude im eidgenössischen Gebäude- und Wohnungsregister eindeutig identifiziert wird."@de,
+        "The number that uniquely identifies a building in the Federal Register of Buildings and Dwellings."@en,
+        "Le numéro qui identifie de manière univoque un bâtiment dans le Registre fédéral des bâtiments et des logements."@fr .
+
+term:UniversalEquineLifeNumber a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Universal Equine Life Number"@de,
+        "Universal Equine Life Number"@en,
+        "Universal Equine Life Number"@fr ;
+    schema:alternateName "UELN"@de,
+        "UELN"@en,
+        "UELN"@fr ;
+    schema:description "Die lebenslang gültige, international eindeutige Identifikationsnummer eines Equiden."@de,
+        "The lifelong, internationally unique identification number of an equid."@en,
+        "Le numéro d'identification d'un équidé, valable toute sa vie et unique au niveau international."@fr .
+
+term:BovineSpongiformEncephalopathy a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Bovine spongiforme Enzephalopathie"@de,
+        "Bovine spongiform encephalopathy"@en,
+        "Encéphalopathie spongiforme bovine"@fr ;
+    schema:alternateName "BSE"@de,
+        "BSE"@en,
+        "ESB"@fr ;
+    schema:description "Eine tödlich verlaufende, auf den Menschen übertragbare Tierseuche bei Rindern («Rinderwahnsinn»). Sie gab den Anstoss zum Aufbau der TVD."@de,
+        "A fatal animal disease of cattle that is transmissible to humans (\"mad cow disease\"). It prompted the creation of the TVD."@en,
+        "Une épizootie mortelle des bovins, transmissible à l'être humain («maladie de la vache folle»). Elle a été à l'origine de la création de la BDTA."@fr .
+
+term:BovineViralDiarrhoea a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Bovine Virusdiarrhoe"@de,
+        "Bovine viral diarrhoea"@en,
+        "Diarrhée virale bovine"@fr ;
+    schema:alternateName "BVD"@de,
+        "BVD"@en,
+        "BVD"@fr ;
+    schema:description "Eine virale Tierseuche bei Rindern, die in der Schweiz bekämpft wird. Der BVD-Status gibt den Stand einer örtlichen Einheit bezüglich dieser Seuche an."@de,
+        "A viral animal disease of cattle that is being combated in Switzerland. The BVD status states the situation of a local unit with regard to this disease."@en,
+        "Une épizootie virale des bovins combattue en Suisse. Le statut BVD indique la situation d'une unité locale au regard de cette épizootie."@fr .
+
+term:LumpySkinDisease a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Lumpy Skin Disease"@de,
+        "Lumpy skin disease"@en,
+        "Dermatose nodulaire contagieuse"@fr ;
+    schema:alternateName "LSD"@de,
+        "LSD"@en,
+        "DNC"@fr ;
+    schema:description "Eine virale Tierseuche bei Rindern (Hautknotenkrankheit), gegen die Tiere geimpft werden können."@de,
+        "A viral animal disease of cattle against which animals can be vaccinated."@en,
+        "Une épizootie virale des bovins contre laquelle les animaux peuvent être vaccinés."@fr .
+
+term:AgriculturalTerminologyOrdinance a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Landwirtschaftliche Begriffsverordnung"@de,
+        "Agricultural Terminology Ordinance"@en,
+        "Ordonnance sur la terminologie agricole"@fr ;
+    schema:alternateName "LBV"@de,
+        "LBV"@en,
+        "OTerm"@fr ;
+    schema:description "Die Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen. Sie definiert unter anderem den Bewirtschafter und den Betrieb."@de,
+        "The ordinance on agricultural terminology and the recognition of farm types. Among other things, it defines the farm manager and the farm."@en,
+        "L'ordonnance sur la terminologie agricole et la reconnaissance des formes d'exploitation. Elle définit notamment l'exploitant et l'exploitation."@fr .
+
+term:AnimalByProductsOrdinance a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Verordnung über tierische Nebenprodukte"@de,
+        "Ordinance on Animal By-Products"@en,
+        "Ordonnance concernant les sous-produits animaux"@fr ;
+    schema:alternateName "VTNP"@de,
+        "VTNP"@en,
+        "VTNP"@fr ;
+    schema:description "Die Verordnung, die regelt, wie tierische Nebenprodukte wie Schlachtabfälle oder verendete Tiere entsorgt und verwertet werden."@de,
+        "The ordinance that governs how animal by-products such as slaughter waste or fallen animals are disposed of and used. Figure 1 uses the German abbreviation."@en,
+        "L'ordonnance qui règle l'élimination et la valorisation des sous-produits animaux tels que les déchets d'abattage ou les animaux morts. La figure 1 utilise l'abréviation allemande."@fr .
+
+term:LivestockUnit a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Grossvieheinheit"@de,
+        "Livestock unit"@en,
+        "Unité de gros bétail"@fr ;
+    schema:alternateName "GVE"@de,
+        "GVE"@en,
+        "GVE"@fr ;
+    schema:description "Eine Masseinheit, mit der Tiere verschiedener Arten und Kategorien vergleichbar gemacht werden, z.B. für die Direktzahlungen."@de,
+        "A unit of measurement that makes animals of different species and categories comparable, e.g. for direct payments. Figure 1 uses the German abbreviation."@en,
+        "Une unité de mesure qui permet de comparer des animaux de différentes espèces et catégories, p. ex. pour les paiements directs. La figure 1 utilise l'abréviation allemande."@fr .
+
+term:ApplicationProgrammingInterface a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Application Programming Interface"@de,
+        "Application programming interface"@en,
+        "Interface de programmation d'application"@fr ;
+    schema:alternateName "API"@de,
+        "API"@en,
+        "API"@fr ;
+    schema:description "Eine technische Schnittstelle, über die Programme Daten mit einem anderen System austauschen, z.B. die TVD-Schnittstelle AnimalTracing."@de,
+        "A technical interface through which programs exchange data with another system, e.g. the TVD interface AnimalTracing."@en,
+        "Une interface technique par laquelle des programmes échangent des données avec un autre système, p. ex. l'interface AnimalTracing de la BDTA."@fr .
+
+term:UnifiedModelingLanguage a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Unified Modeling Language"@de,
+        "Unified Modeling Language"@en,
+        "Unified Modeling Language"@fr ;
+    schema:alternateName "UML"@de,
+        "UML"@en,
+        "UML"@fr ;
+    schema:description "Eine standardisierte grafische Sprache zur Darstellung von Datenmodellen und Software, z.B. in Klassendiagrammen."@de,
+        "A standardised graphical language for representing data models and software, e.g. in class diagrams."@en,
+        "Un langage graphique normalisé pour représenter des modèles de données et des logiciels, p. ex. dans des diagrammes de classes."@fr .
+
+term:InternationalizedResourceIdentifier a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Internationalized Resource Identifier"@de,
+        "Internationalized Resource Identifier"@en,
+        "Internationalized Resource Identifier"@fr ;
+    schema:alternateName "IRI"@de,
+        "IRI"@en,
+        "IRI"@fr ;
+    schema:description "Ein weltweit eindeutiger Name für eine Ressource, der wie eine Webadresse aufgebaut ist."@de,
+        "A globally unique name for a resource, structured like a web address."@en,
+        "Un nom unique au niveau mondial pour une ressource, construit comme une adresse web."@fr .
