@@ -198,6 +198,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         "An individually identified farm animal. In the animal movement database, animals of the categories cattle, sheep, goats and equids are recorded as individual animals; they are uniquely identified by their ear tag number, or by the UELN in the case of equids. No individual animals are kept for pigs and poultry, only group notifications. Every individual animal is either a ruminant (cattle, sheep, goat) or an equid; this class describes the information that applies to both."@en,
         "Un animal de rente identifié individuellement. Dans la banque de données sur le trafic des animaux, les animaux des catégories bovins, ovins, caprins et équidés sont enregistrés comme animaux individuels ; ils sont identifiés de manière univoque par leur numéro de marque auriculaire, ou par l'UELN pour les équidés. Aucun animal individuel n'est tenu pour les porcs et la volaille, mais uniquement des notifications de groupe. Chaque animal individuel est soit un ruminant (bovin, ovin, caprin), soit un équidé ; cette classe décrit les informations qui valent pour les deux."@fr,
         "Un animale da reddito identificato singolarmente. Nella banca dati sul traffico di animali, gli animali delle categorie bovini, ovini, caprini ed equidi sono registrati come animali singoli; sono identificati in modo univoco dal numero della marca auricolare o, per gli equidi, dall'UELN. Per i suini e il pollame non vengono tenuti animali singoli, ma esclusivamente notifiche di gruppo. Ogni animale singolo è un ruminante (bovino, ovino, caprino) oppure un equide; questa classe descrive le informazioni che valgono per entrambi."@it ;
+    :animalTracingTerm "CattleDetailV1Response", "SheepDetailV1Response", "GoatDetailV1Response", "EquidDetailsV1EquidResponse" ;
     sh:order 4 ;
     sh:targetClass :Animal ;
     sh:property
@@ -211,6 +212,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Ear tag number, or UELN for equids"@en,
             "Numéro de marque auriculaire, UELN pour les équidés"@fr,
             "Numero della marca auricolare, UELN per gli equidi"@it ;
+        :animalTracingTerm "CattleDetailV1Response.eartagNumber", "SheepDetailV1Response.eartagNumber", "GoatDetailV1Response.eartagNumber", "EquidDetailsV1EquidResponse.ueln" ;
         sh:path :identifier ;
         sh:datatype xsd:string ;
         sh:maxLength 15 ;
@@ -258,7 +260,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date of birth"@en,
             "Date de naissance"@fr,
             "Data di nascita"@it ;
-        :animalTracingTerm "CattleDetailV1Response.dateOfBirth" ;
+        :animalTracingTerm "CattleDetailV1Response.dateOfBirth", "SheepDetailV1Response.dateOfBirth", "GoatDetailV1Response.dateOfBirth", "EquidDetailsV1EquidResponse.dateOfBirth" ;
         sh:path :dateOfBirth ;
         sh:datatype xsd:date ;
         sh:maxCount 1 ;
@@ -269,7 +271,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date of death"@en,
             "Date de mort"@fr,
             "Data di morte"@it ;
-        :animalTracingTerm "CattleDetailV1Response.dateOfDeath" ;
+        :animalTracingTerm "CattleDetailV1Response.dateOfDeath", "SheepDetailV1Response.dateOfDeath", "GoatDetailV1Response.dateOfDeath", "EquidDetailsV1EquidResponse.dateOfDeath" ;
         sh:path :dateOfDeath ;
         sh:datatype xsd:date ;
         sh:maxCount 1 ;
@@ -295,7 +297,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Name"@en,
             "Nom"@fr,
             "Nome"@it ;
-        :animalTracingTerm "CattleDetailV1Response.name", "EquidDetailsV1EquidResponse.name" ;
+        :animalTracingTerm "CattleDetailV1Response.name", "SheepDetailV1Response.name", "GoatDetailV1Response.name", "EquidDetailsV1EquidResponse.name" ;
         sh:description "Name des Tiers"@de,
             "Name of the animal"@en,
             "Nom de l'animal"@fr,
@@ -325,7 +327,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Mother"@en,
             "Mère"@fr,
             "Madre"@it ;
-        :animalTracingTerm "CattleDetailV1ParentageResponse.motherEartagNumber", "EquidDetailsParentageResponse.motherUeln" ;
+        :animalTracingTerm "CattleDetailV1ParentageResponse.motherEartagNumber", "SheepDetailV1ParentageResponse.motherEartagNumber", "GoatDetailV1ParentageResponse.motherEartagNumber", "EquidDetailsParentageResponse.motherUeln" ;
         sh:path :mother ;
         sh:class :Animal ;
         sh:maxCount 1 ;
@@ -498,7 +500,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Father"@en,
             "Père"@fr,
             "Padre"@it ;
-        :animalTracingTerm "CattleDetailV1ParentageResponse.fatherEartagNumber" ;
+        :animalTracingTerm "CattleDetailV1ParentageResponse.fatherEartagNumber", "SheepDetailV1ParentageResponse.fatherEartagNumber", "GoatDetailV1ParentageResponse.fatherEartagNumber" ;
         sh:path :father ;
         sh:class :Ruminant ;
         sh:maxCount 1 ;
@@ -725,6 +727,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Unique identifier of the movement, assigned by the system."@en,
             "Identifiant univoque du mouvement, attribué par le système."@fr,
             "Identificatore univoco del movimento, attribuito dal sistema."@it ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.id", "SheepDetailV1NotificationResponse.id", "GoatDetailV1NotificationResponse.id" ;
         sh:path :id ;
         sh:datatype xsd:string ;
         sh:minCount 1 ;
@@ -754,6 +757,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Notification type"@en,
             "Type de mouvement"@fr,
             "Tipo di movimento"@it ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.notificationType", "SheepDetailV1NotificationResponse.notificationType", "GoatDetailV1NotificationResponse.notificationType" ;
         sh:path :notificationType ;
         sh:class schema:CategoryCode ;
         sh:node [
@@ -775,6 +779,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date on which the event took place"@en,
             "Date à laquelle l'événement a eu lieu"@fr,
             "Data in cui si è verificato l'evento"@it ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.eventDate", "SheepDetailV1NotificationResponse.eventDate", "GoatDetailV1NotificationResponse.eventDate" ;
         sh:path :eventDate ;
         sh:datatype xsd:date ;
         sh:minCount 1 ;
@@ -790,6 +795,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date on which the event was reported"@en,
             "Date à laquelle l'événement a été annoncé"@fr,
             "Data in cui l'evento è stato notificato"@it ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.notificationDateTime", "SheepDetailV1NotificationResponse.notificationDateTime", "GoatDetailV1NotificationResponse.notificationDateTime" ;
         sh:path :notificationDate ;
         sh:datatype xsd:date ;
         sh:minCount 1 ;
@@ -801,7 +807,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Identifier"@en,
             "Identifiant"@fr,
             "Identificatore"@it ;
-        :animalTracingTerm "CattleDetailV1Response.eartagNumber" ;
+        :animalTracingTerm "CattleDetailV1Response.eartagNumber", "SheepDetailV1Response.eartagNumber", "GoatDetailV1Response.eartagNumber" ;
         sh:path :animal ;
         sh:class :Animal ;
         sh:minCount 1 ;
@@ -817,7 +823,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Local unit"@en,
             "Unité locale"@fr,
             "Unità locale"@it ;
-        :animalTracingTerm "CattleDetailV1NotificationResponse.localId" ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.localId", "SheepDetailV1NotificationResponse.localId", "GoatDetailV1NotificationResponse.localId" ;
         sh:description "BUR-Nummer der örtlichen Einheit, auf die sich die Meldung bezieht. Bei Wiederkäuern zwingend, bei Equiden optional."@de,
             "BUR number of the local unit to which the notification refers. Mandatory for ruminants, optional for equids."@en,
             "Numéro REE de l'unité locale à laquelle se rapporte la notification. Obligatoire pour les ruminants, facultatif pour les équidés."@fr,
@@ -1131,7 +1137,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date of arrival"@en,
             "Date d'entrée"@fr,
             "Data di entrata"@it ;
-        :animalTracingTerm "CattleDetailV1StaysResponse.arrival", "EquidDetailsV1FarmHistoryResponse.dateOfArrival" ;
+        :animalTracingTerm "CattleDetailV1StaysResponse.arrival", "SheepDetailV1StaysResponse.arrival", "GoatDetailV1StaysResponse.arrival", "EquidDetailsV1FarmHistoryResponse.dateOfArrival" ;
         sh:description "Datum, an dem das Tier auf die örtliche Einheit gekommen ist"@de,
             "Date on which the animal arrived on the local unit"@en,
             "Date à laquelle l'animal est arrivé sur l'unité locale"@fr,
@@ -1147,7 +1153,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date of departure"@en,
             "Date de sortie"@fr,
             "Data di uscita"@it ;
-        :animalTracingTerm "CattleDetailV1StaysResponse.leaving", "EquidDetailsV1FarmHistoryResponse.dateOfLeaving" ;
+        :animalTracingTerm "CattleDetailV1StaysResponse.leaving", "SheepDetailV1StaysResponse.leaving", "GoatDetailV1StaysResponse.leaving", "EquidDetailsV1FarmHistoryResponse.dateOfLeaving" ;
         sh:description "Datum, an dem das Tier die örtliche Einheit verlassen hat. Fehlt es, hält sich das Tier noch dort auf."@de,
             "Date on which the animal left the local unit. If it is missing, the animal is still there."@en,
             "Date à laquelle l'animal a quitté l'unité locale. Si elle manque, l'animal s'y trouve encore."@fr,
@@ -1181,6 +1187,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Individual animal that stays on the local unit"@en,
             "Animal individuel qui séjourne sur l'unité locale"@fr,
             "Animale singolo che soggiorna sull'unità locale"@it ;
+        :animalTracingTerm "CattleDetailV1Response.eartagNumber", "SheepDetailV1Response.eartagNumber", "GoatDetailV1Response.eartagNumber", "EquidDetailsV1EquidResponse.ueln" ;
         sh:path :animal ;
         sh:class :Animal ;
         sh:minCount 1 ;
@@ -1196,7 +1203,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Local unit"@en,
             "Unité locale"@fr,
             "Unità locale"@it ;
-        :animalTracingTerm "CattleDetailV1StaysResponse.stayLocalUnit", "EquidDetailsV1FarmHistoryResponse.localId" ;
+        :animalTracingTerm "CattleDetailV1StaysResponse.stayLocalUnit", "SheepDetailV1StaysResponse.stayLocalUnit", "GoatDetailV1StaysResponse.stayLocalUnit", "EquidDetailsV1FarmHistoryResponse.localId" ;
         sh:description "Örtliche Einheit, auf der sich das Tier aufhält. Fehlt bei einem Aufenthalt im Ausland."@de,
             "Local unit on which the animal stays. Missing for a stay abroad."@en,
             "Unité locale sur laquelle l'animal séjourne. Manque pour un séjour à l'étranger."@fr,

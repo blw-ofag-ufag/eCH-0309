@@ -94,6 +94,8 @@ def derived():
     graph = Graph().parse(CODE_LISTS, format="turtle").parse(SHAPES, format="turtle")
     enums = {}
     for prop, enum in graph.subject_objects(ANIMAL_TRACING_TERM):
+        if "." in str(enum):
+            continue  # a field (Schema.field), checked by test_fields_resolve
         # an attribute that takes the enum members themselves, as strings
         members = graph.value(prop, SH["in"])
         if members is not None and graph.value(prop, SH.datatype) is not None:
@@ -183,3 +185,19 @@ def test_counterparts_are_of_existing_values():
     stale = sorted(graph.namespace_manager.normalizeUri(value)
                    for value in set(graph.subjects(ANIMAL_TRACING_TERM, None)) - codes)
     assert not stale, "Kein Wert der Codelisten: " + ", ".join(stale)
+
+
+def test_fields_resolve(members):
+    """Each schema and field that a class or attribute of the data model names
+    with :animalTracingTerm (Schema or Schema.field) is in the interface."""
+    if not SHAPES.exists():
+        pytest.skip(f"Datei nicht gefunden: {SHAPES}")
+    graph = Graph().parse(SHAPES, format="turtle")
+    unresolved = []
+    for term in sorted({str(t) for t in graph.objects(None, ANIMAL_TRACING_TERM)}):
+        schema, _, field = term.partition(".")
+        if schema not in members:
+            unresolved.append(f"Schema «{schema}» gibt es nicht")
+        elif field and field not in members[schema]:
+            unresolved.append(f"«{field}» gibt es in {schema} nicht")
+    assert not unresolved, "Die Schnittstelle hat sich geändert:\n  " + "\n  ".join(unresolved)

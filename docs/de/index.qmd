@@ -117,6 +117,10 @@ Diese Bestimmungen gelten jedoch nur für die von eCH erarbeiteten Standards, ni
 
 # Anhang D - Abbildung auf die TVD-Schnittstelle {#sec-appendix-d .appendix}
 
+@tbl-animaltracing-attributes zeigt für jede Klasse und jedes Attribut des Datenmodells das entsprechende Feld der openAPI-Schnittstelle AnimalTracing [@animaltracing-openapi]. Bei einer Klasse ist das Schema der Schnittstelle angegeben, bei einem Attribut das Feld in der Form `Schema.Feld`. Steht bei einem Attribut nur der Name einer Enumeration, etwa `EnumGenus`, stammen seine Werte aus dieser Enumeration. Unterscheiden sich die Felder je nach Nutztierart, sind alle aufgeführt. Ein Strich bedeutet, dass die openAPI-Schnittstelle kein entsprechendes Feld enthält. Das betrifft die Gruppenmeldungen für Schweine und Geflügel sowie die Meldungen zu Equiden. Diese sind nur im Webservice AnimalTracing beschrieben (technische Servicebeschreibung v1.32.1).
+
+{{< include animaltracing-attributes.md >}}
+
 Bei den Wertebereichen in @tbl-animaltracing-enums ist der Code eines Werts das gleichnamige Element einer Enumeration der TVD-Schnittstelle AnimalTracing.
 
 Beim Bewegungstyp führt die Schnittstelle die Bewegungstypen je Nutztierart in eigenen Enumerationen, teils unter anderem Namen. Die folgende Tabelle zeigt, welche Elemente der Schnittstelle einem Wert entsprechen; Werte ohne Entsprechung in der Schnittstelle sind nicht aufgeführt.

@@ -117,6 +117,10 @@ Ces dispositions ne s'appliquent toutefois qu'aux standards élaborés par eCH, 
 
 # Annexe D - Correspondance avec l'interface de la BDTA {#sec-appendix-d .appendix}
 
+Le @tbl-animaltracing-attributes indique, pour chaque classe et chaque attribut du modèle de données, le champ correspondant de l'interface openAPI AnimalTracing [@animaltracing-openapi]. Pour une classe, le schéma de l'interface est indiqué; pour un attribut, le champ sous la forme `Schéma.champ`. Lorsqu'un attribut ne mentionne que le nom d'une énumération, p. ex. `EnumGenus`, ses valeurs proviennent de cette énumération. Lorsque les champs diffèrent selon l'espèce d'animal de rente, ils sont tous indiqués. Un tiret signifie que l'interface openAPI ne contient pas de champ correspondant. C'est le cas des notifications de groupe pour les porcs et la volaille ainsi que des notifications concernant les équidés. Celles-ci ne sont décrites que dans le service web AnimalTracing (description technique de service v1.32.1).
+
+{{< include animaltracing-attributes.md >}}
+
 Pour les domaines de valeurs du @tbl-animaltracing-enums, le code d'une valeur est l'élément du même nom d'une énumération de l'interface AnimalTracing de la BDTA.
 
 Pour le type de mouvement, l'interface gère les types de mouvement par espèce d'animal de rente dans des énumérations distinctes, en partie sous d'autres noms. Le tableau suivant indique quels éléments de l'interface correspondent à une valeur ; les valeurs sans équivalent ne sont pas mentionnées.

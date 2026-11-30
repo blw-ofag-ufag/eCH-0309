@@ -117,6 +117,10 @@ These provisions shall apply to the standards prepared by eCH only, however, not
 
 # Annex D - Mapping to the TVD interface {#sec-appendix-d .appendix}
 
+@tbl-animaltracing-attributes shows, for each class and attribute of the data model, the corresponding field of the openAPI interface AnimalTracing [@animaltracing-openapi]. For a class, the schema of the interface is given; for an attribute, the field in the form `Schema.field`. Where an attribute shows only the name of an enum, such as `EnumGenus`, its values come from that enum. Where the fields differ by livestock species, all of them are listed. A dash means that the openAPI interface contains no corresponding field. This applies to the group notifications for pigs and poultry and to the notifications on equids. These are described only in the AnimalTracing web service (technical service description v1.32.1).
+
+{{< include animaltracing-attributes.md >}}
+
 For the code lists in @tbl-animaltracing-enums, the code of a value is the member of the same name of an enum of the TVD interface AnimalTracing.
 
 For notification type, the interface holds the notification types per livestock species in enums of their own, partly under other names. The following table shows which members of the interface correspond to a value; values without a corresponding value in the interface are not listed.
