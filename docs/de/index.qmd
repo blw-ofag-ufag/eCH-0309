@@ -97,10 +97,10 @@ Diese Bestimmungen gelten jedoch nur für die von eCH erarbeiteten Standards, ni
 | Name                           | Organisation                                            |
 |:-------------------------------|:--------------------------------------------------------|
 | Jaquelino Barbosa              | Qualitas AG                                             |
-| Florian Frauchiger             | eOperations Schweiz AG                                  |
+| Florian Frauchiger             | Geschäftsstelle IKT VSKT                                |
 | Daniela Hadorn Schneider       | Bundesamt für Lebensmittelsicherheit und Veterinärwesen |
 | David Joller                   | Identitas AG                                            |
-| Christoph Keller               | Kanton Bern                                             |
+| Christoph Keller               | VSKT                                                    |
 | Damian Oswald                  | Bundesamt für Landwirtschaft                            |
 | Matthieu Perthuis              | GS1 Switzerland                                         |
 | Sara Schärrer                  | Bundesamt für Lebensmittelsicherheit und Veterinärwesen |

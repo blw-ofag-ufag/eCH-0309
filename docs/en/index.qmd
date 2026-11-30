@@ -97,10 +97,10 @@ These provisions shall apply to the standards prepared by eCH only, however, not
 | Name                     | Organisation                              |
 |:-------------------------|:------------------------------------------|
 | Jaquelino Barbosa        | Qualitas AG                               |
-| Florian Frauchiger       | eOperations Schweiz AG                    |
+| Florian Frauchiger       | Geschäftsstelle IKT VSKT                  |
 | Daniela Hadorn Schneider | Federal Food Safety and Veterinary Office |
 | David Joller             | Identitas AG                              |
-| Christoph Keller         | Canton of Bern                            |
+| Christoph Keller         | VSKT                                      |
 | Damian Oswald            | Federal Office for Agriculture            |
 | Matthieu Perthuis        | GS1 Switzerland                           |
 | Sara Schärrer            | Federal Food Safety and Veterinary Office |

@@ -97,10 +97,10 @@ Ces dispositions ne s'appliquent toutefois qu'aux standards élaborés par eCH, 
 | Nom                      | Organisation                                                           |
 |:-------------------------|:-----------------------------------------------------------------------|
 | Jaquelino Barbosa        | Qualitas AG                                                            |
-| Florian Frauchiger       | eOperations Schweiz AG                                                 |
+| Florian Frauchiger       | Bureau TIC pour l’ASVC                                                 |
 | Daniela Hadorn Schneider | Office fédéral de la sécurité alimentaire et des affaires vétérinaires |
 | David Joller             | Identitas SA                                                           |
-| Christoph Keller         | Canton de Berne                                                        |
+| Christoph Keller         | ASVC                                                                   |
 | Damian Oswald            | Office fédéral de l'agriculture                                        |
 | Matthieu Perthuis        | GS1 Switzerland                                                        |
 | Sara Schärrer            | Office fédéral de la sécurité alimentaire et des affaires vétérinaires |
