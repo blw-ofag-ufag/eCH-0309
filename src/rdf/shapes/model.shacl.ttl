@@ -807,6 +807,10 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Individual animal"@en,
             "Animal individuel"@fr,
             "Animale singolo"@it ;
+        sh:description "Einzeltier, auf das sich die Meldung bezieht. Zu jedem Einzeltier gibt es mindestens eine Meldung, z.B. die Geburt, den Import oder einen Zugang."@de,
+            "Individual animal the notification refers to. There is at least one notification for every individual animal, e.g. the birth, the import or an arrival."@en,
+            "Animal individuel auquel se rapporte la notification. Il existe au moins une notification pour chaque animal individuel, p. ex. la naissance, l'importation ou une entrée."@fr,
+            "Animale singolo a cui si riferisce la notifica. Per ogni animale singolo esiste almeno una notifica, p. es. la nascita, l'importazione o un'entrata."@it ;
         :animalTracingTerm "CattleDetailV1Response.eartagNumber", "SheepDetailV1Response.eartagNumber", "GoatDetailV1Response.eartagNumber" ;
         sh:path :animal ;
         sh:class :Animal ;
