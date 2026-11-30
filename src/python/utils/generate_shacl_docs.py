@@ -805,6 +805,13 @@ def main():
             if enriched_props:
                 md_lines.append(f"### {trans['section_properties']} {{#sec-{slug}-properties .unlisted}}")
                 md_lines.append("")
+                # rdfs:comment describes the class; an sh:description beside it
+                # describes the shape, i.e. which attributes the table shows.
+                if (shape, RDFS.comment, None) in g:
+                    note = get_localized_value(g, shape, [SH.description], lang)
+                    if note:
+                        md_lines.append(note)
+                        md_lines.append("")
                 headers = [trans['name'], trans['details'], trans['cardinality']]
                 rows = []
 
