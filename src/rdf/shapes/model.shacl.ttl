@@ -156,12 +156,29 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Une unité locale est rattachée à exactement un détenteur d'animaux."@fr,
             "Un'unità locale è assegnata esattamente a un detentore di animali."@it ;
     ] ;
+    sh:property [
+        sh:order 2 ;
+        sh:name "TVD-Nummer"@de,
+            "TVD number"@en,
+            "Numéro BDTA"@fr,
+            "Numero BDTA"@it ;
+        :animalTracingTerm "LocalUnitOwnResponse.atdNumber", "FarmDataV1Response.atdNumber" ;
+        sh:description "Nummer, unter der die TVD die örtliche Einheit (Tierhaltung) führt. Sie ergänzt die BUR-Nummer und ist siebenstellig."@de,
+            "Number under which the TVD keeps the local unit (animal holding). It complements the BUR number and has seven digits."@en,
+            "Numéro sous lequel la BDTA gère l'unité locale (unité d'élevage). Il complète le numéro REE et comporte sept chiffres."@fr,
+            "Numero con cui la BDTA gestisce l'unità locale (detenzione di animali). Completa il numero RIS e ha sette cifre."@it ;
+        sh:path :tvdNumber ;
+        sh:datatype xsd:integer ;
+        sh:minInclusive 1000000 ;
+        sh:maxInclusive 9999999 ;
+        sh:maxCount 1 ;
+    ] ;
     # The health status of a local unit, as AnimalTracing holds it: one field
     # per disease on the local unit itself. The values are the enum members;
     # their names and meanings are not published (GetEnumeration).
     sh:property
     [
-        sh:order 2 ;
+        sh:order 3 ;
         sh:name "BVD-Status"@de,
             "BVD status"@en,
             "Statut BVD"@fr,
@@ -177,7 +194,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         sh:maxCount 1 ;
     ],
     [
-        sh:order 3 ;
+        sh:order 4 ;
         sh:name "Moderhinkestatus"@de,
             "Footrot status"@en,
             "Statut piétin"@fr,

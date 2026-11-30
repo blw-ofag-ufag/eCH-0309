@@ -35,6 +35,7 @@ animalkeeper:1 a :AnimalKeeper .
 
 localunit:1 a eCH-0261:LocalUnit ;
     :animalKeeper animalkeeper:1 ;
+    :tvdNumber 1234567 ;
     :bvdState "BvdFree" ;
     :footRotState "Free" .
 

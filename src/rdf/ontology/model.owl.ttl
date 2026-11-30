@@ -122,6 +122,8 @@ eCH-0261:LocalUnit a owl:Class .
 
 :lsdVaccinationDate a owl:DatatypeProperty .
 
+:tvdNumber a owl:DatatypeProperty .
+
 :bvdState a owl:DatatypeProperty .
 
 :footRotState a owl:DatatypeProperty .
