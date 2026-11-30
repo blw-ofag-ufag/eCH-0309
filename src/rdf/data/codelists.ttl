@@ -65,8 +65,6 @@ codelist:Genus a schema:CategoryCodeSet ;
         genus:Pig,
         genus:Sheep,
         genus:Goat,
-        genus:Camelid,
-        genus:Game,
         genus:Equid,
         genus:Poultry .
 
@@ -117,30 +115,6 @@ genus:Goat a schema:CategoryCode ;
         "Domestic goats"@en,
         "Chèvres domestiques"@fr,
         "Caprini domestici"@it .
-
-genus:Camelid a schema:CategoryCode ;
-    schema:inCodeSet codelist:Genus ;
-    schema:codeValue "Camelid" ;
-    schema:name "Kameliden"@de,
-        "Camelid"@en,
-        "Camélidés"@fr,
-        "Camelidi"@it ;
-    schema:description "Neuweltkameliden"@de,
-        "New World camelids"@en,
-        "Camélidés du Nouveau Monde"@fr,
-        "Camelidi del Nuovo Mondo"@it .
-
-genus:Game a schema:CategoryCode ;
-    schema:inCodeSet codelist:Genus ;
-    schema:codeValue "Game" ;
-    schema:name "Wild"@de,
-        "Game"@en,
-        "Gibier"@fr,
-        "Selvaggina"@it ;
-    schema:description "Wild in Gehegen"@de,
-        "Farmed game in enclosures"@en,
-        "Gibier détenu dans des enclos"@fr,
-        "Selvaggina tenuta in recinti"@it .
 
 genus:Equid a schema:CategoryCode ;
     schema:inCodeSet codelist:Genus ;
@@ -593,10 +567,10 @@ notificationtype:Export a schema:CategoryCode ;
         "Export"@en,
         "Exportation"@fr,
         "Esportazione"@it ;
-    schema:description "Bei Equiden: Eigentumsabgabe ins Ausland"@de,
-        "For equids: transfer of ownership abroad"@en,
-        "Pour les équidés : cession de propriété à l'étranger"@fr,
-        "Per gli equidi: cessione di proprietà all'estero"@it .
+    schema:description "Bei Equiden: Standortwechsel ins Ausland"@de,
+        "For equids: change of location abroad"@en,
+        "Pour les équidés : changement de lieu de détention vers l'étranger"@fr,
+        "Per gli equidi: cambiamento di ubicazione verso l'estero"@it .
 
 notificationtype:DayStay a schema:CategoryCode ;
     schema:inCodeSet codelist:NotificationType ;

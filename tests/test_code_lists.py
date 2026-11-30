@@ -48,6 +48,8 @@ NOT_ADOPTED = {
         "Fish": "in Tabelle 2 durchgestrichen",
         "Unknow": "nicht in Tabelle 2 aufgeführt (Tippfehler der Schnittstelle)",
         "Others": "nicht in Tabelle 2 aufgeführt",
+        "Camelid": "keine Bewegungsmeldungen, nur Gattung der örtlichen Einheit",
+        "Game": "keine Bewegungsmeldungen, nur Gattung der örtlichen Einheit",
     },
     "EnumAnimalTypeOfUse": {"NotDefined": "nicht in Tabelle 3 aufgeführt"},
     "EquidTypeOfUsage": {"Undefined": "nicht in Tabelle 3 aufgeführt"},
