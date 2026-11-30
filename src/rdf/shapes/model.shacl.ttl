@@ -171,7 +171,12 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         sh:datatype xsd:integer ;
         sh:minInclusive 1000000 ;
         sh:maxInclusive 9999999 ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
+        sh:message "Eine örtliche Einheit hat genau eine siebenstellige TVD-Nummer."@de,
+            "A local unit has exactly one seven-digit TVD number."@en,
+            "Une unité locale a exactement un numéro BDTA à sept chiffres."@fr,
+            "Un'unità locale ha esattamente un numero BDTA a sette cifre."@it ;
     ] ;
     # The health status of a local unit, as AnimalTracing holds it: one field
     # per disease on the local unit itself. The values are the enum members;

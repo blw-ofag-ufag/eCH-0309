@@ -40,7 +40,8 @@ localunit:1 a eCH-0261:LocalUnit ;
     :footRotState "Free" .
 
 localunit:2 a eCH-0261:LocalUnit ;
-    :animalKeeper animalkeeper:1 .
+    :animalKeeper animalkeeper:1 ;
+    :tvdNumber 2345678 .
 
 # Three ruminants plus two equids.
 animal:1 a :Ruminant ;
