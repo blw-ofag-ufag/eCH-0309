@@ -422,7 +422,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
     ],
     [
         sh:order 3 ;
-        sh:name "TiergeschichteStatus"@de,
+        sh:name "Tiergeschichtestatus"@de,
             "Animal history state"@en,
             "Statut de l'historique de l'animal"@fr,
             "Stato della storia dell'animale"@it ;
@@ -551,7 +551,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Statut d'annonce"@fr,
             "Stato di notifica"@it ;
         :animalTracingTerm "EnumEquidNotificationState" ;
-        sh:description "Equiden führen anstelle des TiergeschichteStatus einen eigenen Meldestatus."@de,
+        sh:description "Equiden führen anstelle des Tiergeschichtestatus einen eigenen Meldestatus."@de,
             "Equids carry a notification state of their own instead of the animal history state."@en,
             "Les équidés portent un statut d'annonce propre au lieu du statut de l'historique de l'animal."@fr,
             "Gli equidi hanno uno stato di notifica proprio invece dello stato della storia dell'animale."@it ;
@@ -803,10 +803,10 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
     ] ;
     sh:property [
         sh:order 1 ;
-        sh:name "Identifikator"@de,
-            "Identifier"@en,
-            "Identifiant"@fr,
-            "Identificatore"@it ;
+        sh:name "Einzeltier"@de,
+            "Individual animal"@en,
+            "Animal individuel"@fr,
+            "Animale singolo"@it ;
         :animalTracingTerm "CattleDetailV1Response.eartagNumber", "SheepDetailV1Response.eartagNumber", "GoatDetailV1Response.eartagNumber" ;
         sh:path :animal ;
         sh:class :Animal ;
