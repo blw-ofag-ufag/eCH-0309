@@ -4,15 +4,6 @@ abstract: Le présent document décrit sémantiquement les données de la banque
 date: today
 date-format: long
 lang: fr
-# Quarto's French translation names tables "Table"; references inside a sentence are lowercase in French
-language:
-  crossref-tbl-title: "Tableau"
-  crossref-lot-title: "Liste des tableaux"
-  crossref-lof-title: "Liste des figures"
-crossref:
-  fig-prefix: figure
-  tbl-prefix: tableau
-  sec-prefix: section
 ---
 
 # Remarque {#sec-note .unnumbered}
