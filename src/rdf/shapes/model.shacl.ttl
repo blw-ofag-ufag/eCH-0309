@@ -951,10 +951,10 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         "Group notification"@en,
         "Notification de groupe"@fr,
         "Notifica di gruppo"@it ;
-    rdfs:comment "Ein Ereignis für eine nicht eindeutig identifizierbare Tiergruppe. Gruppenmeldungen werden für Tiere der Kategorien Schweine und Geflügel erfasst; die Individuen einer Tiergruppe sind deshalb nicht bekannt. Die Ereignisse werden durch die natürlichen Personen der verantwortlichen rechtlichen Einheit Tierhaltender gemeldet. Sie umfassen Einstallungsmeldungen bei Geflügel, Bewegungsmeldungen bei Schweinen sowie Schlachtungsmeldungen von Schweinen (in Stück) und Geflügelgruppen (in kg)."@de,
-        "An event concerning a group of animals that cannot be identified individually. Group notifications are recorded for animals of the categories pigs and poultry; the individuals of such a group are therefore not known. Events are reported by the natural persons of the responsible legal unit, the animal keeper. They comprise housing notifications for poultry, movement notifications for pigs, and slaughter notifications for pigs (by head) and poultry groups (in kg)."@en,
-        "Un événement concernant un groupe d'animaux qui ne peuvent pas être identifiés individuellement. Les notifications de groupe sont enregistrées pour les animaux des catégories porcs et volaille ; les individus d'un tel groupe ne sont donc pas connus. Les événements sont annoncés par les personnes physiques de l'unité juridique responsable, le détenteur d'animaux. Ils comprennent les annonces de mise en place pour la volaille, les annonces de mouvement pour les porcs ainsi que les annonces d'abattage de porcs (en têtes) et de groupes de volaille (en kg)."@fr,
-        "Un evento che riguarda un gruppo di animali non identificabili singolarmente. Le notifiche di gruppo sono registrate per gli animali delle categorie suini e pollame; gli individui di un tale gruppo non sono pertanto noti. Gli eventi sono notificati dalle persone fisiche dell'unità giuridica responsabile, il detentore di animali. Comprendono le notifiche di accasamento per il pollame, le notifiche di movimento per i suini nonché le notifiche di macellazione di suini (in capi) e di gruppi di pollame (in kg)."@it ;
+    rdfs:comment "Eine Gruppenmeldung ist ein Ereignis für eine nicht eindeutig identifizierbare Tiergruppe. Gruppenmeldungen werden für Tiere der Nutztierarten Schweine und Geflügel erfasst. Die Individuen einer Tiergruppe sind deshalb nicht bekannt. Eine Meldung bezieht sich immer auf die örtliche Einheit, auf der das Ereignis stattgefunden hat. Die Ereignisse werden durch die Personen gemeldet, die für die örtliche Einheit meldeberechtigt sind. Die Ereignisse umfassen Einstallungsmeldungen bei Geflügel, Bewegungsmeldungen bei Schweinen sowie Schlachtungsmeldungen von Schweinen (in Stück) und Geflügelgruppen (in kg)."@de,
+        "A group notification is an event concerning a group of animals that cannot be identified individually. Group notifications are recorded for animals of the livestock species pigs and poultry. The individuals of such a group are therefore not known. A notification always refers to the local unit where the event took place. Events are reported by the persons authorised to report for the local unit. They comprise housing notifications for poultry, movement notifications for pigs, and slaughter notifications for pigs (by head) and poultry groups (in kg)."@en,
+        "Une notification de groupe est un événement concernant un groupe d'animaux qui ne peuvent pas être identifiés individuellement. Les notifications de groupe sont enregistrées pour les animaux des espèces de rente porcs et volaille. Les individus d'un tel groupe ne sont donc pas connus. Une notification se rapporte toujours à l'unité locale sur laquelle l'événement a eu lieu. Les événements sont annoncés par les personnes autorisées à notifier pour l'unité locale. Ils comprennent les annonces de mise en place pour la volaille, les annonces de mouvement pour les porcs ainsi que les annonces d'abattage de porcs (en têtes) et de groupes de volaille (en kg)."@fr,
+        "Una notifica di gruppo è un evento che riguarda un gruppo di animali non identificabili singolarmente. Le notifiche di gruppo sono registrate per gli animali delle specie di animali da reddito suini e pollame. Gli individui di un tale gruppo non sono pertanto noti. Una notifica si riferisce sempre all'unità locale in cui l'evento ha avuto luogo. Gli eventi sono notificati dalle persone autorizzate a notificare per l'unità locale. Comprendono le notifiche di accasamento per il pollame, le notifiche di movimento per i suini nonché le notifiche di macellazione di suini (in capi) e di gruppi di pollame (in kg)."@it ;
     sh:order 8 ;
     sh:targetClass :GroupNotification ;
     sh:property
@@ -964,10 +964,10 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "ID"@en,
             "ID"@fr,
             "ID"@it ;
-        sh:description "Eindeutiger Identifikator der Bewegung, der durch das System vergeben wird."@de,
-            "Unique identifier of the movement, assigned by the system."@en,
-            "Identifiant univoque du mouvement, attribué par le système."@fr,
-            "Identificatore univoco del movimento, attribuito dal sistema."@it ;
+        sh:description "Pro Nutztierart eindeutiger Identifikator der Bewegung, der durch das System vergeben wird."@de,
+            "Identifier of the movement, unique per livestock species and assigned by the system."@en,
+            "Identifiant du mouvement, univoque par espèce de rente et attribué par le système."@fr,
+            "Identificatore del movimento, univoco per specie di animali da reddito e attribuito dal sistema."@it ;
         sh:path :id ;
         sh:datatype xsd:string ;
         sh:minCount 1 ;
