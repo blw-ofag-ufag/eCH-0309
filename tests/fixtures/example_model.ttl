@@ -29,6 +29,7 @@
 @prefix equidtypeofusage: <https://agriculture.ld.admin.ch/eCH-0309/1/equidtypeofusage/> .
 @prefix equidwithersclass: <https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/> .
 @prefix equidspecies: <https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/> .
+@prefix farmtype: <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/> .
 
 # A keeper with two holdings.
 animalkeeper:1 a :AnimalKeeper .
@@ -36,12 +37,14 @@ animalkeeper:1 a :AnimalKeeper .
 localunit:1 a eCH-0261:LocalUnit ;
     :animalKeeper animalkeeper:1 ;
     :tvdNumber 1234567 ;
+    :farmType farmtype:1 ;
     :bvdState "BvdFree" ;
     :footRotState "Free" .
 
 localunit:2 a eCH-0261:LocalUnit ;
     :animalKeeper animalkeeper:1 ;
-    :tvdNumber 2345678 .
+    :tvdNumber 2345678 ;
+    :farmType farmtype:5 .
 
 # Three ruminants plus two equids.
 animal:1 a :Ruminant ;

@@ -177,13 +177,39 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "A local unit has exactly one seven-digit TVD number."@en,
             "Une unité locale a exactement un numéro BDTA à sept chiffres."@fr,
             "Un'unità locale ha esattamente un numero BDTA a sette cifre."@it ;
+    ],
+    [
+        sh:order 3 ;
+        sh:name "Betriebsform"@de,
+            "Farm type"@en,
+            "Forme d'exploitation"@fr,
+            "Forma aziendale"@it ;
+        :animalTracingTerm "LocalUnitResponse.farmType", "FarmDataV1Response.farmType" ;
+        sh:description "Betriebsform der örtlichen Einheit, wie sie der Kanton erfasst. Sie zeigt, um welche Art von Tierhaltung es sich handelt."@de,
+            "Farm type of the local unit as recorded by the canton. It shows what kind of animal holding it is."@en,
+            "Forme d'exploitation de l'unité locale telle que le canton la saisit. Elle indique de quel type d'unité d'élevage il s'agit."@fr,
+            "Forma aziendale dell'unità locale come registrata dal Cantone. Indica di quale tipo di detenzione di animali si tratta."@it ;
+        sh:path :farmType ;
+        sh:class schema:CategoryCode ;
+        sh:node [
+            sh:property [
+                sh:path schema:inCodeSet ;
+                sh:hasValue codelist:FarmType ;
+            ]
+        ] ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Eine örtliche Einheit hat genau eine Betriebsform."@de,
+            "A local unit has exactly one farm type."@en,
+            "Une unité locale a exactement une forme d'exploitation."@fr,
+            "Un'unità locale ha esattamente una forma aziendale."@it ;
     ] ;
     # The health status of a local unit, as AnimalTracing holds it: one field
     # per disease on the local unit itself. The values are the enum members;
     # their names and meanings are not published (GetEnumeration).
     sh:property
     [
-        sh:order 3 ;
+        sh:order 4 ;
         sh:name "BVD-Status"@de,
             "BVD status"@en,
             "Statut BVD"@fr,
@@ -199,7 +225,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         sh:maxCount 1 ;
     ],
     [
-        sh:order 4 ;
+        sh:order 5 ;
         sh:name "Moderhinkestatus"@de,
             "Footrot status"@en,
             "Statut piétin"@fr,

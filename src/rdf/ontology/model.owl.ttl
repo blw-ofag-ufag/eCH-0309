@@ -124,6 +124,8 @@ eCH-0261:LocalUnit a owl:Class .
 
 :tvdNumber a owl:DatatypeProperty .
 
+:farmType a owl:ObjectProperty .
+
 :bvdState a owl:DatatypeProperty .
 
 :footRotState a owl:DatatypeProperty .
