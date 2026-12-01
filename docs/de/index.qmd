@@ -30,11 +30,15 @@ Waren ab 1999 vorerst Rinder meldepflichtig, folgten ab 2011 die Schweine und Eq
 
 Die TVD ist Teil einer Systemlandschaft der Bereiche Landwirtschaft, Veterinärwesen und Lebensmittelsicherheit. Die zentrale Eingangspforte bildet dabei das Portal Agate [@blw-agate]. @fig-system-map zeigt die IT-Systeme und Organisationen rund um die TVD und die Daten, die zwischen ihnen fliessen.
 
-::: {.landscape}
+```{=typst}
+#page(flipped: true)[
+```
 
 ![Systemlandschaft der TVD. IT-Systeme und Organisationen rund um die Tierverkehrsdatenbank und die Datenflüsse zwischen ihnen, gegliedert nach den Bereichen Landwirtschaft, Veterinärwesen und Lebensmittelsicherheit.](../assets/img/tvd_system_map_de.svg){#fig-system-map width="85%" fig-align="center" .lightbox}
 
-:::
+```{=typst}
+]
+```
 
 In der Verordnung über die Identitas AG und die Tierverkehrsdatenbank [@IdTVD-V] werden Inhalte zum Tierverkehr und Aufgaben der Identitas AG sowie die Zugriffsrechte auf die Daten weiter ausgeführt. Die Bedeutung der Identifizierung/Kennzeichnung von Nutztieren geht weit über die Seuchenthematik hinaus und fand deshalb auch Eingang in die landwirtschaftliche Gesetzgebung [@LwG] (Landwirtschaftsgesetz LwG Artikel 165g, 177 und 185) und diverse zugehörige Verordnungen. Die Daten aus dem Tierverkehr entwickelten sich zu einem unverzichtbaren Bestandteil in der Umsetzung agrarpolitischer Massnahmen, beispielsweise der tierbezogenen Direktzahlungen [@DZV, Titel 2, Kapitel 5, Abschnitte 7–9], der Bestimmung der Nährstoffflüsse oder des Agrarumweltmonitorings [@blw-agrarumweltmonitoring]. Weiter dienen die Daten auch als Grundlage für die Strukturerhebung der Landwirtschaft in der Schweiz [@bfs-stru] und generell der landwirtschaftlichen Statistik [@sbv-agristat]. Einige dieser Datenflüsse zeigt @fig-system-map.
 

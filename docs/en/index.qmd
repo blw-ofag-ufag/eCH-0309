@@ -30,11 +30,15 @@ While only cattle were subject to reporting from 1999, pigs and equids followed 
 
 The TVD is part of a system landscape spanning agriculture, veterinary affairs and food safety. The central entry point is the Agate portal [@blw-agate]. @fig-system-map shows the IT systems and organisations around the TVD and the data that flows between them.
 
-::: {.landscape}
+```{=typst}
+#page(flipped: true)[
+```
 
 ![System landscape of the TVD. IT systems and organisations around the animal tracing database and the data flows between them, grouped by the domains agriculture, veterinary services and food safety. The figure is available in German only.](../assets/img/tvd_system_map_de.svg){#fig-system-map width="85%" fig-align="center" .lightbox}
 
-:::
+```{=typst}
+]
+```
 
 The Ordinance on Identitas AG and the animal movement database [@IdTVD-V] further sets out the content relating to animal movements, the tasks of Identitas AG and the rights of access to the data. The importance of identifying/marking farm animals goes far beyond the subject of animal disease and therefore also found its way into agricultural legislation [@LwG] (Agriculture Act LwG, Articles 165g, 177 and 185) and various associated ordinances. The animal movement data have become an indispensable component in implementing agricultural policy measures, for example animal-related direct payments [@DZV, Title 2, Chapter 5, Sections 7–9], the determination of nutrient flows or agri-environmental monitoring [@blw-agrarumweltmonitoring]. The data also serve as a basis for the structural survey of Swiss agriculture [@bfs-stru] and for agricultural statistics in general [@sbv-agristat]. @fig-system-map shows some of these data flows.
 
