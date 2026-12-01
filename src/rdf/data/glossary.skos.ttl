@@ -32,9 +32,9 @@ term:LINDAS a skos:Concept ;
     schema:alternateName "LINDAS"@de,
         "LINDAS"@en,
         "LINDAS"@fr ;
-    schema:description "Der offizielle Linked-Data-Dienst der Schweizer Bundesverwaltung, der als Triple Store fungiert."@de,
-        "The official Linked Data service of the Swiss Federal Administration, acting as a triple store."@en,
-        "Le service officiel de données liées de l'administration fédérale suisse, fonctionnant comme un triple store (magasin de triplets)."@fr .
+    schema:description "Mit LINDAS können öffentliche Verwaltungen ihre Daten in Form von Knowledge Graphs publizieren. LINDAS wird vom Schweizerischen Bundesarchiv betrieben ([lindas.admin.ch](https://lindas.admin.ch/))."@de,
+        "Linked Data Services LINDAS allow public administrations to publish their data in the form of Knowledge Graphs. LINDAS is operated by the Swiss Federal Archives ([lindas.admin.ch](https://lindas.admin.ch/))."@en,
+        "LINDAS permet aux administrations publiques de publier leurs données sous forme de graphes de connaissances. LINDAS est exploité par les Archives fédérales suisses ([lindas.admin.ch](https://lindas.admin.ch/))."@fr .
 
 term:RDF a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -45,9 +45,9 @@ term:RDF a skos:Concept ;
     schema:alternateName "RDF"@de,
         "RDF"@en,
         "RDF"@fr ;
-    schema:description "Ein zentraler Standard des World Wide Web Consortiums (W3C) zur Modellierung von Datenstrukturen im Web. Informationen werden nicht in klassischen Tabellen, sondern als vernetzte Graphen abgebildet."@de,
-        "A central standard of the World Wide Web Consortium (W3C) for modeling data structures on the Web. Information is represented as networked graphs rather than in traditional tables."@en,
-        "Une norme centrale du World Wide Web Consortium (W3C) pour la modélisation des structures de données sur le Web. Les informations ne sont pas représentées dans des tableaux classiques, mais sous forme de graphes interconnectés."@fr .
+    schema:description "Ein Framework zur Darstellung von Informationen im Web ([RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/))."@de,
+        "A framework for representing information in the Web ([RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/))."@en,
+        "Un cadre pour représenter des informations sur le Web ([RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/))."@fr .
 
 term:Triple a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -55,9 +55,9 @@ term:Triple a skos:Concept ;
     schema:name "Tripel"@de,
         "Triple"@en,
         "Triplet"@fr ;
-    schema:description "Die Grundstruktur einer Aussage in RDF, bestehend aus Subjekt, Prädikat und Objekt."@de,
-        "The basic structure of a statement in RDF, consisting of a subject, predicate, and object."@en,
-        "La structure de base d'une déclaration en RDF, composée d'un sujet, d'un prédicat et d'un objet."@fr .
+    schema:description "Ein RDF-Tripel besteht aus drei Komponenten: dem Subjekt, dem Prädikat und dem Objekt ([RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/))."@de,
+        "An RDF triple consists of three components: the subject, the predicate and the object ([RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/))."@en,
+        "Un triplet RDF se compose de trois éléments : le sujet, le prédicat et l'objet ([RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/))."@fr .
 
 # ==============================================================================
 # BEGRIFFE AUS DER SEMANTIKBESCHREIBUNG (Kapitel 3.1 des Hilfsmittels)
@@ -77,9 +77,9 @@ term:FarmManager a skos:Concept ;
     schema:name "Bewirtschafter"@de,
         "Farm manager"@en,
         "Exploitant"@fr ;
-    schema:description "Eine rechtliche Einheit, die das Geschäftsrisiko für einen Betrieb trägt (LBV Art. 2). Der Tierhaltende ist eine Form des Bewirtschafters, der Tiere hält (LBV Art. 11a)."@de,
-        "A legal unit that bears the business risk for a farm (LBV Art. 2). The animal keeper is a form of farm manager that keeps animals (LBV Art. 11a)."@en,
-        "Une unité juridique qui assume le risque économique d'une exploitation (OTerm art. 2). Le détenteur d'animaux est une forme d'exploitant qui détient des animaux (OTerm art. 11a)."@fr .
+    schema:description "Die natürliche oder juristische Person oder die Personengesellschaft, die einen Betrieb auf eigene Rechnung und Gefahr führt und damit das Geschäftsrisiko trägt (LBV Art. 2 Abs. 1)."@de,
+        "The natural or legal person or partnership that runs a farm on its own account and at its own risk and thus bears the business risk (LBV Art. 2 para. 1)."@en,
+        "Une personne physique ou morale, ou une société de personnes, qui gère une exploitation pour son compte et à ses risques et périls, et en assume ainsi le risque commercial (OTerm, art. 2, al. 1)."@fr .
 
 term:ReportingPerson a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -107,9 +107,9 @@ term:AnimalHolding a skos:Concept ;
     schema:name "Tierhaltung"@de,
         "Animal holding"@en,
         "Unité d'élevage"@fr ;
-    schema:description "In der Tierverkehrsdatenbank werden örtliche Einheiten «Tierhaltungen» genannt; sie sind zusätzlich über die TVD-Nummer identifiziert."@de,
-        "In the animal movement database, local units are called «animal holdings»; they are additionally identified by their TVD number."@en,
-        "Dans la banque de données sur le trafic des animaux, les unités locales sont appelées «unités d'élevage»; elles sont en outre identifiées par leur numéro BDTA."@fr .
+    schema:description "Tierhaltung nach TSV Art. 6 Bst. o: landwirtschaftliche Tierhaltungen nach LBV Art. 11, Wanderherden, Viehhandelsunternehmen mit Stallungen und Einrichtungen zum Halten von Tieren, Tierkliniken, Schlachtbetriebe, Viehmärkte, Viehauktionen, Viehausstellungen und ähnliche Veranstaltungen, nichtkommerzielle Tierhaltungen, Aquakulturbetriebe (IdTVD-V Art. 2 Bst. b)."@de,
+        "Animal holding within the meaning of TSV Art. 6 let. o: agricultural animal holdings within the meaning of LBV Art. 11, transhumant herds, livestock trading companies with stables and facilities for keeping animals, veterinary clinics, slaughterhouses, livestock markets, livestock auctions, livestock shows and similar events, non-commercial animal holdings, aquaculture operations (IdTVD-V Art. 2 let. b)."@en,
+        "Unité d'élevage au sens de l'art. 6, let. o, OFE : unités d'élevage agricoles au sens de l'art. 11 OTerm, troupeaux en transhumance, entreprises de marchand de bétail disposant de locaux de stabulation et d'installations destinés à la détention d'animaux, cliniques vétérinaires, abattoirs, marchés de bétail, ventes aux enchères de bétail, expositions de bétail et autres manifestations semblables, animaux détenus à titre non commercial, exploitations aquacoles (OId-BDTA, art. 2, let. b)."@fr .
 
 # ==============================================================================
 # ABKÜRZUNGEN
@@ -127,10 +127,8 @@ term:FederalOfficeForAgriculture a skos:Concept ;
         "Office fédéral de l'agriculture"@fr ;
     schema:alternateName "BLW"@de,
         "FOAG"@en,
-        "OFAG"@fr ;
-    schema:description "Das Bundesamt, das für die Agrarpolitik des Bundes zuständig ist."@de,
-        "The federal office responsible for the Confederation's agricultural policy."@en,
-        "L'office fédéral chargé de la politique agricole de la Confédération."@fr .
+        "OFAG"@fr .
+
 
 term:FederalStatisticalOffice a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -140,10 +138,8 @@ term:FederalStatisticalOffice a skos:Concept ;
         "Office fédéral de la statistique"@fr ;
     schema:alternateName "BFS"@de,
         "FSO"@en,
-        "OFS"@fr ;
-    schema:description "Das Bundesamt, das unter anderem das UID-Register und das Betriebs- und Unternehmensregister führt."@de,
-        "The federal office that, among other things, keeps the UID register and the Business and Enterprise Register."@en,
-        "L'office fédéral qui tient notamment le registre IDE et le Registre des entreprises et des établissements."@fr .
+        "OFS"@fr .
+
 
 term:AnimalMovementDatabase a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -154,9 +150,9 @@ term:AnimalMovementDatabase a skos:Concept ;
     schema:alternateName "TVD"@de,
         "TVD"@en,
         "BDTA"@fr ;
-    schema:description "Die nationale Datenbank, in der Nutztiere registriert und ihre Bewegungen und weiteren Ereignisse gemeldet werden. Sie wird von der Identitas AG betrieben."@de,
-        "The national database in which livestock is registered and its movements and other events are notified. It is operated by Identitas AG."@en,
-        "La banque de données nationale dans laquelle les animaux de rente sont enregistrés et leurs mouvements et autres événements sont annoncés. Elle est exploitée par Identitas SA."@fr .
+    schema:description "Die Tierverkehrsdatenbank (TVD) bildet die Grundlage für die Rückverfolgbarkeit der darin registrierten Tiere ([identitas.ch](https://www.identitas.ch/produkte/tvd))."@de,
+        "The animal movement database (TVD) forms the basis for the traceability of the animals registered in it ([identitas.ch](https://www.identitas.ch/produkte/tvd))."@en,
+        "La banque de données sur le trafic des animaux (BDTA) constitue la base de la traçabilité des animaux qui y sont enregistrés ([identitas.ch](https://www.identitas.ch/fr/produits/bdta))."@fr .
 
 term:BusinessAndEnterpriseRegister a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -167,9 +163,9 @@ term:BusinessAndEnterpriseRegister a skos:Concept ;
     schema:alternateName "BUR"@de,
         "BUR"@en,
         "REE"@fr ;
-    schema:description "Das Register des Bundesamts für Statistik mit den Unternehmen und Arbeitsstätten der Schweiz. Die BUR-Nummer identifiziert eine örtliche Einheit."@de,
-        "The Federal Statistical Office's register of the enterprises and local units in Switzerland. The BUR number identifies a local unit."@en,
-        "Le registre de l'Office fédéral de la statistique qui recense les entreprises et les établissements de Suisse. Le numéro REE identifie une unité locale."@fr .
+    schema:description "Das Betriebs- und Unternehmensregister (BUR) umfasst alle in der Schweiz tätigen Unternehmen und Betriebe ([bfs.admin.ch](https://www.bfs.admin.ch/de/unternehmensregister-bur))."@de,
+        "The Business and Enterprise Register (BUR) covers all enterprises and establishments active in Switzerland ([bfs.admin.ch](https://www.bfs.admin.ch/de/unternehmensregister-bur))."@en,
+        "Le registre des entreprises et des établissements (REE) comprend toutes les entreprises et tous les établissements actifs en Suisse ([bfs.admin.ch](https://www.bfs.admin.ch/de/unternehmensregister-bur))."@fr .
 
 term:BusinessIdentificationNumber a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -180,9 +176,9 @@ term:BusinessIdentificationNumber a skos:Concept ;
     schema:alternateName "UID"@de,
         "UID"@en,
         "IDE"@fr ;
-    schema:description "Die Nummer, mit der eine rechtliche Einheit im UID-Register des Bundesamts für Statistik eindeutig identifiziert wird."@de,
-        "The number that uniquely identifies a legal unit in the Federal Statistical Office's UID register."@en,
-        "Le numéro qui identifie de manière univoque une unité juridique dans le registre IDE de l'Office fédéral de la statistique."@fr .
+    schema:description "Die Unternehmens-Identifikationsnummer (UID) kennzeichnet jedes in der Schweiz tätige Unternehmen ([bfs.admin.ch](https://www.bfs.admin.ch/de/unternehmensidentifikation-uid))."@de,
+        "The business identification number (UID) identifies every enterprise active in Switzerland ([bfs.admin.ch](https://www.bfs.admin.ch/de/unternehmensidentifikation-uid))."@en,
+        "Le numéro d'identification des entreprises (IDE) identifie chaque entreprise active en Suisse ([bfs.admin.ch](https://www.bfs.admin.ch/de/unternehmensidentifikation-uid))."@fr .
 
 term:FederalBuildingIdentifier a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -192,10 +188,8 @@ term:FederalBuildingIdentifier a skos:Concept ;
         "Identificateur fédéral de bâtiment"@fr ;
     schema:alternateName "EGID"@de,
         "EGID"@en,
-        "EGID"@fr ;
-    schema:description "Die Nummer, mit der ein Gebäude im eidgenössischen Gebäude- und Wohnungsregister eindeutig identifiziert wird."@de,
-        "The number that uniquely identifies a building in the Federal Register of Buildings and Dwellings."@en,
-        "Le numéro qui identifie de manière univoque un bâtiment dans le Registre fédéral des bâtiments et des logements."@fr .
+        "EGID"@fr .
+
 
 term:UniversalEquineLifeNumber a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -206,9 +200,9 @@ term:UniversalEquineLifeNumber a skos:Concept ;
     schema:alternateName "UELN"@de,
         "UELN"@en,
         "UELN"@fr ;
-    schema:description "Die lebenslang gültige, international eindeutige Identifikationsnummer eines Equiden."@de,
-        "The lifelong, internationally unique identification number of an equid."@en,
-        "Le numéro d'identification d'un équidé, valable toute sa vie et unique au niveau international."@fr .
+    schema:description "Identifikationsnummer eines Equiden (IdTVD-V Art. 2 Bst. c Ziff. 2)."@de,
+        "Identification number of an equid (IdTVD-V Art. 2 let. c no. 2)."@en,
+        "Numéro d'identification d'un équidé (OId-BDTA, art. 2, let. c, ch. 2)."@fr .
 
 term:BovineSpongiformEncephalopathy a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -219,9 +213,9 @@ term:BovineSpongiformEncephalopathy a skos:Concept ;
     schema:alternateName "BSE"@de,
         "BSE"@en,
         "ESB"@fr ;
-    schema:description "Eine tödlich verlaufende, auf den Menschen übertragbare Tierseuche bei Rindern («Rinderwahnsinn»). Sie gab den Anstoss zum Aufbau der TVD."@de,
-        "A fatal animal disease of cattle that is transmissible to humans (\"mad cow disease\"). It prompted the creation of the TVD."@en,
-        "Une épizootie mortelle des bovins, transmissible à l'être humain («maladie de la vache folle»). Elle a été à l'origine de la création de la BDTA."@fr .
+    schema:description "Auszurottende Seuche (TSV Art. 3)."@de,
+        "Disease to be eradicated (TSV Art. 3)."@en,
+        "Épizootie à éradiquer (OFE, art. 3)."@fr .
 
 term:BovineViralDiarrhoea a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -232,9 +226,9 @@ term:BovineViralDiarrhoea a skos:Concept ;
     schema:alternateName "BVD"@de,
         "BVD"@en,
         "BVD"@fr ;
-    schema:description "Eine virale Tierseuche bei Rindern, die in der Schweiz bekämpft wird. Der BVD-Status gibt den Stand einer örtlichen Einheit bezüglich dieser Seuche an."@de,
-        "A viral animal disease of cattle that is being combated in Switzerland. The BVD status states the situation of a local unit with regard to this disease."@en,
-        "Une épizootie virale des bovins combattue en Suisse. Le statut BVD indique la situation d'une unité locale au regard de cette épizootie."@fr .
+    schema:description "Auszurottende Seuche (TSV Art. 3). Die TVD übernimmt den BVD-Status der Tiere und Tierhaltungen aus dem Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (IdTVD-V Art. 12 Bst. b Ziff. 1)."@de,
+        "Disease to be eradicated (TSV Art. 3). The TVD takes over the BVD status of animals and animal holdings from the information system for enforcement data of the public veterinary service (IdTVD-V Art. 12 let. b no. 1)."@en,
+        "Épizootie à éradiquer (OFE, art. 3). La BDTA reprend le statut BVD des animaux et des unités d'élevage du système d'information pour les données d'exécution du service vétérinaire public (OId-BDTA, art. 12, let. b, ch. 1)."@fr .
 
 term:LumpySkinDisease a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -245,9 +239,9 @@ term:LumpySkinDisease a skos:Concept ;
     schema:alternateName "LSD"@de,
         "LSD"@en,
         "DNC"@fr ;
-    schema:description "Eine virale Tierseuche bei Rindern (Hautknotenkrankheit), gegen die Tiere geimpft werden können."@de,
-        "A viral animal disease of cattle against which animals can be vaccinated."@en,
-        "Une épizootie virale des bovins contre laquelle les animaux peuvent être vaccinés."@fr .
+    schema:description "Hochansteckende Seuche, in der TSV als «Dermatitis nodularis (Lumpy skin disease)» aufgeführt (TSV Art. 2)."@de,
+        "Highly contagious disease, listed in the TSV as «Dermatitis nodularis (Lumpy skin disease)» (TSV Art. 2)."@en,
+        "Épizootie hautement contagieuse, mentionnée dans l'OFE comme «dermatose nodulaire contagieuse (lumpy skin disease)» (OFE, art. 2)."@fr .
 
 term:AgriculturalTerminologyOrdinance a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -258,9 +252,9 @@ term:AgriculturalTerminologyOrdinance a skos:Concept ;
     schema:alternateName "LBV"@de,
         "LBV"@en,
         "OTerm"@fr ;
-    schema:description "Die Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen. Sie definiert unter anderem den Bewirtschafter und den Betrieb."@de,
-        "The ordinance on agricultural terminology and the recognition of farm types. Among other things, it defines the farm manager and the farm."@en,
-        "L'ordonnance sur la terminologie agricole et la reconnaissance des formes d'exploitation. Elle définit notamment l'exploitant et l'exploitation."@fr .
+    schema:description "Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen ([SR 910.91](https://www.fedlex.admin.ch/eli/cc/1999/13/de))."@de,
+        "Ordinance on agricultural terminology and the recognition of farm types ([SR 910.91](https://www.fedlex.admin.ch/eli/cc/1999/13/de))."@en,
+        "Ordonnance sur la terminologie agricole et la reconnaissance des formes d'exploitation ([RS 910.91](https://www.fedlex.admin.ch/eli/cc/1999/13/fr))."@fr .
 
 term:AnimalByProductsOrdinance a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -271,9 +265,48 @@ term:AnimalByProductsOrdinance a skos:Concept ;
     schema:alternateName "VTNP"@de,
         "VTNP"@en,
         "VTNP"@fr ;
-    schema:description "Die Verordnung, die regelt, wie tierische Nebenprodukte wie Schlachtabfälle oder verendete Tiere entsorgt und verwertet werden."@de,
-        "The ordinance that governs how animal by-products such as slaughter waste or fallen animals are disposed of and used. Figure 1 uses the German abbreviation."@en,
-        "L'ordonnance qui règle l'élimination et la valorisation des sous-produits animaux tels que les déchets d'abattage ou les animaux morts. La figure 1 utilise l'abréviation allemande."@fr .
+    schema:description "Verordnung über tierische Nebenprodukte ([SR 916.441.22](https://www.fedlex.admin.ch/eli/cc/2011/372/de))."@de,
+        "Ordinance on Animal By-Products ([SR 916.441.22](https://www.fedlex.admin.ch/eli/cc/2011/372/de)). Figure 1 uses the German abbreviation."@en,
+        "Ordonnance concernant les sous-produits animaux ([RS 916.441.22](https://www.fedlex.admin.ch/eli/cc/2011/372/fr)). La figure 1 utilise l'abréviation allemande."@fr .
+
+term:AnimalDiseasesOrdinance a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Tierseuchenverordnung"@de,
+        "Animal Diseases Ordinance"@en,
+        "Ordonnance sur les épizooties"@fr ;
+    schema:alternateName "TSV"@de,
+        "TSV"@en,
+        "OFE"@fr ;
+    schema:description "[SR 916.401](https://www.fedlex.admin.ch/eli/cc/1995/3716_3716_3716/de)"@de,
+        "[SR 916.401](https://www.fedlex.admin.ch/eli/cc/1995/3716_3716_3716/de)"@en,
+        "[RS 916.401](https://www.fedlex.admin.ch/eli/cc/1995/3716_3716_3716/fr)"@fr .
+
+term:IdentitasAndAnimalMovementDatabaseOrdinance a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Verordnung über die Identitas AG und die Tierverkehrsdatenbank"@de,
+        "Ordinance on Identitas AG and the animal movement database"@en,
+        "Ordonnance relative à Identitas SA et à la banque de données sur le trafic des animaux"@fr ;
+    schema:alternateName "IdTVD-V"@de,
+        "IdTVD-V"@en,
+        "OId-BDTA"@fr ;
+    schema:description "[SR 916.404.1](https://www.fedlex.admin.ch/eli/cc/2021/751/de)"@de,
+        "[SR 916.404.1](https://www.fedlex.admin.ch/eli/cc/2021/751/de)"@en,
+        "[RS 916.404.1](https://www.fedlex.admin.ch/eli/cc/2021/751/fr)"@fr .
+
+term:AgriculturalPolicyInformationSystem a skos:Concept ;
+    skos:inScheme term:ConceptScheme ;
+    skos:topConceptOf term:ConceptScheme ;
+    schema:name "Agrarpolitisches Informationssystem"@de,
+        "Agricultural policy information system"@en,
+        "Système d'information sur la politique agricole"@fr ;
+    schema:alternateName "AGIS"@de,
+        "AGIS"@en,
+        "SIPA"@fr ;
+    schema:description "Informationssystem für Betriebs-, Struktur- und Beitragsdaten ([BLW](https://www.blw.admin.ch/de/anwendung-agis))."@de,
+        "Information system for farm, structural and contribution data ([FOAG](https://www.blw.admin.ch/de/anwendung-agis))."@en,
+        "Système d'information pour les données sur les exploitations, les structures et les contributions ([OFAG](https://www.blw.admin.ch/de/anwendung-agis))."@fr .
 
 term:LivestockUnit a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -284,9 +317,9 @@ term:LivestockUnit a skos:Concept ;
     schema:alternateName "GVE"@de,
         "GVE"@en,
         "GVE"@fr ;
-    schema:description "Eine Masseinheit, mit der Tiere verschiedener Arten und Kategorien vergleichbar gemacht werden, z.B. für die Direktzahlungen."@de,
-        "A unit of measurement that makes animals of different species and categories comparable, e.g. for direct payments. Figure 1 uses the German abbreviation."@en,
-        "Une unité de mesure qui permet de comparer des animaux de différentes espèces et catégories, p. ex. pour les paiements directs. La figure 1 utilise l'abréviation allemande."@fr .
+    schema:description "Einheit, in welche die landwirtschaftlichen Nutztiere der verschiedenen Kategorien umgerechnet werden; die Faktoren stehen im Anhang der LBV (LBV Art. 27 Abs. 1)."@de,
+        "Unit into which agricultural livestock of the various categories is converted; the factors are set out in the annex to the LBV (LBV Art. 27 para. 1). Figure 1 uses the German abbreviation."@en,
+        "Unité dans laquelle les animaux de rente des diverses catégories sont convertis à l'aide des coefficients fixés à l'annexe de l'OTerm (OTerm, art. 27, al. 1). La figure 1 utilise l'abréviation allemande."@fr .
 
 term:ApplicationProgrammingInterface a skos:Concept ;
     skos:inScheme term:ConceptScheme ;
@@ -323,6 +356,6 @@ term:InternationalizedResourceIdentifier a skos:Concept ;
     schema:alternateName "IRI"@de,
         "IRI"@en,
         "IRI"@fr ;
-    schema:description "Ein weltweit eindeutiger Name für eine Ressource, der wie eine Webadresse aufgebaut ist."@de,
-        "A globally unique name for a resource, structured like a web address."@en,
-        "Un nom unique au niveau mondial pour une ressource, construit comme une adresse web."@fr .
+    schema:description "Eine Unicode-Zeichenkette, die der in RFC 3987 definierten Syntax entspricht ([RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/))."@de,
+        "A Unicode string that conforms to the syntax defined in RFC 3987 ([RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/))."@en,
+        "Une chaîne de caractères Unicode conforme à la syntaxe définie dans la RFC 3987 ([RDF 1.1 Concepts](https://www.w3.org/TR/rdf11-concepts/))."@fr .
