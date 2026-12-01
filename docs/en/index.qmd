@@ -28,31 +28,41 @@ The BSE experience led to the establishment of a national animal movement databa
 
 While only cattle were subject to reporting from 1999, pigs and equids followed from 2011, although pigs are to this day not reported as individual animals. From 2014 and 2020 respectively, the obligation to report to the TVD also applied to small ruminants (sheep and goats). At the beginning, in 2014, this concerned only the slaughterhouses. Since 2014 there has also been an obligation to report poultry [@TVD-Verordnung, version of 1 January 2014, p. 20]. Since January 2020, keepers of small ruminants have been included in individual animal reporting as well [@IdTVD-V, Annex 1]. The identification and marking of cloven-hoofed animals with ear tags, the individual registration of cattle, sheep and goats in the TVD, and the reporting of animal arrivals, animal departures (an animal leaves a holding alive), births, imports, exports, slaughter, on-farm slaughter and death (an animal is deregistered as no longer living) are mandatory for all animal keepers in Switzerland [@TSG, Art. 14 and 15a]. Reports are also subject to statutory reporting deadlines [@TSV, Art. 14].
 
-The TVD is part of a system landscape spanning agriculture, veterinary affairs and food safety. The central entry point is the Agate portal [@blw-agate], with the agricultural policy information system AGIS [@blw-agis] at its centre. @fig-system-map shows the IT systems and organisations around the TVD and the data that flows between them.
+The TVD is part of a system landscape spanning agriculture, veterinary affairs and food safety. The central entry point is the Agate portal [@blw-agate]. @fig-system-map shows the IT systems and organisations around the TVD and the data that flows between them.
 
-![System landscape of the TVD. IT systems, services and organisations around the animal tracing database and the data flows between them. The figure is available in German only.](../assets/img/tvd_subgraph.svg){#fig-system-map width="100%" .lightbox}
+```{=typst}
+#page(flipped: true)[
+```
 
-The Ordinance on Identitas AG and the animal movement database [@IdTVD-V] further sets out the content relating to animal movements, the tasks of Identitas AG and the rights of access to the data. The importance of identifying/marking farm animals goes far beyond the subject of animal disease and therefore also found its way into agricultural legislation [@LwG] (Agriculture Act LwG, Articles 165g, 177 and 185) and various associated ordinances. The animal movement data have become an indispensable component in implementing agricultural policy measures, for example animal-related direct payments [@DZV, Title 2, Chapter 5, Sections 7–9], the determination of nutrient flows or agri-environmental monitoring [@blw-agrarumweltmonitoring]. The data also serve as a basis for the structural survey of Swiss agriculture [@bfs-stru] and for agricultural statistics in general [@sbv-agristat].
+![System landscape of the TVD. IT systems and organisations around the animal tracing database and the data flows between them, grouped by the domains agriculture, veterinary services and food safety. The figure is available in German only.](../assets/img/tvd_system_map_de.svg){#fig-system-map width="85%" fig-align="center" .lightbox}
+
+```{=typst}
+]
+```
+
+The Ordinance on Identitas AG and the animal movement database [@IdTVD-V] further sets out the content relating to animal movements, the tasks of Identitas AG and the rights of access to the data. The importance of identifying/marking farm animals goes far beyond the subject of animal disease and therefore also found its way into agricultural legislation [@LwG] (Agriculture Act LwG, Articles 165g, 177 and 185) and various associated ordinances. The animal movement data have become an indispensable component in implementing agricultural policy measures, for example animal-related direct payments [@DZV, Title 2, Chapter 5, Sections 7–9], the determination of nutrient flows or agri-environmental monitoring [@blw-agrarumweltmonitoring]. The data also serve as a basis for the structural survey of Swiss agriculture [@bfs-stru] and for agricultural statistics in general [@sbv-agristat]. @fig-system-map shows some of these data flows.
 
 Animal movement reporting quickly became established along the entire food value chain as well. Programmes with animal welfare, traceability and origin commitments rely on it [@proviande-herkunft; @identitas-labelbase]. The variety of animal information from animal movement reporting is also reflected in the publicly available datasets of the Tierstatistik open data platform [@identitas-tierstatistik].
 
-The technical interface description in this document is based on the technical service description AnimalTracing v1.32 and on the openAPI specification v1.0 [@animaltracing-openapi].
+The technical interface description in this document is based on the technical service description AnimalTracing v1.32.1 and on the openAPI specification v1.0 [@animaltracing-openapi].
 
 ## References {#sec-references}
 
 Interfaces: AnimalTracing API, technical service description AnimalTracing
 
-# Namespaces {#sec-namespaces}
+# Short names and namespaces {#sec-namespaces}
 
-@tbl-namespaces lists the prefixes and namespaces used in this document. A prefix stands for a namespace IRI, the common beginning of the IRIs of a vocabulary. The Turtle specification describes how such [*prefixed names*](https://www.w3.org/TR/turtle/#prefixed-name) are resolved [@Turtle].
+In the diagram and the tables, classes, attributes and values are referred to by short names, e.g. `:animal` or `eCH-0261:LocalUnit`. The part before the colon is a prefix. It stands for the beginning of a globally unique name, a so-called IRI, which is structured like a web address. @tbl-namespaces shows all prefixes used in this document. The full IRI of `genus:Cattle` is <https://agriculture.ld.admin.ch/eCH-0309/1/genus/Cattle>. An IRI is first and foremost a name. Whether it can also be opened depends on whether its publisher provides information at that address. The IRIs of this document (with the namespace `https://agriculture.ld.admin.ch/eCH-0309/1/`) are provided by the FOAG on LINDAS, the federal Linked Data Service. They can therefore be opened. Prefixes such as `eCH-0261:` show that a term is taken from another standard, in this case eCH-0261 [@eCH-0261:1.1.0]. The namespace is defined by eCH-0261 itself, but nothing can be retrieved at these IRIs. The Turtle specification describes how such [*prefixed names*](https://www.w3.org/TR/turtle/#prefixed-name) are resolved [@Turtle].
 
 {{< include namespaces.md >}}
 
 # Data Model {#sec-data-model}
 
+The data model describes the TVD data at the semantic, subject-matter level. It therefore does not cover every field of the TVD interface. Extensive code lists such as the breeds are not listed. [Annex D](#sec-appendix-d) shows how the attributes described correspond to the TVD interface.
+
 ![UML diagram of the eCH-0309 data model.](../assets/img/uml.png){#fig-uml width="100%" .lightbox}
 
-@fig-uml shows the classes of the data model and their relationships. Each rectangle is a class and the lines inside it are its attributes; the square brackets state how many values are permitted, from the minimum to the maximum — `[1..1]` means exactly one value, `[0..1]` at most one. An arrow leads to the class being referred to and carries the name of the relationship; several relationships between the same two classes share one arrow. The line with the triangle connects a class to its superclass, at which the triangle points: a ruminant and an equid are each an individual animal and have, in addition to the attributes shown, all attributes of the individual animal, which are not repeated in the diagram. Attributes with a code list are drawn like all the others; the permitted values are given in @sec-code-lists. The diagram states neither datatypes nor descriptions; those follow in the sections on the individual classes.
+@fig-uml shows the classes of the data model and their relationships. Each rectangle represents a class. The classes list selected attributes with the minimum and the maximum number of values: `[1..1]` means exactly one value, `[0..1]` at most one. The arrows describe the relationships between two classes. An arrow leads from the class that has the relationship to the class being referred to. It carries the name of the relationship as used in the tables on the individual classes and in the data. The number applies in the direction of the arrow: `:animal [1..1]` means that an individual animal notification refers to exactly one individual animal. No number is given for the opposite direction; usually there can be any number, so any number of notifications can refer to one individual animal. Where the number depends on the livestock species, the diagram shows the general case; the exact rules are given in the sections on the individual classes. Several relationships between the same classes are shown in one arrow. The line with the triangle connects a class to its superclass, at which the triangle points: a ruminant and an equid are each an individual animal and have, in addition to the attributes shown, all attributes of the individual animal. The attributes are described in the sections on the individual classes, the permitted values of the code lists in @sec-code-lists.
 
 {{< include entities.md >}}
 
@@ -95,10 +105,10 @@ These provisions shall apply to the standards prepared by eCH only, however, not
 | Name                     | Organisation                              |
 |:-------------------------|:------------------------------------------|
 | Jaquelino Barbosa        | Qualitas AG                               |
-| Florian Frauchiger       | eOperations Schweiz AG                    |
+| Florian Frauchiger       | Geschäftsstelle IKT VSKT                  |
 | Daniela Hadorn Schneider | Federal Food Safety and Veterinary Office |
 | David Joller             | Identitas AG                              |
-| Christoph Keller         | Canton of Bern                            |
+| Christoph Keller         | VSKT                                      |
 | Damian Oswald            | Federal Office for Agriculture            |
 | Matthieu Perthuis        | GS1 Switzerland                           |
 | Sara Schärrer            | Federal Food Safety and Veterinary Office |
@@ -114,6 +124,10 @@ These provisions shall apply to the standards prepared by eCH only, however, not
 {{< include glossary.md >}}
 
 # Annex D - Mapping to the TVD interface {#sec-appendix-d .appendix}
+
+@tbl-animaltracing-attributes shows, for each class and attribute of the data model, the corresponding field of the openAPI interface AnimalTracing [@animaltracing-openapi]. For a class, the schema of the interface is given; for an attribute, the field in the form `Schema.field`. Where an attribute shows only the name of an enum, such as `EnumGenus`, its values come from that enum. Where the fields differ by livestock species, all of them are listed. A dash means that the openAPI interface contains no corresponding field. This applies to the group notifications for pigs and poultry and to the notifications on equids. These are described only in the AnimalTracing web service (technical service description v1.32.1).
+
+{{< include animaltracing-attributes.md >}}
 
 For the code lists in @tbl-animaltracing-enums, the code of a value is the member of the same name of an enum of the TVD interface AnimalTracing.
 

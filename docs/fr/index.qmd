@@ -28,31 +28,41 @@ L'expérience de l'ESB a conduit en 1999 à la création d'une banque de donnée
 
 Si seuls les bovins étaient soumis à l'obligation d'annonce à partir de 1999, les porcs et les équidés ont suivi dès 2011, même si les porcs ne font aujourd'hui encore pas l'objet d'annonces par animal individuel. À partir de 2014, respectivement de 2020, l'obligation d'annonce à la BDTA s'est également appliquée aux petits ruminants (moutons et chèvres). Au début, en 2014, elle ne concernait que les abattoirs. Depuis 2014, il existe également une obligation d'annonce pour la volaille [@TVD-Verordnung, version du 1er janvier 2014, p. 20]. Depuis janvier 2020, les détenteurs de petits ruminants sont eux aussi intégrés dans le système d'annonce des animaux individuels [@IdTVD-V, annexe 1]. L'identification et le marquage des animaux à onglons au moyen de marques auriculaires, l'enregistrement individuel des bovins, des moutons et des chèvres dans la BDTA, ainsi que l'annonce des entrées, des sorties (l'animal quitte vivant une unité d'élevage), des naissances, des importations, des exportations, des abattages, des abattages à la ferme et des morts (l'animal est désannoncé comme n'étant plus vivant) sont obligatoires pour tous les détenteurs d'animaux en Suisse [@TSG, art. 14 et 15a]. Les annonces sont en outre soumises à des délais légaux [@TSV, art. 14].
 
-La BDTA fait partie d'un paysage systémique regroupant l'agriculture, les affaires vétérinaires et la sécurité alimentaire. Le portail Agate [@blw-agate] en constitue la porte d'entrée centrale, avec au cœur le système d'information sur la politique agricole AGIS [@blw-agis]. La @fig-system-map présente les systèmes informatiques et les organisations qui entourent la BDTA ainsi que les données échangées entre eux.
+La BDTA fait partie d'un paysage systémique regroupant l'agriculture, les affaires vétérinaires et la sécurité alimentaire. Le portail Agate [@blw-agate] en constitue la porte d'entrée centrale. La @fig-system-map présente les systèmes informatiques et les organisations qui entourent la BDTA ainsi que les données échangées entre eux.
 
-![Paysage systémique de la BDTA. Systèmes informatiques, services et organisations qui entourent la banque de données sur le trafic des animaux et flux de données entre eux. La figure n'existe qu'en allemand.](../assets/img/tvd_subgraph.svg){#fig-system-map width="100%" .lightbox}
+```{=typst}
+#page(flipped: true)[
+```
 
-L'ordonnance sur Identitas SA et la banque de données sur le trafic des animaux [@IdTVD-V] précise les contenus relatifs au trafic des animaux, les tâches d'Identitas SA ainsi que les droits d'accès aux données. L'importance de l'identification/du marquage des animaux de rente dépasse largement la problématique des épizooties et a donc également trouvé sa place dans la législation agricole [@LwG] (loi sur l'agriculture LAgr, art. 165g, 177 et 185) et dans diverses ordonnances associées. Les données issues du trafic des animaux sont devenues un élément indispensable de la mise en œuvre des mesures de politique agricole, par exemple les paiements directs liés aux animaux [@DZV, titre 2, chapitre 5, sections 7 à 9], la détermination des flux d'éléments nutritifs ou le monitoring agroenvironnemental [@blw-agrarumweltmonitoring]. Ces données servent en outre de base au relevé des structures de l'agriculture suisse [@bfs-stru] et, plus généralement, à la statistique agricole [@sbv-agristat].
+![Paysage systémique de la BDTA. Systèmes informatiques et organisations qui entourent la banque de données sur le trafic des animaux et flux de données entre eux, regroupés selon les domaines agriculture, affaires vétérinaires et sécurité alimentaire. La figure n'existe qu'en allemand.](../assets/img/tvd_system_map_de.svg){#fig-system-map width="85%" fig-align="center" .lightbox}
+
+```{=typst}
+]
+```
+
+L'ordonnance sur Identitas SA et la banque de données sur le trafic des animaux [@IdTVD-V] précise les contenus relatifs au trafic des animaux, les tâches d'Identitas SA ainsi que les droits d'accès aux données. L'importance de l'identification/du marquage des animaux de rente dépasse largement la problématique des épizooties et a donc également trouvé sa place dans la législation agricole [@LwG] (loi sur l'agriculture LAgr, art. 165g, 177 et 185) et dans diverses ordonnances associées. Les données issues du trafic des animaux sont devenues un élément indispensable de la mise en œuvre des mesures de politique agricole, par exemple les paiements directs liés aux animaux [@DZV, titre 2, chapitre 5, sections 7 à 9], la détermination des flux d'éléments nutritifs ou le monitoring agroenvironnemental [@blw-agrarumweltmonitoring]. Ces données servent en outre de base au relevé des structures de l'agriculture suisse [@bfs-stru] et, plus généralement, à la statistique agricole [@sbv-agristat]. La @fig-system-map montre certains de ces flux de données.
 
 Le système d'annonce du trafic des animaux s'est rapidement imposé tout au long de la chaîne de valeur alimentaire. Les programmes assortis de promesses en matière de bien-être animal, de traçabilité et de provenance s'y appuient [@proviande-herkunft; @identitas-labelbase]. La diversité des informations sur les animaux issues du système d'annonce du trafic des animaux se reflète également dans les jeux de données publiquement disponibles de la plateforme Open Data Tierstatistik [@identitas-tierstatistik].
 
-La description technique des interfaces figurant dans le présent document se fonde sur la description technique de service AnimalTracing v1.32 ainsi que sur la spécification openAPI v1.0 [@animaltracing-openapi].
+La description technique des interfaces figurant dans le présent document se fonde sur la description technique de service AnimalTracing v1.32.1 ainsi que sur la spécification openAPI v1.0 [@animaltracing-openapi].
 
 ## Renvois {#sec-references}
 
 Interfaces: AnimalTracing API, description technique de service AnimalTracing
 
-# Espaces de noms {#sec-namespaces}
+# Noms abrégés et espaces de noms {#sec-namespaces}
 
-Le @tbl-namespaces énumère les préfixes et les espaces de noms utilisés dans ce document. Un préfixe tient lieu d'une IRI d'espace de noms, le début commun des IRI d'un vocabulaire. La spécification Turtle décrit comment ces [*prefixed names*](https://www.w3.org/TR/turtle/#prefixed-name) sont résolus [@Turtle].
+Dans le diagramme et les tableaux, les classes, les attributs et les valeurs sont désignés par des noms abrégés, p. ex. `:animal` ou `eCH-0261:LocalUnit`. La partie qui précède les deux-points est un préfixe. Il représente le début d'un nom unique au niveau mondial, appelé IRI, qui est construit comme une adresse web. Le @tbl-namespaces présente tous les préfixes utilisés dans le présent document. L'IRI complète de `genus:Cattle` est <https://agriculture.ld.admin.ch/eCH-0309/1/genus/Cattle>. Une IRI est avant tout un nom. Elle ne peut être consultée que si son éditeur met des informations à disposition à cette adresse. Les IRI du présent document (avec l'espace de noms `https://agriculture.ld.admin.ch/eCH-0309/1/`) sont mises à disposition par l'OFAG sur LINDAS, le service Linked Data de la Confédération. Elles peuvent donc être consultées. Les préfixes tels que `eCH-0261:` indiquent qu'un terme est repris d'un autre standard, en l'occurrence eCH-0261 [@eCH-0261:1.1.0]. L'espace de noms est défini par eCH-0261 lui-même, mais rien n'est consultable à ces IRI. La spécification Turtle décrit comment ces [*prefixed names*](https://www.w3.org/TR/turtle/#prefixed-name) sont résolus [@Turtle].
 
 {{< include namespaces.md >}}
 
 # Modèle de données {#sec-data-model}
 
+Le modèle de données décrit les données de la BDTA au niveau sémantique, c'est-à-dire métier. Il ne couvre donc pas tous les champs de l'interface de la BDTA. Les domaines de valeurs étendus, comme les races, ne sont pas énumérés. La correspondance entre les attributs décrits et l'interface de la BDTA figure à l'[annexe D](#sec-appendix-d).
+
 ![Diagramme UML du modèle de données eCH-0309.](../assets/img/uml.png){#fig-uml width="100%" .lightbox}
 
-La @fig-uml présente les classes du modèle de données et leurs relations. Chaque rectangle est une classe, les lignes qu'il contient sont ses attributs; les crochets indiquent le nombre de valeurs admises, du minimum au maximum — `[1..1]` signifie exactement une valeur, `[0..1]` au plus une. Une flèche mène à la classe vers laquelle le renvoi est fait et porte le nom de la relation; plusieurs relations entre les deux mêmes classes se partagent une flèche. La ligne munie d'un triangle relie une classe à sa classe supérieure, vers laquelle le triangle pointe: un ruminant et un équidé sont chacun un animal individuel et possèdent, outre les attributs représentés, tous les attributs de l'animal individuel, qui ne sont pas répétés dans le diagramme. Les attributs assortis d'un domaine de valeurs sont représentés comme tous les autres; les valeurs admises figurent au @sec-code-lists. Le diagramme n'indique ni les types de données ni les descriptions: celles-ci suivent dans les sections consacrées aux différentes classes.
+La @fig-uml présente les classes du modèle de données et leurs relations. Chaque rectangle représente une classe. Les classes contiennent une sélection d'attributs avec le nombre minimal et maximal de valeurs: `[1..1]` signifie exactement une valeur, `[0..1]` au plus une. Les flèches décrivent les relations entre deux classes. Une flèche mène de la classe qui possède la relation à la classe vers laquelle le renvoi est fait. Elle porte le nom de la relation tel qu'il est utilisé dans les tableaux consacrés aux différentes classes et dans les données. Le nombre s'applique dans le sens de la flèche: `:animal [1..1]` signifie qu'une notification d'animal individuel se rapporte à exactement un animal individuel. Aucun nombre n'est indiqué pour le sens inverse; le plus souvent, il peut y en avoir un nombre quelconque, ainsi un nombre quelconque de notifications peut se rapporter à un animal individuel. Lorsque le nombre dépend de l'espèce d'animal de rente, le diagramme montre le cas général; les règles exactes figurent dans les sections consacrées aux différentes classes. Plusieurs relations entre les mêmes classes sont représentées par une seule flèche. La ligne munie d'un triangle relie une classe à sa classe supérieure, vers laquelle le triangle pointe: un ruminant et un équidé sont chacun un animal individuel et possèdent, outre les attributs représentés, tous les attributs de l'animal individuel. Les attributs sont décrits dans les sections consacrées aux différentes classes, les valeurs admises des domaines de valeurs à la @sec-code-lists.
 
 {{< include entities.md >}}
 
@@ -95,10 +105,10 @@ Ces dispositions ne s'appliquent toutefois qu'aux standards élaborés par eCH, 
 | Nom                      | Organisation                                                           |
 |:-------------------------|:-----------------------------------------------------------------------|
 | Jaquelino Barbosa        | Qualitas AG                                                            |
-| Florian Frauchiger       | eOperations Schweiz AG                                                 |
+| Florian Frauchiger       | Bureau TIC pour l’ASVC                                                 |
 | Daniela Hadorn Schneider | Office fédéral de la sécurité alimentaire et des affaires vétérinaires |
 | David Joller             | Identitas SA                                                           |
-| Christoph Keller         | Canton de Berne                                                        |
+| Christoph Keller         | ASVC                                                                   |
 | Damian Oswald            | Office fédéral de l'agriculture                                        |
 | Matthieu Perthuis        | GS1 Switzerland                                                        |
 | Sara Schärrer            | Office fédéral de la sécurité alimentaire et des affaires vétérinaires |
@@ -114,6 +124,10 @@ Ces dispositions ne s'appliquent toutefois qu'aux standards élaborés par eCH, 
 {{< include glossary.md >}}
 
 # Annexe D - Correspondance avec l'interface de la BDTA {#sec-appendix-d .appendix}
+
+Le @tbl-animaltracing-attributes indique, pour chaque classe et chaque attribut du modèle de données, le champ correspondant de l'interface openAPI AnimalTracing [@animaltracing-openapi]. Pour une classe, le schéma de l'interface est indiqué; pour un attribut, le champ sous la forme `Schéma.champ`. Lorsqu'un attribut ne mentionne que le nom d'une énumération, p. ex. `EnumGenus`, ses valeurs proviennent de cette énumération. Lorsque les champs diffèrent selon l'espèce d'animal de rente, ils sont tous indiqués. Un tiret signifie que l'interface openAPI ne contient pas de champ correspondant. C'est le cas des notifications de groupe pour les porcs et la volaille ainsi que des notifications concernant les équidés. Celles-ci ne sont décrites que dans le service web AnimalTracing (description technique de service v1.32.1).
+
+{{< include animaltracing-attributes.md >}}
 
 Pour les domaines de valeurs du @tbl-animaltracing-enums, le code d'une valeur est l'élément du même nom d'une énumération de l'interface AnimalTracing de la BDTA.
 

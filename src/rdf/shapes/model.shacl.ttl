@@ -91,10 +91,10 @@ eCH-0261:LegalUnit a sh:NodeShape, rdfs:Class ;
         "Legal unit"@en,
         "Unité juridique"@fr,
         "Unità giuridica"@it ;
-    rdfs:comment "Die rechtliche Einheit nach eCH-0108 ist eine juristische Person (z.B. Aktiengesellschaft, GmbH), eine Personengesellschaft (z.B. Kollektivgesellschaft) oder eine selbstständigerwerbende natürliche Person, die dem Bundesgesetz über die Unternehmens-Identifikationsnummer (UIDG) unterstellt ist und einen Eintrag im UID-Register aufweist. Sie identifiziert z.B. das Steuersubjekt für Steuerbehörden oder die beitragspflichtige Person für Sozialversicherungsbeiträge. Die rechtliche Einheit wird mit der UID identifiziert. Nur wenn das Unternehmen ein «Einzelunternehmen» ist, ist der Bewirtschafter zugleich eine natürliche Person. Das Mastersystem für diese Daten ist das UID-Register des BFS; das landwirtschaftliche Informationssystem bezieht die Daten aus diesem Register über eine Schnittstelle. Der Tierhaltende und der Equideneigentümer sind die beiden Ausprägungen der rechtlichen Einheit, die in diesem Hilfsmittel vorkommen. Die Attribute sind in [eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), Kapitel 3.1 und 3.2, sowie in [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), Kapitel 3.1, beschrieben."@de,
-        "A legal unit as defined in eCH-0108 is a legal entity (e.g. a public limited company or a limited liability company), a partnership (e.g. a general partnership) or a self-employed natural person that is subject to the federal act on the business identification number (UIDG) and has an entry in the UID register. It identifies, for example, the taxable entity for the tax authorities or the person liable for social insurance contributions. The legal unit is identified by its UID. Only where the enterprise is a «sole proprietorship» is the farm manager at the same time a natural person. The master system for this data is the FSO's UID register; the agricultural information system obtains the data from that register through an interface. The animal keeper and the equid owner are the two forms of legal unit that occur in this document. The attributes are described in [eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), chapters 3.1 and 3.2, and in [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), chapter 3.1."@en,
-        "L'unité juridique au sens de l'eCH-0108 est une personne morale (p. ex. société anonyme, Sàrl), une société de personnes (p. ex. société en nom collectif) ou une personne physique exerçant une activité indépendante qui est soumise à la loi fédérale sur le numéro d'identification des entreprises (LIDE) et qui est inscrite au registre IDE. Elle identifie par exemple le sujet fiscal pour les autorités fiscales ou la personne assujettie aux cotisations d'assurances sociales. L'unité juridique est identifiée par son IDE. Ce n'est que lorsque l'entreprise est une «entreprise individuelle» que l'exploitant est en même temps une personne physique. Le système maître de ces données est le registre IDE de l'OFS ; le système d'information agricole obtient les données de ce registre via une interface. Le détenteur d'animaux et le propriétaire d'équidés sont les deux formes d'unité juridique qui apparaissent dans le présent document. Les attributs sont décrits dans l'[eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), chapitres 3.1 et 3.2, ainsi que dans l'[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), chapitre 3.1."@fr,
-        "L'unità giuridica ai sensi dell'eCH-0108 è una persona giuridica (p. es. società anonima, Sagl), una società di persone (p. es. società in nome collettivo) o una persona fisica che esercita un'attività indipendente, soggetta alla legge federale sul numero d'identificazione delle imprese (LIDI) e iscritta nel registro IDI. Essa identifica ad esempio il soggetto fiscale per le autorità fiscali o la persona tenuta a versare i contributi alle assicurazioni sociali. L'unità giuridica è identificata dal suo IDI. Soltanto se l'impresa è una «ditta individuale» il gestore è al contempo una persona fisica. Il sistema master di questi dati è il registro IDI dell'UST; il sistema d'informazione agricolo ottiene i dati da tale registro tramite un'interfaccia. Il detentore di animali e il proprietario di equidi sono le due forme di unità giuridica che compaiono in questo documento. Gli attributi sono descritti nell'[eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), capitoli 3.1 e 3.2, e nell'[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), capitolo 3.1."@it ;
+    rdfs:comment "Die rechtliche Einheit nach eCH-0108 ist eine juristische Person (z.B. Aktiengesellschaft, GmbH), eine Personengesellschaft (z.B. Kollektivgesellschaft) oder eine selbstständigerwerbende natürliche Person, die dem Bundesgesetz über die Unternehmens-Identifikationsnummer (UIDG) unterstellt ist und einen Eintrag im UID-Register aufweist. Sie identifiziert z.B. das Steuersubjekt für Steuerbehörden oder die beitragspflichtige Person für Sozialversicherungsbeiträge. Die rechtliche Einheit wird mit der UID identifiziert. Das Mastersystem für diese Daten ist das UID-Register des BFS. Die kantonalen Landwirtschaftssysteme übernehmen die UID von dort und liefern sie an AGIS, aus dem die TVD die Daten bezieht. Die Attribute sind in [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), Kapitel 3.1, beschrieben. Organisationen und Personen ohne UID erhalten in der TVD stattdessen eine Organisationsnummer der Identitas AG (IdTVD-V Art. 2 Bst. e^quater^)."@de,
+        "A legal unit as defined in eCH-0108 is a legal entity (e.g. a public limited company or a limited liability company), a partnership (e.g. a general partnership) or a self-employed natural person that is subject to the federal act on the business identification number (UIDG) and has an entry in the UID register. It identifies, for example, the taxable entity for the tax authorities or the person liable for social insurance contributions. The legal unit is identified by its UID. The master system for this data is the FSO's UID register. The cantonal agricultural systems take the UID from there and deliver it to AGIS, from which the TVD obtains the data. The attributes are described in [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), chapter 3.1. Organisations and persons without a UID are instead given an organisation number by Identitas AG in the TVD (IdTVD-V Art. 2 let. e^quater^)."@en,
+        "L'unité juridique au sens de l'eCH-0108 est une personne morale (p. ex. société anonyme, Sàrl), une société de personnes (p. ex. société en nom collectif) ou une personne physique exerçant une activité indépendante qui est soumise à la loi fédérale sur le numéro d'identification des entreprises (LIDE) et qui est inscrite au registre IDE. Elle identifie par exemple le sujet fiscal pour les autorités fiscales ou la personne assujettie aux cotisations d'assurances sociales. L'unité juridique est identifiée par son IDE. Le système maître de ces données est le registre IDE de l'OFS. Les systèmes agricoles cantonaux en reprennent l'IDE et le livrent à SIPA, dont la BDTA obtient les données. Les attributs sont décrits dans l'[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), chapitre 3.1. Les organisations et les personnes sans IDE reçoivent à la place, dans la BDTA, un numéro d'organisation attribué par Identitas SA (OId-BDTA, art. 2, let. e^quater^)."@fr,
+        "L'unità giuridica ai sensi dell'eCH-0108 è una persona giuridica (p. es. società anonima, Sagl), una società di persone (p. es. società in nome collettivo) o una persona fisica che esercita un'attività indipendente, soggetta alla legge federale sul numero d'identificazione delle imprese (LIDI) e iscritta nel registro IDI. Essa identifica ad esempio il soggetto fiscale per le autorità fiscali o la persona tenuta a versare i contributi alle assicurazioni sociali. L'unità giuridica è identificata dal suo IDI. Il sistema master di questi dati è il registro IDI dell'UST. I sistemi agricoli cantonali ne riprendono l'IDI e lo forniscono al SIPA, dal quale la BDTA ottiene i dati. Gli attributi sono descritti nell'[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), capitolo 3.1. Le organizzazioni e le persone senza IDI ricevono invece nella BDTA un numero d'organizzazione attribuito da Identitas SA (OId-BDTA, art. 2 lett. e^quater^)."@it ;
     # The Objektkatalog has no «rechtliche Einheit» block; this class comes from
     # the Semantikbeschreibung, chapter 3.1.1, whose heading reads
     # "Rechtliche Einheit Tierhalter und Eigentümer".
@@ -108,10 +108,10 @@ eCH-0261:LegalUnit a sh:NodeShape, rdfs:Class ;
         "Animal keeper"@en,
         "Détenteur d'animaux"@fr,
         "Detentore di animali"@it ;
-    rdfs:comment "Ein Bewirtschafter ist eine rechtliche Einheit nach eCH-0108, die das Geschäftsrisiko für einen Betrieb trägt (LBV Art. 2). Der Tierhaltende ist eine Form des Bewirtschafters, der Tiere hält (LBV Art. 11a); er braucht somit eine örtliche Einheit (Tierhaltung). Die Verantwortung für das Meldewesen obliegt dem Tierhaltenden für alle Tierkategorien mit Ausnahme der Equiden; bei Equiden liegt sie beim Eigentümer oder bei der Eigentümerin. Die Attribute sind in [eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), Kapitel 3.1 und 3.2, beschrieben."@de,
-        "A farm manager (Bewirtschafter) is a legal unit as defined in eCH-0108 that bears the business risk for a farm (LBV Art. 2). The animal keeper is a form of farm manager that keeps animals (LBV Art. 11a) and therefore requires a local unit (animal holding). Responsibility for reporting lies with the animal keeper for all animal categories except equids; for equids it lies with the owner. The attributes are described in [eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), chapters 3.1 and 3.2."@en,
-        "Un exploitant est une unité juridique au sens de l'eCH-0108 qui assume le risque économique d'une exploitation (OTerm art. 2). Le détenteur d'animaux est une forme d'exploitant qui détient des animaux (OTerm art. 11a) ; il lui faut donc une unité locale (unité d'élevage). La responsabilité des notifications incombe au détenteur d'animaux pour toutes les catégories d'animaux à l'exception des équidés ; pour les équidés, elle incombe au propriétaire ou à la propriétaire. Les attributs sont décrits dans l'[eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), chapitres 3.1 et 3.2."@fr,
-        "Un gestore è un'unità giuridica ai sensi dell'eCH-0108 che si assume il rischio aziendale di un'azienda (OTerm art. 2). Il detentore di animali è una forma di gestore che detiene animali (OTerm art. 11a); necessita quindi di un'unità locale (detenzione di animali). La responsabilità delle notifiche spetta al detentore di animali per tutte le categorie di animali ad eccezione degli equidi; per gli equidi spetta al proprietario o alla proprietaria. Gli attributi sono descritti nell'[eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), capitoli 3.1 e 3.2."@it ;
+    rdfs:comment "Tierhaltender im Sinne der TVD ist, wer eine Tierhaltung (siehe Kapitel [-@sec-nodeshape-localunit], Örtliche Einheit) auf eigene Rechnung und Gefahr führt (IdTVD-V Art. 2 Bst. a). Bei landwirtschaftlichen Tierhaltungen ist das der Bewirtschafter des Betriebs (LBV Art. 2 und 11a). Weil die TVD den weiteren Begriff der Tierhaltung verwendet, sind Tierhaltende z.B. auch Betreiber von Schlachtbetrieben oder Tierkliniken, die keine Bewirtschafter im Sinne der LBV sind. Ein Tierhaltender kann für mehrere Tierhaltungen verantwortlich sein, z.B. für die Produktionsstätten eines Ganzjahresbetriebs und für einen oder mehrere Sömmerungsbetriebe.\n\nDie Verantwortung für das Meldewesen obliegt dem Tierhaltenden für alle Nutztierarten mit Ausnahme der Equiden. Bei Equiden liegt sie beim Eigentümer oder bei der Eigentümerin."@de,
+        "An animal keeper in the sense of the TVD is whoever runs an animal holding (see chapter [-@sec-nodeshape-localunit], Local unit) on their own account and at their own risk (IdTVD-V Art. 2 let. a). For agricultural animal holdings, this is the farm manager (Bewirtschafter) of the farm (LBV Arts. 2 and 11a). Because the TVD uses the broader term of animal holding, animal keepers also include, for example, operators of slaughterhouses or veterinary clinics who are not farm managers within the meaning of the LBV. An animal keeper may be responsible for several animal holdings, e.g. for the production sites of a year-round farm and for one or more summering farms.\n\nResponsibility for reporting lies with the animal keeper for all livestock species except equids. For equids it lies with the owner."@en,
+        "Est détenteur d'animaux au sens de la BDTA quiconque gère une unité d'élevage (voir chapitre [-@sec-nodeshape-localunit], Unité locale) pour son propre compte et à ses risques et périls (OId-BDTA, art. 2, let. a). Pour les unités d'élevage agricoles, il s'agit de l'exploitant de l'exploitation (OTerm, art. 2 et 11a). Comme la BDTA utilise la notion plus large d'unité d'élevage, les détenteurs d'animaux comprennent aussi p. ex. les responsables d'abattoirs ou de cliniques vétérinaires qui ne sont pas exploitants au sens de l'OTerm. Un détenteur d'animaux peut être responsable de plusieurs unités d'élevage, p. ex. des unités de production d'une exploitation à l'année et d'une ou de plusieurs exploitations d'estivage.\n\nLa responsabilité des notifications incombe au détenteur d'animaux pour toutes les espèces d'animaux de rente à l'exception des équidés. Pour les équidés, elle incombe au propriétaire ou à la propriétaire."@fr,
+        "È detentore di animali ai sensi della BDTA chi gestisce una detenzione di animali (cfr. capitolo [-@sec-nodeshape-localunit], Unità locale) per proprio conto e a proprio rischio (OId-BDTA, art. 2 lett. a). Per le detenzioni di animali agricole si tratta del gestore dell'azienda (OTerm, art. 2 e 11a). Poiché la BDTA utilizza la nozione più ampia di detenzione di animali, sono detentori di animali anche, ad esempio, i titolari di macelli o cliniche veterinarie che non sono gestori ai sensi dell'OTerm. Un detentore di animali può essere responsabile di più detenzioni di animali, p. es. delle unità di produzione di un'azienda gestita tutto l'anno e di una o più aziende d'estivazione.\n\nLa responsabilità delle notifiche spetta al detentore di animali per tutte le specie di animali da reddito ad eccezione degli equidi. Per gli equidi spetta al proprietario o alla proprietaria."@it ;
     :animalTracingTerm "LegalUnitOrganisationResponse", "LegalUnitPersonResponse", "FarmManagerV1Response" ;
     :echTerm "eCH-0108:legalUnitMasterDataType", "eCH-0261:legalUnitType" ;
     sh:order 2 ;
@@ -122,11 +122,15 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         "Local unit"@en,
         "Unité locale"@fr,
         "Unità locale"@it ;
-    rdfs:comment "Eine örtliche Einheit nach eCH-0108 ist eine Einrichtung an einem bestimmten Ort, an welcher eine wirtschaftliche Tätigkeit ausgeübt wird. Eine örtliche Einheit hat eine BUR-Nummer und ist immer einer rechtlichen Einheit (bzw. einem Unternehmen) zugeordnet. Die örtliche Einheit wird über die BUR-Nummer identifiziert. Die örtliche Einheit kann aus einem oder mehreren Gebäuden bestehen. Die der BUR-Nummer zugewiesene EGID bezieht sich auf «das Zentrum» der örtlichen Einheit, resp. das Hauptgebäude. Diese Definition stammt aus [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), Kapitel 1.5; die agrarspezifischen Ergänzungen sind in [eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), Kapitel 3.3 und 3.4, beschrieben. In der TVD werden die örtlichen Einheiten «Tierhaltungen» genannt und sind zusätzlich über die TVD-Nummer identifiziert."@de,
-        "A local unit as defined in eCH-0108 is a facility at a given location where an economic activity is carried out. A local unit has a BUR number and is always assigned to a legal unit (or enterprise). The local unit is identified by its BUR number. A local unit may consist of one or more buildings. The EGID assigned to the BUR number refers to «the centre» of the local unit, that is, its main building. This definition is taken from [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), chapter 1.5; the agriculture-specific additions are described in [eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), chapters 3.3 and 3.4. In the TVD, local units are called «animal holdings» and are additionally identified by their TVD number."@en,
-        "Une unité locale au sens de l'eCH-0108 est une installation située en un lieu déterminé où s'exerce une activité économique. Une unité locale possède un numéro REE et est toujours rattachée à une unité juridique (ou entreprise). L'unité locale est identifiée par son numéro REE. Une unité locale peut se composer d'un ou de plusieurs bâtiments. L'EGID attribué au numéro REE se rapporte au «centre» de l'unité locale, respectivement à son bâtiment principal. Cette définition est tirée de l'[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), chapitre 1.5 ; les compléments spécifiques à l'agriculture sont décrits dans l'[eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), chapitres 3.3 et 3.4. Dans la BDTA, les unités locales sont appelées «unités d'élevage» et sont en outre identifiées par leur numéro BDTA."@fr,
-        "Un'unità locale ai sensi dell'eCH-0108 è un impianto situato in un luogo determinato in cui viene svolta un'attività economica. Un'unità locale possiede un numero RIS ed è sempre assegnata a un'unità giuridica (o impresa). L'unità locale è identificata dal suo numero RIS. Un'unità locale può essere composta da uno o più edifici. L'EGID attribuito al numero RIS si riferisce al «centro» dell'unità locale, rispettivamente al suo edificio principale. Questa definizione è tratta dall'[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), capitolo 1.5; i complementi specifici per l'agricoltura sono descritti nell'[eCH-0261](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2024-02_07_eCH-0261_V1.0.0_Datenstandard_Agrardaten_Stammdaten.pdf), capitoli 3.3 e 3.4. Nella BDTA le unità locali sono chiamate «detenzioni di animali» e sono inoltre identificate dal loro numero BDTA."@it ;
+    rdfs:comment "Eine örtliche Einheit nach [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), Kapitel 1.5, ist eine Einrichtung an einem bestimmten Ort, an der eine wirtschaftliche Tätigkeit ausgeübt wird. Sie wird über die BUR-Nummer identifiziert und ist immer einer rechtlichen Einheit (bzw. einem Unternehmen) zugeordnet. Sie kann aus einem oder mehreren Gebäuden bestehen, die jeweils über eine EGID identifiziert werden. Die der BUR-Nummer zugewiesene EGID bezieht sich auf «das Zentrum» der örtlichen Einheit, resp. das Hauptgebäude.\n\nIn der TVD werden die örtlichen Einheiten «Tierhaltungen» genannt. Die Kantone erfassen die Tierhaltungen und liefern die Daten an das Agrarpolitische Informationssystem AGIS, das vom BLW betrieben wird (TSV Art. 7 und 18a). Die TVD bezieht die Daten aus AGIS (IdTVD-V Art. 12 Bst. a; siehe @fig-system-map), und die Identitas AG teilt jeder Tierhaltung eine TVD-Nummer zu (IdTVD-V Art. 15).\n\nDer Begriff Tierhaltung ist in den Rechtsgrundlagen unterschiedlich weit gefasst. Nach der LBV sind es die Stallungen und Einrichtungen zum regelmässigen Halten von Tieren auf einer Produktionsstätte oder auf einem Sömmerungs- oder Gemeinschaftsweidebetrieb (LBV Art. 11). Die TVD verwendet den weiteren Begriff der TSV (IdTVD-V Art. 2 Bst. b). Er umfasst neben diesen landwirtschaftlichen Tierhaltungen auch Wanderherden, Viehhandelsunternehmen mit Stallungen, Tierkliniken, Schlachtbetriebe, Viehmärkte und ähnliche Veranstaltungen, nichtkommerzielle Tierhaltungen sowie Aquakulturbetriebe (TSV Art. 6 Bst. o). Um welche Art von Tierhaltung es sich handelt, zeigt die Betriebsform.\n\nEine Tierhaltung ist deshalb nicht dasselbe wie ein landwirtschaftlicher Betrieb. Ein Betrieb kann mehrere Produktionsstätten umfassen (LBV Art. 2 Abs. 2 und Art. 6). Erstreckt sich eine Produktionsstätte über mehrere Kantone, besteht pro Kanton eine Tierhaltung (LBV Art. 11 Abs. 4). Je nach Fall ist die örtliche Einheit mit TVD-Nummer ein ganzer Betrieb (z.B. ein Ganzjahres- oder Sömmerungsbetrieb), eine Produktionsstätte oder eine eigene örtliche Einheit mit der Betriebsform «Tierhaltung». In der TVD wird nicht erfasst, zu welchem Betrieb oder welcher Produktionsstätte eine Tierhaltung gehört. Für Auswertungen pro Betrieb müssen die TVD-Daten deshalb über die BUR-Nummer mit den Betriebsdaten aus AGIS verknüpft werden."@de,
+        "A local unit as defined in [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), chapter 1.5, is a facility at a given location where an economic activity is carried out. It is identified by its BUR number and is always assigned to a legal unit (or enterprise). It may consist of one or more buildings, each identified by an EGID. The EGID assigned to the BUR number refers to «the centre» of the local unit, that is, its main building.\n\nIn the TVD, local units are called «animal holdings». The cantons record the animal holdings and deliver the data to the agricultural policy information system AGIS, which is operated by the FOAG (TSV Arts. 7 and 18a). The TVD obtains the data from AGIS (IdTVD-V Art. 12 let. a; see @fig-system-map), and Identitas AG assigns a TVD number to each animal holding (IdTVD-V Art. 15).\n\nThe legal bases define the term animal holding with different scope. Under the LBV, it covers the stables and facilities for the regular keeping of animals on a production site or on a summering or communal pasture farm (LBV Art. 11). The TVD uses the broader term of the TSV (IdTVD-V Art. 2 let. b). Besides these agricultural animal holdings, it also covers transhumant herds, livestock trading companies with stables, veterinary clinics, slaughterhouses, livestock markets and similar events, non-commercial animal holdings and aquaculture operations (TSV Art. 6 let. o). The farm type shows which kind of animal holding it is.\n\nAn animal holding is therefore not the same as an agricultural farm. A farm may comprise several production sites (LBV Art. 2 para. 2 and Art. 6). If a production site extends over several cantons, there is one animal holding per canton (LBV Art. 11 para. 4). Depending on the case, the local unit with a TVD number is an entire farm (e.g. a year-round farm or a summering farm), a production site or a separate local unit with the farm type «animal holding». The TVD does not record which farm or production site an animal holding belongs to. For evaluations per farm, the TVD data must therefore be linked with the farm data from AGIS via the BUR number."@en,
+        "Une unité locale au sens de l'[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), chapitre 1.5, est une installation située en un lieu déterminé où s'exerce une activité économique. Elle est identifiée par son numéro REE et toujours rattachée à une unité juridique (ou entreprise). Elle peut se composer d'un ou de plusieurs bâtiments, chacun identifié par un EGID. L'EGID attribué au numéro REE se rapporte au «centre» de l'unité locale, respectivement à son bâtiment principal.\n\nDans la BDTA, les unités locales sont appelées «unités d'élevage». Les cantons saisissent les unités d'élevage et livrent les données au système d'information sur la politique agricole SIPA, exploité par l'OFAG (OFE, art. 7 et 18a). La BDTA obtient les données de SIPA (OId-BDTA, art. 12, let. a ; voir @fig-system-map), et Identitas SA attribue un numéro BDTA à chaque unité d'élevage (OId-BDTA, art. 15).\n\nLes bases légales donnent à la notion d'unité d'élevage une portée différente. Selon l'OTerm, il s'agit des étables et installations servant à la garde régulière d'animaux sur une unité de production ou sur une exploitation d'estivage ou de pâturages communautaires (OTerm, art. 11). La BDTA utilise la notion plus large de l'OFE (OId-BDTA, art. 2, let. b). Outre ces unités d'élevage agricoles, celle-ci comprend aussi les troupeaux en transhumance, les entreprises de marchands de bétail disposant d'étables, les cliniques vétérinaires, les abattoirs, les marchés de bétail et manifestations semblables, les unités d'élevage non commerciales ainsi que les exploitations aquacoles (OFE, art. 6, let. o). La forme d'exploitation indique de quel type d'unité d'élevage il s'agit.\n\nUne unité d'élevage n'est donc pas la même chose qu'une exploitation agricole. Une exploitation peut comprendre plusieurs unités de production (OTerm, art. 2, al. 2, et art. 6). Si une unité de production s'étend sur plusieurs cantons, il existe une unité d'élevage par canton (OTerm, art. 11, al. 4). Selon le cas, l'unité locale dotée d'un numéro BDTA est une exploitation entière (p. ex. une exploitation à l'année ou une exploitation d'estivage), une unité de production ou une unité locale distincte de la forme d'exploitation «unité d'élevage». La BDTA n'enregistre pas à quelle exploitation ou unité de production appartient une unité d'élevage. Pour des évaluations par exploitation, les données de la BDTA doivent donc être reliées aux données d'exploitation de SIPA au moyen du numéro REE."@fr,
+        "Un'unità locale ai sensi dell'[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf), capitolo 1.5, è un impianto situato in un luogo determinato in cui viene svolta un'attività economica. È identificata dal suo numero RIS ed è sempre assegnata a un'unità giuridica (o impresa). Può essere composta da uno o più edifici, ciascuno identificato da un EGID. L'EGID attribuito al numero RIS si riferisce al «centro» dell'unità locale, rispettivamente al suo edificio principale.\n\nNella BDTA le unità locali sono chiamate «detenzioni di animali». I Cantoni registrano le detenzioni di animali e forniscono i dati al sistema d'informazione sulla politica agricola SIPA, gestito dall'UFAG (OFE, art. 7 e 18a). La BDTA ottiene i dati dal SIPA (OId-BDTA, art. 12 lett. a; cfr. @fig-system-map) e Identitas SA attribuisce un numero BDTA a ogni detenzione di animali (OId-BDTA, art. 15).\n\nLe basi legali attribuiscono alla nozione di detenzione di animali una portata diversa. Secondo l'OTerm, si tratta delle stalle e delle installazioni per la detenzione regolare di animali su un'unità di produzione o su un'azienda d'estivazione o con pascoli comunitari (OTerm, art. 11). La BDTA utilizza la nozione più ampia dell'OFE (OId-BDTA, art. 2 lett. b). Oltre a queste detenzioni di animali agricole, essa comprende anche le greggi transumanti, le imprese di commercio di bestiame con stalle, le cliniche veterinarie, i macelli, i mercati di bestiame e manifestazioni analoghe, le detenzioni di animali non commerciali e le aziende di acquacoltura (OFE, art. 6 lett. o). La forma aziendale indica di quale tipo di detenzione di animali si tratta.\n\nUna detenzione di animali non corrisponde quindi a un'azienda agricola. Un'azienda può comprendere più unità di produzione (OTerm, art. 2 cpv. 2 e art. 6). Se un'unità di produzione si estende su più Cantoni, esiste una detenzione di animali per Cantone (OTerm, art. 11 cpv. 4). A seconda del caso, l'unità locale con numero BDTA è un'intera azienda (p. es. un'azienda gestita tutto l'anno o un'azienda d'estivazione), un'unità di produzione o un'unità locale distinta con la forma aziendale «detenzione di animali». Nella BDTA non viene registrato a quale azienda o unità di produzione appartiene una detenzione di animali. Per valutazioni per azienda, i dati della BDTA devono quindi essere collegati ai dati aziendali del SIPA tramite il numero RIS."@it ;
     :animalTracingTerm "LocalUnitOwnResponse", "LocalUnitPublicResponse", "FarmDataV1Response" ;
+    sh:description "Die folgende Tabelle erklärt exemplarisch einige Attribute einer örtlichen Einheit. In der TVD sind weitere Attribute vorhanden."@de,
+        "The following table explains some attributes of a local unit by way of example. The TVD holds further attributes."@en,
+        "Le tableau suivant explique à titre d'exemple quelques attributs d'une unité locale. La BDTA contient d'autres attributs."@fr,
+        "La tabella seguente spiega a titolo d'esempio alcuni attributi di un'unità locale. La BDTA contiene altri attributi."@it ;
     :echTerm "eCH-0108:localUnitMasterDataType", "eCH-0261:localUnitType" ;
     sh:order 3 ;
     sh:targetClass eCH-0261:LocalUnit ;
@@ -136,28 +140,76 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Animal keeper"@en,
             "Détenteur d'animaux"@fr,
             "Detentore di animali"@it ;
-        # Not an Objektkatalog row: the catalogue's «örtliche Einheit» block
-        # refers to eCH-0261 for every attribute. See also issue #12.
+
         :animalTracingTerm "LocalUnitOwnResponse.mainUid" ;
         :echTerm "eCH-0108:localUnitMasterDataType/mainUid" ;
-        sh:description "Zuordnung der örtlichen Einheit zum Tierhaltenden. Nach eCH-0108, Kapitel 1.5, ist eine örtliche Einheit immer einer rechtlichen Einheit (bzw. einem Unternehmen) zugeordnet; die Stammdaten der örtlichen Einheit führen dafür das optionale Merkmal «mainUid» mit der UID der rechtlichen Haupteinheit. Da der Tierhaltende nur eine Sonderform der rechtlichen Einheit ist, ist diese Zuordnung nicht zwingend."@de,
-            "Assignment of the local unit to the animal keeper. According to eCH-0108, chapter 1.5, a local unit is always assigned to a legal unit (or enterprise); the master data of the local unit carries the optional attribute «mainUid» holding the UID of the main legal unit. Because the animal keeper is only a special form of the legal unit, this assignment is not mandatory."@en,
-            "Rattachement de l'unité locale au détenteur d'animaux. Selon l'eCH-0108, chapitre 1.5, une unité locale est toujours rattachée à une unité juridique (ou entreprise) ; les données de base de l'unité locale comportent à cet effet l'attribut facultatif «mainUid» contenant l'IDE de l'unité juridique principale. Le détenteur d'animaux n'étant qu'une forme particulière de l'unité juridique, ce rattachement n'est pas obligatoire."@fr,
-            "Assegnazione dell'unità locale al detentore di animali. Secondo l'eCH-0108, capitolo 1.5, un'unità locale è sempre assegnata a un'unità giuridica (o impresa); i dati di base dell'unità locale riportano a tal fine l'attributo facoltativo «mainUid» con l'IDI dell'unità giuridica principale. Poiché il detentore di animali è soltanto una forma particolare dell'unità giuridica, questa assegnazione non è obbligatoria."@it ;
+        sh:description "Tierhaltender, der die örtliche Einheit führt. In der TVD steht dafür im Merkmal «mainUid» die UID der rechtlichen Einheit."@de,
+            "Animal keeper who runs the local unit. In the TVD, the attribute «mainUid» holds the UID of the legal unit for this purpose."@en,
+            "Détenteur d'animaux qui gère l'unité locale. Dans la BDTA, l'attribut «mainUid» contient à cet effet l'IDE de l'unité juridique."@fr,
+            "Detentore di animali che gestisce l'unità locale. Nella BDTA l'attributo «mainUid» contiene a tal fine l'IDI dell'unità giuridica."@it ;
         sh:path :animalKeeper ;
         sh:class :AnimalKeeper ;
+        sh:minCount 1 ;
         sh:maxCount 1 ;
-        sh:message "Eine örtliche Einheit ist höchstens einem Tierhaltenden zugeordnet."@de,
-            "A local unit is assigned to at most one animal keeper."@en,
-            "Une unité locale est rattachée à au plus un détenteur d'animaux."@fr,
-            "Un'unità locale è assegnata al massimo a un detentore di animali."@it ;
+        sh:message "Eine örtliche Einheit ist genau einem Tierhaltenden zugeordnet."@de,
+            "A local unit is assigned to exactly one animal keeper."@en,
+            "Une unité locale est rattachée à exactement un détenteur d'animaux."@fr,
+            "Un'unità locale è assegnata esattamente a un detentore di animali."@it ;
+    ] ;
+    sh:property [
+        sh:order 2 ;
+        sh:name "TVD-Nummer"@de,
+            "TVD number"@en,
+            "Numéro BDTA"@fr,
+            "Numero BDTA"@it ;
+        :animalTracingTerm "LocalUnitOwnResponse.atdNumber", "FarmDataV1Response.atdNumber" ;
+        sh:description "Nummer, unter der die TVD die örtliche Einheit (Tierhaltung) führt. Sie ergänzt die BUR-Nummer und ist siebenstellig."@de,
+            "Number under which the TVD keeps the local unit (animal holding). It complements the BUR number and has seven digits."@en,
+            "Numéro sous lequel la BDTA gère l'unité locale (unité d'élevage). Il complète le numéro REE et comporte sept chiffres."@fr,
+            "Numero con cui la BDTA gestisce l'unità locale (detenzione di animali). Completa il numero RIS e ha sette cifre."@it ;
+        sh:path :tvdNumber ;
+        sh:datatype xsd:integer ;
+        sh:minInclusive 1000000 ;
+        sh:maxInclusive 9999999 ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Eine örtliche Einheit hat genau eine siebenstellige TVD-Nummer."@de,
+            "A local unit has exactly one seven-digit TVD number."@en,
+            "Une unité locale a exactement un numéro BDTA à sept chiffres."@fr,
+            "Un'unità locale ha esattamente un numero BDTA a sette cifre."@it ;
+    ],
+    [
+        sh:order 3 ;
+        sh:name "Betriebsform"@de,
+            "Farm type"@en,
+            "Forme d'exploitation"@fr,
+            "Forma aziendale"@it ;
+        :animalTracingTerm "LocalUnitResponse.farmType", "FarmDataV1Response.farmType" ;
+        sh:description "Betriebsform der örtlichen Einheit, wie sie der Kanton erfasst. Sie zeigt, um welche Art von Tierhaltung es sich handelt."@de,
+            "Farm type of the local unit as recorded by the canton. It shows what kind of animal holding it is."@en,
+            "Forme d'exploitation de l'unité locale telle que le canton la saisit. Elle indique de quel type d'unité d'élevage il s'agit."@fr,
+            "Forma aziendale dell'unità locale come registrata dal Cantone. Indica di quale tipo di detenzione di animali si tratta."@it ;
+        sh:path :farmType ;
+        sh:class schema:CategoryCode ;
+        sh:node [
+            sh:property [
+                sh:path schema:inCodeSet ;
+                sh:hasValue codelist:FarmType ;
+            ]
+        ] ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Eine örtliche Einheit hat genau eine Betriebsform."@de,
+            "A local unit has exactly one farm type."@en,
+            "Une unité locale a exactement une forme d'exploitation."@fr,
+            "Un'unità locale ha esattamente una forma aziendale."@it ;
     ] ;
     # The health status of a local unit, as AnimalTracing holds it: one field
     # per disease on the local unit itself. The values are the enum members;
     # their names and meanings are not published (GetEnumeration).
     sh:property
     [
-        sh:order 2 ;
+        sh:order 4 ;
         sh:name "BVD-Status"@de,
             "BVD status"@en,
             "Statut BVD"@fr,
@@ -173,7 +225,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         sh:maxCount 1 ;
     ],
     [
-        sh:order 3 ;
+        sh:order 5 ;
         sh:name "Moderhinkestatus"@de,
             "Footrot status"@en,
             "Statut piétin"@fr,
@@ -198,6 +250,11 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         "An individually identified farm animal. In the animal movement database, animals of the categories cattle, sheep, goats and equids are recorded as individual animals; they are uniquely identified by their ear tag number, or by the UELN in the case of equids. No individual animals are kept for pigs and poultry, only group notifications. Every individual animal is either a ruminant (cattle, sheep, goat) or an equid; this class describes the information that applies to both."@en,
         "Un animal de rente identifié individuellement. Dans la banque de données sur le trafic des animaux, les animaux des catégories bovins, ovins, caprins et équidés sont enregistrés comme animaux individuels ; ils sont identifiés de manière univoque par leur numéro de marque auriculaire, ou par l'UELN pour les équidés. Aucun animal individuel n'est tenu pour les porcs et la volaille, mais uniquement des notifications de groupe. Chaque animal individuel est soit un ruminant (bovin, ovin, caprin), soit un équidé ; cette classe décrit les informations qui valent pour les deux."@fr,
         "Un animale da reddito identificato singolarmente. Nella banca dati sul traffico di animali, gli animali delle categorie bovini, ovini, caprini ed equidi sono registrati come animali singoli; sono identificati in modo univoco dal numero della marca auricolare o, per gli equidi, dall'UELN. Per i suini e il pollame non vengono tenuti animali singoli, ma esclusivamente notifiche di gruppo. Ogni animale singolo è un ruminante (bovino, ovino, caprino) oppure un equide; questa classe descrive le informazioni che valgono per entrambi."@it ;
+    :animalTracingTerm "CattleDetailV1Response", "SheepDetailV1Response", "GoatDetailV1Response", "EquidDetailsV1EquidResponse" ;
+    sh:description "Die folgende Tabelle erklärt exemplarisch einige Attribute eines Tiers. In der TVD sind weitere Attribute vorhanden."@de,
+        "The following table explains some attributes of an animal by way of example. The TVD holds further attributes."@en,
+        "Le tableau suivant explique à titre d'exemple quelques attributs d'un animal. La BDTA contient d'autres attributs."@fr,
+        "La tabella seguente spiega a titolo d'esempio alcuni attributi di un animale. La BDTA contiene altri attributi."@it ;
     sh:order 4 ;
     sh:targetClass :Animal ;
     sh:property
@@ -211,6 +268,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Ear tag number, or UELN for equids"@en,
             "Numéro de marque auriculaire, UELN pour les équidés"@fr,
             "Numero della marca auricolare, UELN per gli equidi"@it ;
+        :animalTracingTerm "CattleDetailV1Response.eartagNumber", "SheepDetailV1Response.eartagNumber", "GoatDetailV1Response.eartagNumber", "EquidDetailsV1EquidResponse.ueln" ;
         sh:path :identifier ;
         sh:datatype xsd:string ;
         sh:maxLength 15 ;
@@ -258,7 +316,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date of birth"@en,
             "Date de naissance"@fr,
             "Data di nascita"@it ;
-        :animalTracingTerm "CattleDetailV1Response.dateOfBirth" ;
+        :animalTracingTerm "CattleDetailV1Response.dateOfBirth", "SheepDetailV1Response.dateOfBirth", "GoatDetailV1Response.dateOfBirth", "EquidDetailsV1EquidResponse.dateOfBirth" ;
         sh:path :dateOfBirth ;
         sh:datatype xsd:date ;
         sh:maxCount 1 ;
@@ -269,7 +327,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date of death"@en,
             "Date de mort"@fr,
             "Data di morte"@it ;
-        :animalTracingTerm "CattleDetailV1Response.dateOfDeath" ;
+        :animalTracingTerm "CattleDetailV1Response.dateOfDeath", "SheepDetailV1Response.dateOfDeath", "GoatDetailV1Response.dateOfDeath", "EquidDetailsV1EquidResponse.dateOfDeath" ;
         sh:path :dateOfDeath ;
         sh:datatype xsd:date ;
         sh:maxCount 1 ;
@@ -288,6 +346,36 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         sh:path :castrated ;
         sh:datatype xsd:boolean ;
         sh:maxCount 1 ;
+    ],
+    [
+        sh:order 8 ;
+        sh:name "Name"@de,
+            "Name"@en,
+            "Nom"@fr,
+            "Nome"@it ;
+        :animalTracingTerm "CattleDetailV1Response.name", "SheepDetailV1Response.name", "GoatDetailV1Response.name", "EquidDetailsV1EquidResponse.name" ;
+        sh:description "Name des Tiers"@de,
+            "Name of the animal"@en,
+            "Nom de l'animal"@fr,
+            "Nome dell'animale"@it ;
+        sh:path :name ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 9 ;
+        sh:name "Rasse"@de,
+            "Breed"@en,
+            "Race"@fr,
+            "Razza"@it ;
+        :animalTracingTerm "CattleDetailV1Response.breed", "SheepDetailV1Response.breed", "GoatDetailV1Response.breed", "EquidDetailsV1EquidResponse.breed" ;
+        sh:description "Rasse des Tiers. Die TVD führt für jede Nutztierart einen eigenen Wertebereich mit mehreren Dutzend bis rund 200 Rassen. Diese Werte sind in diesem Hilfsmittel nicht aufgeführt; massgebend sind die Wertebereiche der TVD."@de,
+            "Breed of the animal. The TVD keeps a code list of its own for each livestock species, with several dozen to around 200 breeds. These values are not listed in this document; the TVD code lists are authoritative."@en,
+            "Race de l'animal. La BDTA tient pour chaque espèce d'animal de rente un domaine de valeurs propre comptant de plusieurs dizaines à environ 200 races. Ces valeurs ne sont pas énumérées dans le présent document ; les domaines de valeurs de la BDTA font foi."@fr,
+            "Razza dell'animale. La BDTA tiene per ogni specie di animale da reddito un dominio di valori proprio con da alcune decine a circa 200 razze. Questi valori non sono elencati nel presente documento; fanno fede i domini di valori della BDTA."@it ;
+        sh:path :breed ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
     ] ;
     sh:property [
         sh:order 1 ;
@@ -295,7 +383,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Mother"@en,
             "Mère"@fr,
             "Madre"@it ;
-        :animalTracingTerm "CattleDetailV1ParentageResponse.motherEartagNumber", "EquidDetailsParentageResponse.motherUeln" ;
+        :animalTracingTerm "CattleDetailV1ParentageResponse.motherEartagNumber", "SheepDetailV1ParentageResponse.motherEartagNumber", "GoatDetailV1ParentageResponse.motherEartagNumber", "EquidDetailsParentageResponse.motherUeln" ;
         sh:path :mother ;
         sh:class :Animal ;
         sh:maxCount 1 ;
@@ -303,6 +391,25 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "An individual animal has at most one mother animal."@en,
             "Un animal individuel a au plus une mère."@fr,
             "Un animale singolo ha al massimo una madre."@it ;
+    ],
+    [
+        sh:order 2 ;
+        sh:name "Aktueller Standort"@de,
+            "Current location"@en,
+            "Emplacement actuel"@fr,
+            "Ubicazione attuale"@it ;
+        :animalTracingTerm "CattleDetailV1LocationResponse.currentLocalUnitLocalId", "SheepDetailV1LocationResponse.currentLocalUnitLocalId", "GoatDetailV1LocationResponse.currentLocalUnitLocalId", "EquidOwnershipListV1EquidResponse.currentFarm" ;
+        sh:description "Örtliche Einheit, auf der sich das Tier zurzeit befindet"@de,
+            "Local unit on which the animal is currently located"@en,
+            "Unité locale sur laquelle l'animal se trouve actuellement"@fr,
+            "Unità locale sulla quale l'animale si trova attualmente"@it ;
+        sh:path :currentLocalUnit ;
+        sh:class eCH-0261:LocalUnit ;
+        sh:maxCount 1 ;
+        sh:message "Ein Einzeltier befindet sich zurzeit auf höchstens einer örtlichen Einheit."@de,
+            "An individual animal is currently located on at most one local unit."@en,
+            "Un animal individuel se trouve actuellement sur au plus une unité locale."@fr,
+            "Un animale singolo si trova attualmente al massimo su un'unità locale."@it ;
     ] ;
     sh:sparql [
         a sh:SPARQLConstraint ;
@@ -371,7 +478,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
     ],
     [
         sh:order 3 ;
-        sh:name "TiergeschichteStatus"@de,
+        sh:name "Tiergeschichtestatus"@de,
             "Animal history state"@en,
             "Statut de l'historique de l'animal"@fr,
             "Stato della storia dell'animale"@it ;
@@ -449,7 +556,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Father"@en,
             "Père"@fr,
             "Padre"@it ;
-        :animalTracingTerm "CattleDetailV1ParentageResponse.fatherEartagNumber" ;
+        :animalTracingTerm "CattleDetailV1ParentageResponse.fatherEartagNumber", "SheepDetailV1ParentageResponse.fatherEartagNumber", "GoatDetailV1ParentageResponse.fatherEartagNumber" ;
         sh:path :father ;
         sh:class :Ruminant ;
         sh:maxCount 1 ;
@@ -500,7 +607,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Statut d'annonce"@fr,
             "Stato di notifica"@it ;
         :animalTracingTerm "EnumEquidNotificationState" ;
-        sh:description "Equiden führen anstelle des TiergeschichteStatus einen eigenen Meldestatus."@de,
+        sh:description "Equiden führen anstelle des Tiergeschichtestatus einen eigenen Meldestatus."@de,
             "Equids carry a notification state of their own instead of the animal history state."@en,
             "Les équidés portent un statut d'annonce propre au lieu du statut de l'historique de l'animal."@fr,
             "Gli equidi hanno uno stato di notifica proprio invece dello stato della storia dell'animale."@it ;
@@ -567,6 +674,54 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         ] ;
         sh:minCount 1 ;
         sh:maxCount 1 ;
+    ],
+    [
+        sh:order 7 ;
+        sh:name "Equidenart"@de,
+            "Equid species"@en,
+            "Espèce d'équidé"@fr,
+            "Specie di equide"@it ;
+        :animalTracingTerm "EquidSpecies" ;
+        sh:path :species ;
+        sh:class schema:CategoryCode ;
+        sh:node [
+            sh:property [
+                sh:path schema:inCodeSet ;
+                sh:hasValue codelist:EquidSpecies ;
+            ]
+        ] ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 8 ;
+        sh:name "Mikrochipnummer"@de,
+            "Microchip number"@en,
+            "Numéro de puce électronique"@fr,
+            "Numero del microchip"@it ;
+        :animalTracingTerm "EquidDetailsV1EquidResponse.microchipNumber" ;
+        sh:description "Nummer des implantierten Mikrochips, über den der Equide zusätzlich zur UELN identifiziert werden kann"@de,
+            "Number of the implanted microchip, through which the equid can be identified in addition to the UELN"@en,
+            "Numéro de la puce électronique implantée, qui permet d'identifier l'équidé en plus de l'UELN"@fr,
+            "Numero del microchip impiantato, tramite il quale l'equide può essere identificato oltre che con l'UELN"@it ;
+        sh:path :microchipNumber ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 9 ;
+        sh:name "Geburtsort"@de,
+            "Place of birth"@en,
+            "Lieu de naissance"@fr,
+            "Luogo di nascita"@it ;
+        :animalTracingTerm "EquidDetailsV1EquidResponse.placeOfBirth" ;
+        sh:description "Ort, an dem der Equide geboren wurde, als Freitext (z.B. ein Orts- oder Flurname). Bei Wiederkäuern ergibt sich der Geburtsort aus der örtlichen Einheit der Geburtsmeldung."@de,
+            "Place where the equid was born, as free text (e.g. the name of a locality or field). For ruminants, the place of birth follows from the local unit of the birth notification."@en,
+            "Lieu où l'équidé est né, sous forme de texte libre (p. ex. le nom d'une localité ou d'un lieu-dit). Pour les ruminants, le lieu de naissance découle de l'unité locale de la notification de naissance."@fr,
+            "Luogo in cui è nato l'equide, come testo libero (p. es. il nome di una località o di un toponimo). Per i ruminanti, il luogo di nascita risulta dall'unità locale della notifica di nascita."@it ;
+        sh:path :placeOfBirth ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
     ] ;
     sh:property [
         sh:order 1 ;
@@ -610,10 +765,10 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         "Individual animal notification"@en,
         "Notification d'animal individuel"@fr,
         "Notifica di animale singolo"@it ;
-    rdfs:comment "Ein Ereignis, das ein Einzeltier betrifft. Als Ereignisse gelten Bewegungsmeldungen, Meldungen von Grunddaten, Änderungen einzelner Attribute der Grunddaten sowie finale Meldungen. Eine Meldung bezieht sich immer auf die örtliche Einheit, auf welcher das Ereignis stattgefunden hat, und kann zusätzlich die örtliche Einheit der Herkunft angeben. Die Ereignisse werden durch die berechtigten Personen gemeldet mit Angabe der Tierhaltung, auf die sich die Meldung bezieht; bei Equiden werden sie durch die berechtigten Personen des verantwortlichen Equideneigentümers gemeldet."@de,
-        "An event concerning an individual animal. Events comprise movement notifications, notifications of basic data, changes to individual attributes of the basic data as well as final notifications. A notification always refers to the local unit at which the event took place and may in addition state the local unit of origin. Events are reported by the authorised persons, stating the animal holding to which the notification refers; for equids they are reported by the authorised persons of the responsible equid owner."@en,
-        "Un événement concernant un animal individuel. Sont considérées comme événements les notifications de mouvement, les notifications de données de base, les modifications d'attributs individuels des données de base ainsi que les notifications finales. Une notification se rapporte toujours à l'unité locale où l'événement a eu lieu et peut en outre indiquer l'unité locale de provenance. Les événements sont annoncés par les personnes autorisées, avec indication de l'unité d'élevage à laquelle la notification se rapporte ; pour les équidés, ils sont annoncés par les personnes autorisées du propriétaire d'équidés responsable."@fr,
-        "Un evento che riguarda un animale singolo. Sono considerati eventi le notifiche di movimento, le notifiche di dati di base, le modifiche di singoli attributi dei dati di base nonché le notifiche finali. Una notifica si riferisce sempre all'unità locale in cui si è verificato l'evento e può inoltre indicare l'unità locale di provenienza. Gli eventi sono notificati dalle persone autorizzate, con indicazione della detenzione di animali cui si riferisce la notifica; per gli equidi sono notificati dalle persone autorizzate del proprietario di equidi responsabile."@it ;
+    rdfs:comment "Ein Ereignis, das ein Einzeltier betrifft. Als Ereignisse gelten Bewegungsmeldungen, Meldungen von Grunddaten, Änderungen einzelner Attribute der Grunddaten sowie finale Meldungen. Bei Wiederkäuern bezieht sich eine Meldung immer auf die örtliche Einheit, auf der das Ereignis stattgefunden hat, und kann zusätzlich die örtliche Einheit der Herkunft angeben; gemeldet wird sie durch die berechtigten Personen der Tierhaltung. Bei Equiden liegt die Verantwortung für das Meldewesen beim Eigentümer oder bei der Eigentümerin: Eine Meldung bezieht sich immer auf den verantwortlichen Equideneigentümer, eine örtliche Einheit ist nicht in jedem Fall angegeben."@de,
+        "An event concerning an individual animal. Events comprise movement notifications, notifications of basic data, changes to individual attributes of the basic data as well as final notifications. For ruminants, a notification always refers to the local unit at which the event took place and may in addition state the local unit of origin; it is reported by the authorised persons of the animal holding. For equids, responsibility for reporting lies with the owner: a notification always refers to the responsible equid owner, and a local unit is not given in every case."@en,
+        "Un événement concernant un animal individuel. Sont considérées comme événements les notifications de mouvement, les notifications de données de base, les modifications d'attributs individuels des données de base ainsi que les notifications finales. Pour les ruminants, une notification se rapporte toujours à l'unité locale où l'événement a eu lieu et peut en outre indiquer l'unité locale de provenance ; elle est annoncée par les personnes autorisées de l'unité d'élevage. Pour les équidés, la responsabilité des notifications incombe au propriétaire : une notification se rapporte toujours au propriétaire d'équidés responsable, et une unité locale n'est pas indiquée dans tous les cas."@fr,
+        "Un evento che riguarda un animale singolo. Sono considerati eventi le notifiche di movimento, le notifiche di dati di base, le modifiche di singoli attributi dei dati di base nonché le notifiche finali. Per i ruminanti, una notifica si riferisce sempre all'unità locale in cui si è verificato l'evento e può inoltre indicare l'unità locale di provenienza; è notificata dalle persone autorizzate della detenzione di animali. Per gli equidi, la responsabilità delle notifiche spetta al proprietario: una notifica si riferisce sempre al proprietario di equidi responsabile, e un'unità locale non è indicata in tutti i casi."@it ;
     :animalTracingTerm "CattleDetailV1NotificationResponse", "SheepDetailV1NotificationResponse", "GoatDetailV1NotificationResponse" ;
     sh:order 7 ;
     sh:targetClass :AnimalNotification ;
@@ -628,6 +783,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Unique identifier of the movement, assigned by the system."@en,
             "Identifiant univoque du mouvement, attribué par le système."@fr,
             "Identificatore univoco del movimento, attribuito dal sistema."@it ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.id", "SheepDetailV1NotificationResponse.id", "GoatDetailV1NotificationResponse.id" ;
         sh:path :id ;
         sh:datatype xsd:string ;
         sh:minCount 1 ;
@@ -657,6 +813,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Notification type"@en,
             "Type de mouvement"@fr,
             "Tipo di movimento"@it ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.notificationType", "SheepDetailV1NotificationResponse.notificationType", "GoatDetailV1NotificationResponse.notificationType" ;
         sh:path :notificationType ;
         sh:class schema:CategoryCode ;
         sh:node [
@@ -678,6 +835,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date on which the event took place"@en,
             "Date à laquelle l'événement a eu lieu"@fr,
             "Data in cui si è verificato l'evento"@it ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.eventDate", "SheepDetailV1NotificationResponse.eventDate", "GoatDetailV1NotificationResponse.eventDate" ;
         sh:path :eventDate ;
         sh:datatype xsd:date ;
         sh:minCount 1 ;
@@ -693,6 +851,7 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Date on which the event was reported"@en,
             "Date à laquelle l'événement a été annoncé"@fr,
             "Data in cui l'evento è stato notificato"@it ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.notificationDateTime", "SheepDetailV1NotificationResponse.notificationDateTime", "GoatDetailV1NotificationResponse.notificationDateTime" ;
         sh:path :notificationDate ;
         sh:datatype xsd:date ;
         sh:minCount 1 ;
@@ -700,11 +859,15 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
     ] ;
     sh:property [
         sh:order 1 ;
-        sh:name "Identifikator"@de,
-            "Identifier"@en,
-            "Identifiant"@fr,
-            "Identificatore"@it ;
-        :animalTracingTerm "CattleDetailV1Response.eartagNumber" ;
+        sh:name "Einzeltier"@de,
+            "Individual animal"@en,
+            "Animal individuel"@fr,
+            "Animale singolo"@it ;
+        sh:description "Einzeltier, auf das sich die Meldung bezieht. Zu jedem Einzeltier gibt es mindestens eine Meldung, z.B. die Geburt, den Import oder einen Zugang."@de,
+            "Individual animal the notification refers to. There is at least one notification for every individual animal, e.g. the birth, the import or an arrival."@en,
+            "Animal individuel auquel se rapporte la notification. Il existe au moins une notification pour chaque animal individuel, p. ex. la naissance, l'importation ou une entrée."@fr,
+            "Animale singolo a cui si riferisce la notifica. Per ogni animale singolo esiste almeno una notifica, p. es. la nascita, l'importazione o un'entrata."@it ;
+        :animalTracingTerm "CattleDetailV1Response.eartagNumber", "SheepDetailV1Response.eartagNumber", "GoatDetailV1Response.eartagNumber" ;
         sh:path :animal ;
         sh:class :Animal ;
         sh:minCount 1 ;
@@ -720,19 +883,18 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "Local unit"@en,
             "Unité locale"@fr,
             "Unità locale"@it ;
-        :animalTracingTerm "CattleDetailV1NotificationResponse.localId" ;
-        sh:description "BUR-Nummer der örtlichen Einheit, auf die sich die Meldung bezieht"@de,
-            "BUR number of the local unit to which the notification refers"@en,
-            "Numéro REE de l'unité locale à laquelle se rapporte la notification"@fr,
-            "Numero RIS dell'unità locale a cui si riferisce la notifica"@it ;
+        :animalTracingTerm "CattleDetailV1NotificationResponse.localId", "SheepDetailV1NotificationResponse.localId", "GoatDetailV1NotificationResponse.localId" ;
+        sh:description "BUR-Nummer der örtlichen Einheit, auf die sich die Meldung bezieht. Bei Wiederkäuern zwingend, bei Equiden optional."@de,
+            "BUR number of the local unit to which the notification refers. Mandatory for ruminants, optional for equids."@en,
+            "Numéro REE de l'unité locale à laquelle se rapporte la notification. Obligatoire pour les ruminants, facultatif pour les équidés."@fr,
+            "Numero RIS dell'unità locale a cui si riferisce la notifica. Obbligatorio per i ruminanti, facoltativo per gli equidi."@it ;
         sh:path :localUnit ;
         sh:class eCH-0261:LocalUnit ;
-        sh:minCount 1 ;
         sh:maxCount 1 ;
-        sh:message "Eine Meldung Einzeltier bezieht sich auf genau eine örtliche Einheit."@de,
-            "An individual animal notification refers to exactly one local unit."@en,
-            "Une notification d'animal individuel se rapporte à exactement une unité locale."@fr,
-            "Una notifica di animale singolo si riferisce a esattamente un'unità locale."@it ;
+        sh:message "Eine Meldung Einzeltier bezieht sich auf höchstens eine örtliche Einheit."@de,
+            "An individual animal notification refers to at most one local unit."@en,
+            "Une notification d'animal individuel se rapporte à au plus une unité locale."@fr,
+            "Una notifica di animale singolo si riferisce al massimo a un'unità locale."@it ;
     ],
     [
         sh:order 3 ;
@@ -752,6 +914,62 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "An individual animal notification states at most one local unit as its origin."@en,
             "Une notification d'animal individuel indique au plus une unité locale comme provenance."@fr,
             "Una notifica di animale singolo indica al massimo un'unità locale come provenienza."@it ;
+    ],
+    [
+        sh:order 4 ;
+        sh:name "Eigentümer oder Eigentümerin"@de,
+            "Owner"@en,
+            "Propriétaire"@fr,
+            "Proprietario o proprietaria"@it ;
+        sh:description "Equideneigentümer, der für die Meldung verantwortlich ist. Nur für Equiden, bei diesen zwingend."@de,
+            "Equid owner responsible for the notification. Only for equids, for which it is mandatory."@en,
+            "Propriétaire d'équidés responsable de la notification. Uniquement pour les équidés, pour lesquels il est obligatoire."@fr,
+            "Proprietario di equidi responsabile della notifica. Solo per gli equidi, per i quali è obbligatorio."@it ;
+        sh:path :owner ;
+        sh:class eCH-0261:LegalUnit ;
+        sh:maxCount 1 ;
+        sh:message "Eine Meldung Einzeltier bezieht sich auf höchstens einen Equideneigentümer."@de,
+            "An individual animal notification refers to at most one equid owner."@en,
+            "Une notification d'animal individuel se rapporte à au plus un propriétaire d'équidés."@fr,
+            "Una notifica di animale singolo si riferisce al massimo a un proprietario di equidi."@it ;
+    ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:description "Eine Meldung zu einem Wiederkäuer bezieht sich auf genau eine örtliche Einheit und gibt keinen Eigentümer an."@de,
+            "A notification about a ruminant refers to exactly one local unit and states no owner."@en,
+            "Une notification concernant un ruminant se rapporte à exactement une unité locale et n'indique pas de propriétaire."@fr,
+            "Una notifica relativa a un ruminante si riferisce a esattamente un'unità locale e non indica alcun proprietario."@it ;
+        sh:message "Eine Meldung zu einem Wiederkäuer muss eine örtliche Einheit und darf keinen Eigentümer angeben."@de,
+            "A notification about a ruminant must state a local unit and must not state an owner."@en,
+            "Une notification concernant un ruminant doit indiquer une unité locale et ne doit pas indiquer de propriétaire."@fr,
+            "Una notifica relativa a un ruminante deve indicare un'unità locale e non deve indicare alcun proprietario."@it ;
+        sh:prefixes : ;
+        sh:select """
+            SELECT $this
+            WHERE {
+                $this :animal/a :Ruminant .
+                FILTER (NOT EXISTS { $this :localUnit ?localUnit . } || EXISTS { $this :owner ?owner . })
+            }
+        """ ;
+    ],
+    [
+        a sh:SPARQLConstraint ;
+        sh:description "Eine Meldung zu einem Equiden bezieht sich auf genau einen Equideneigentümer."@de,
+            "A notification about an equid refers to exactly one equid owner."@en,
+            "Une notification concernant un équidé se rapporte à exactement un propriétaire d'équidés."@fr,
+            "Una notifica relativa a un equide si riferisce a esattamente un proprietario di equidi."@it ;
+        sh:message "Eine Meldung zu einem Equiden muss den verantwortlichen Equideneigentümer angeben."@de,
+            "A notification about an equid must state the responsible equid owner."@en,
+            "Une notification concernant un équidé doit indiquer le propriétaire d'équidés responsable."@fr,
+            "Una notifica relativa a un equide deve indicare il proprietario di equidi responsabile."@it ;
+        sh:prefixes : ;
+        sh:select """
+            SELECT $this
+            WHERE {
+                $this :animal/a :Equid .
+                FILTER NOT EXISTS { $this :owner ?owner . }
+            }
+        """ ;
     ] .
 
 :GroupNotification a sh:NodeShape, rdfs:Class ;
@@ -759,10 +977,10 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         "Group notification"@en,
         "Notification de groupe"@fr,
         "Notifica di gruppo"@it ;
-    rdfs:comment "Ein Ereignis für eine nicht eindeutig identifizierbare Tiergruppe. Gruppenmeldungen werden für Tiere der Kategorien Schweine und Geflügel erfasst; die Individuen einer Tiergruppe sind deshalb nicht bekannt. Die Ereignisse werden durch die natürlichen Personen der verantwortlichen rechtlichen Einheit Tierhaltender gemeldet. Sie umfassen Einstallungsmeldungen bei Geflügel, Bewegungsmeldungen bei Schweinen sowie Schlachtungsmeldungen von Schweinen (in Stück) und Geflügelgruppen (in kg)."@de,
-        "An event concerning a group of animals that cannot be identified individually. Group notifications are recorded for animals of the categories pigs and poultry; the individuals of such a group are therefore not known. Events are reported by the natural persons of the responsible legal unit, the animal keeper. They comprise housing notifications for poultry, movement notifications for pigs, and slaughter notifications for pigs (by head) and poultry groups (in kg)."@en,
-        "Un événement concernant un groupe d'animaux qui ne peuvent pas être identifiés individuellement. Les notifications de groupe sont enregistrées pour les animaux des catégories porcs et volaille ; les individus d'un tel groupe ne sont donc pas connus. Les événements sont annoncés par les personnes physiques de l'unité juridique responsable, le détenteur d'animaux. Ils comprennent les annonces de mise en place pour la volaille, les annonces de mouvement pour les porcs ainsi que les annonces d'abattage de porcs (en têtes) et de groupes de volaille (en kg)."@fr,
-        "Un evento che riguarda un gruppo di animali non identificabili singolarmente. Le notifiche di gruppo sono registrate per gli animali delle categorie suini e pollame; gli individui di un tale gruppo non sono pertanto noti. Gli eventi sono notificati dalle persone fisiche dell'unità giuridica responsabile, il detentore di animali. Comprendono le notifiche di accasamento per il pollame, le notifiche di movimento per i suini nonché le notifiche di macellazione di suini (in capi) e di gruppi di pollame (in kg)."@it ;
+    rdfs:comment "Eine Gruppenmeldung ist ein Ereignis für eine nicht eindeutig identifizierbare Tiergruppe. Gruppenmeldungen werden für Tiere der Nutztierarten Schweine und Geflügel erfasst. Die Individuen einer Tiergruppe sind deshalb nicht bekannt. Eine Meldung bezieht sich immer auf die örtliche Einheit, auf der das Ereignis stattgefunden hat. Die Ereignisse werden durch die Personen gemeldet, die für die örtliche Einheit meldeberechtigt sind. Die Ereignisse umfassen Einstallungsmeldungen bei Geflügel, Bewegungsmeldungen bei Schweinen sowie Schlachtungsmeldungen von Schweinen (in Stück) und Geflügelgruppen (in kg)."@de,
+        "A group notification is an event concerning a group of animals that cannot be identified individually. Group notifications are recorded for animals of the livestock species pigs and poultry. The individuals of such a group are therefore not known. A notification always refers to the local unit where the event took place. Events are reported by the persons authorised to report for the local unit. They comprise housing notifications for poultry, movement notifications for pigs, and slaughter notifications for pigs (by head) and poultry groups (in kg)."@en,
+        "Une notification de groupe est un événement concernant un groupe d'animaux qui ne peuvent pas être identifiés individuellement. Les notifications de groupe sont enregistrées pour les animaux des espèces de rente porcs et volaille. Les individus d'un tel groupe ne sont donc pas connus. Une notification se rapporte toujours à l'unité locale sur laquelle l'événement a eu lieu. Les événements sont annoncés par les personnes autorisées à notifier pour l'unité locale. Ils comprennent les annonces de mise en place pour la volaille, les annonces de mouvement pour les porcs ainsi que les annonces d'abattage de porcs (en têtes) et de groupes de volaille (en kg)."@fr,
+        "Una notifica di gruppo è un evento che riguarda un gruppo di animali non identificabili singolarmente. Le notifiche di gruppo sono registrate per gli animali delle specie di animali da reddito suini e pollame. Gli individui di un tale gruppo non sono pertanto noti. Una notifica si riferisce sempre all'unità locale in cui l'evento ha avuto luogo. Gli eventi sono notificati dalle persone autorizzate a notificare per l'unità locale. Comprendono le notifiche di accasamento per il pollame, le notifiche di movimento per i suini nonché le notifiche di macellazione di suini (in capi) e di gruppi di pollame (in kg)."@it ;
     sh:order 8 ;
     sh:targetClass :GroupNotification ;
     sh:property
@@ -772,10 +990,10 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "ID"@en,
             "ID"@fr,
             "ID"@it ;
-        sh:description "Eindeutiger Identifikator der Bewegung, der durch das System vergeben wird."@de,
-            "Unique identifier of the movement, assigned by the system."@en,
-            "Identifiant univoque du mouvement, attribué par le système."@fr,
-            "Identificatore univoco del movimento, attribuito dal sistema."@it ;
+        sh:description "Pro Nutztierart eindeutiger Identifikator der Bewegung, der durch das System vergeben wird."@de,
+            "Identifier of the movement, unique per livestock species and assigned by the system."@en,
+            "Identifiant du mouvement, univoque par espèce de rente et attribué par le système."@fr,
+            "Identificatore del movimento, univoco per specie di animali da reddito e attribuito dal sistema."@it ;
         sh:path :id ;
         sh:datatype xsd:string ;
         sh:minCount 1 ;
@@ -958,4 +1176,103 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "A group notification states at most one local unit as its origin."@en,
             "Une notification de groupe indique au plus une unité locale comme provenance."@fr,
             "Una notifica di gruppo indica al massimo un'unità locale come provenienza."@it ;
+    ] .
+
+:Stay a sh:NodeShape, rdfs:Class ;
+    rdfs:label "Aufenthalt"@de,
+        "Stay"@en,
+        "Séjour"@fr,
+        "Soggiorno"@it ;
+    rdfs:comment "Der Zeitraum, während dem sich ein Einzeltier auf einer örtlichen Einheit befindet. Die TVD leitet die Aufenthalte aus den Zugangs- und Abgangsmeldungen ab. Aneinandergereiht ergeben sie den Verlauf eines Tiers, wie er etwa für die Rückverfolgung im Seuchenfall benötigt wird. Ein Aufenthalt ohne Abgangsdatum dauert noch an. Bei Equiden kann ein Aufenthalt im Ausland liegen; dann ist keine örtliche Einheit angegeben."@de,
+        "The period during which an individual animal is located on a local unit. The TVD derives stays from arrival and departure notifications. Taken in sequence, they form an animal's history, as needed for instance to trace animals in the event of a disease outbreak. A stay without a date of departure is still ongoing. For equids, a stay may be abroad; in that case no local unit is given."@en,
+        "La période pendant laquelle un animal individuel se trouve sur une unité locale. La BDTA déduit les séjours des notifications d'entrée et de sortie. Mis bout à bout, ils forment l'historique d'un animal, tel qu'il est nécessaire par exemple pour la traçabilité en cas d'épizootie. Un séjour sans date de sortie est encore en cours. Pour les équidés, un séjour peut avoir lieu à l'étranger ; aucune unité locale n'est alors indiquée."@fr,
+        "Il periodo durante il quale un animale singolo si trova su un'unità locale. La BDTA deduce i soggiorni dalle notifiche di entrata e di uscita. Messi in sequenza, formano lo storico di un animale, come è necessario ad esempio per la tracciabilità in caso di epizoozia. Un soggiorno senza data di uscita è ancora in corso. Per gli equidi un soggiorno può trovarsi all'estero; in tal caso non è indicata alcuna unità locale."@it ;
+    :animalTracingTerm "CattleDetailV1StaysResponse", "SheepDetailV1StaysResponse", "GoatDetailV1StaysResponse", "EquidDetailsV1FarmHistoryResponse" ;
+    sh:order 9 ;
+    sh:targetClass :Stay ;
+    sh:property
+    [
+        sh:order 3 ;
+        sh:name "Zugangsdatum"@de,
+            "Date of arrival"@en,
+            "Date d'entrée"@fr,
+            "Data di entrata"@it ;
+        :animalTracingTerm "CattleDetailV1StaysResponse.arrival", "SheepDetailV1StaysResponse.arrival", "GoatDetailV1StaysResponse.arrival", "EquidDetailsV1FarmHistoryResponse.dateOfArrival" ;
+        sh:description "Datum, an dem das Tier auf die örtliche Einheit gekommen ist"@de,
+            "Date on which the animal arrived on the local unit"@en,
+            "Date à laquelle l'animal est arrivé sur l'unité locale"@fr,
+            "Data in cui l'animale è arrivato sull'unità locale"@it ;
+        sh:path :dateOfArrival ;
+        sh:datatype xsd:date ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 4 ;
+        sh:name "Abgangsdatum"@de,
+            "Date of departure"@en,
+            "Date de sortie"@fr,
+            "Data di uscita"@it ;
+        :animalTracingTerm "CattleDetailV1StaysResponse.leaving", "SheepDetailV1StaysResponse.leaving", "GoatDetailV1StaysResponse.leaving", "EquidDetailsV1FarmHistoryResponse.dateOfLeaving" ;
+        sh:description "Datum, an dem das Tier die örtliche Einheit verlassen hat. Fehlt es, hält sich das Tier noch dort auf."@de,
+            "Date on which the animal left the local unit. If it is missing, the animal is still there."@en,
+            "Date à laquelle l'animal a quitté l'unité locale. Si elle manque, l'animal s'y trouve encore."@fr,
+            "Data in cui l'animale ha lasciato l'unità locale. Se manca, l'animale vi si trova ancora."@it ;
+        sh:path :dateOfLeaving ;
+        sh:datatype xsd:date ;
+        sh:maxCount 1 ;
+    ],
+    [
+        sh:order 5 ;
+        sh:name "Im Ausland"@de,
+            "Abroad"@en,
+            "À l'étranger"@fr,
+            "All'estero"@it ;
+        :animalTracingTerm "EquidDetailsV1FarmHistoryResponse.isAbroad" ;
+        sh:description "Nur für Equiden: gibt an, ob sich der Equide während des Aufenthalts im Ausland befand"@de,
+            "Only for equids: states whether the equid was abroad during the stay"@en,
+            "Uniquement pour les équidés : indique si l'équidé se trouvait à l'étranger pendant le séjour"@fr,
+            "Solo per gli equidi: indica se l'equide si trovava all'estero durante il soggiorno"@it ;
+        sh:path :abroad ;
+        sh:datatype xsd:boolean ;
+        sh:maxCount 1 ;
+    ] ;
+    sh:property [
+        sh:order 1 ;
+        sh:name "Einzeltier"@de,
+            "Individual animal"@en,
+            "Animal individuel"@fr,
+            "Animale singolo"@it ;
+        sh:description "Einzeltier, das sich auf der örtlichen Einheit aufhält"@de,
+            "Individual animal that stays on the local unit"@en,
+            "Animal individuel qui séjourne sur l'unité locale"@fr,
+            "Animale singolo che soggiorna sull'unità locale"@it ;
+        :animalTracingTerm "CattleDetailV1Response.eartagNumber", "SheepDetailV1Response.eartagNumber", "GoatDetailV1Response.eartagNumber", "EquidDetailsV1EquidResponse.ueln" ;
+        sh:path :animal ;
+        sh:class :Animal ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Ein Aufenthalt bezieht sich auf genau ein Einzeltier."@de,
+            "A stay refers to exactly one individual animal."@en,
+            "Un séjour se rapporte à exactement un animal individuel."@fr,
+            "Un soggiorno si riferisce a esattamente un animale singolo."@it ;
+    ],
+    [
+        sh:order 2 ;
+        sh:name "Örtliche Einheit"@de,
+            "Local unit"@en,
+            "Unité locale"@fr,
+            "Unità locale"@it ;
+        :animalTracingTerm "CattleDetailV1StaysResponse.stayLocalUnit", "SheepDetailV1StaysResponse.stayLocalUnit", "GoatDetailV1StaysResponse.stayLocalUnit", "EquidDetailsV1FarmHistoryResponse.localId" ;
+        sh:description "Örtliche Einheit, auf der sich das Tier aufhält. Fehlt bei einem Aufenthalt im Ausland."@de,
+            "Local unit on which the animal stays. Missing for a stay abroad."@en,
+            "Unité locale sur laquelle l'animal séjourne. Manque pour un séjour à l'étranger."@fr,
+            "Unità locale sulla quale l'animale soggiorna. Manca per un soggiorno all'estero."@it ;
+        sh:path :localUnit ;
+        sh:class eCH-0261:LocalUnit ;
+        sh:maxCount 1 ;
+        sh:message "Ein Aufenthalt bezieht sich auf höchstens eine örtliche Einheit."@de,
+            "A stay refers to at most one local unit."@en,
+            "Un séjour se rapporte à au plus une unité locale."@fr,
+            "Un soggiorno si riferisce al massimo a un'unità locale."@it ;
     ] .
