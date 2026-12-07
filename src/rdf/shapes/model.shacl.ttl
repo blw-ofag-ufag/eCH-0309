@@ -765,10 +765,10 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
         "Individual animal notification"@en,
         "Notification d'animal individuel"@fr,
         "Notifica di animale singolo"@it ;
-    rdfs:comment "Ein Ereignis, das ein Einzeltier betrifft. Als Ereignisse gelten Bewegungsmeldungen, Meldungen von Grunddaten, Änderungen einzelner Attribute der Grunddaten sowie finale Meldungen. Bei Wiederkäuern bezieht sich eine Meldung immer auf die örtliche Einheit, auf der das Ereignis stattgefunden hat, und kann zusätzlich die örtliche Einheit der Herkunft angeben; gemeldet wird sie durch die berechtigten Personen der Tierhaltung. Bei Equiden liegt die Verantwortung für das Meldewesen beim Eigentümer oder bei der Eigentümerin: Eine Meldung bezieht sich immer auf den verantwortlichen Equideneigentümer, eine örtliche Einheit ist nicht in jedem Fall angegeben."@de,
-        "An event concerning an individual animal. Events comprise movement notifications, notifications of basic data, changes to individual attributes of the basic data as well as final notifications. For ruminants, a notification always refers to the local unit at which the event took place and may in addition state the local unit of origin; it is reported by the authorised persons of the animal holding. For equids, responsibility for reporting lies with the owner: a notification always refers to the responsible equid owner, and a local unit is not given in every case."@en,
-        "Un événement concernant un animal individuel. Sont considérées comme événements les notifications de mouvement, les notifications de données de base, les modifications d'attributs individuels des données de base ainsi que les notifications finales. Pour les ruminants, une notification se rapporte toujours à l'unité locale où l'événement a eu lieu et peut en outre indiquer l'unité locale de provenance ; elle est annoncée par les personnes autorisées de l'unité d'élevage. Pour les équidés, la responsabilité des notifications incombe au propriétaire : une notification se rapporte toujours au propriétaire d'équidés responsable, et une unité locale n'est pas indiquée dans tous les cas."@fr,
-        "Un evento che riguarda un animale singolo. Sono considerati eventi le notifiche di movimento, le notifiche di dati di base, le modifiche di singoli attributi dei dati di base nonché le notifiche finali. Per i ruminanti, una notifica si riferisce sempre all'unità locale in cui si è verificato l'evento e può inoltre indicare l'unità locale di provenienza; è notificata dalle persone autorizzate della detenzione di animali. Per gli equidi, la responsabilità delle notifiche spetta al proprietario: una notifica si riferisce sempre al proprietario di equidi responsabile, e un'unità locale non è indicata in tutti i casi."@it ;
+    rdfs:comment "Ein Ereignis, das ein Einzeltier betrifft. Als Ereignisse gelten Bewegungsmeldungen, Meldungen von Grunddaten, Änderungen einzelner Attribute der Grunddaten sowie finale Meldungen. Bei Wiederkäuern bezieht sich eine Meldung immer auf die örtliche Einheit, auf der das Ereignis stattgefunden hat, und kann zusätzlich die örtliche Einheit der Herkunft angeben; gemeldet wird sie durch die berechtigten Personen der Tierhaltung. Aus den Zugangs- und Abgangsmeldungen leitet die TVD die Aufenthalte eines Wiederkäuers auf den örtlichen Einheiten ab; aneinandergereiht ergeben sie den Verlauf des Tiers. Bei Equiden liegt die Verantwortung für das Meldewesen beim Eigentümer oder bei der Eigentümerin: Eine Meldung bezieht sich immer auf den verantwortlichen Equideneigentümer, eine örtliche Einheit ist nicht in jedem Fall angegeben."@de,
+        "An event concerning an individual animal. Events comprise movement notifications, notifications of basic data, changes to individual attributes of the basic data as well as final notifications. For ruminants, a notification always refers to the local unit at which the event took place and may in addition state the local unit of origin; it is reported by the authorised persons of the animal holding. From the arrival and departure notifications, the TVD derives the stays of a ruminant on the local units; taken in sequence, they make up the animal's history. For equids, responsibility for reporting lies with the owner: a notification always refers to the responsible equid owner, and a local unit is not given in every case."@en,
+        "Un événement concernant un animal individuel. Sont considérées comme événements les notifications de mouvement, les notifications de données de base, les modifications d'attributs individuels des données de base ainsi que les notifications finales. Pour les ruminants, une notification se rapporte toujours à l'unité locale où l'événement a eu lieu et peut en outre indiquer l'unité locale de provenance ; elle est annoncée par les personnes autorisées de l'unité d'élevage. À partir des notifications d'entrée et de sortie, la BDTA déduit les séjours d'un ruminant sur les unités locales ; mis bout à bout, ils retracent le parcours de l'animal. Pour les équidés, la responsabilité des notifications incombe au propriétaire : une notification se rapporte toujours au propriétaire d'équidés responsable, et une unité locale n'est pas indiquée dans tous les cas."@fr,
+        "Un evento che riguarda un animale singolo. Sono considerati eventi le notifiche di movimento, le notifiche di dati di base, le modifiche di singoli attributi dei dati di base nonché le notifiche finali. Per i ruminanti, una notifica si riferisce sempre all'unità locale in cui si è verificato l'evento e può inoltre indicare l'unità locale di provenienza; è notificata dalle persone autorizzate della detenzione di animali. Dalle notifiche di entrata e di uscita, la BDTA deduce i soggiorni di un ruminante sulle unità locali; messi in sequenza, ne ricostruiscono il percorso. Per gli equidi, la responsabilità delle notifiche spetta al proprietario: una notifica si riferisce sempre al proprietario di equidi responsabile, e un'unità locale non è indicata in tutti i casi."@it ;
     :animalTracingTerm "CattleDetailV1NotificationResponse", "SheepDetailV1NotificationResponse", "GoatDetailV1NotificationResponse" ;
     sh:order 7 ;
     sh:targetClass :AnimalNotification ;
@@ -1176,103 +1176,4 @@ eCH-0261:LocalUnit a sh:NodeShape, rdfs:Class ;
             "A group notification states at most one local unit as its origin."@en,
             "Une notification de groupe indique au plus une unité locale comme provenance."@fr,
             "Una notifica di gruppo indica al massimo un'unità locale come provenienza."@it ;
-    ] .
-
-:Stay a sh:NodeShape, rdfs:Class ;
-    rdfs:label "Aufenthalt"@de,
-        "Stay"@en,
-        "Séjour"@fr,
-        "Soggiorno"@it ;
-    rdfs:comment "Der Zeitraum, während dem sich ein Einzeltier auf einer örtlichen Einheit befindet. Die TVD leitet die Aufenthalte aus den Zugangs- und Abgangsmeldungen ab. Aneinandergereiht ergeben sie den Verlauf eines Tiers, wie er etwa für die Rückverfolgung im Seuchenfall benötigt wird. Ein Aufenthalt ohne Abgangsdatum dauert noch an. Bei Equiden kann ein Aufenthalt im Ausland liegen; dann ist keine örtliche Einheit angegeben."@de,
-        "The period during which an individual animal is located on a local unit. The TVD derives stays from arrival and departure notifications. Taken in sequence, they form an animal's history, as needed for instance to trace animals in the event of a disease outbreak. A stay without a date of departure is still ongoing. For equids, a stay may be abroad; in that case no local unit is given."@en,
-        "La période pendant laquelle un animal individuel se trouve sur une unité locale. La BDTA déduit les séjours des notifications d'entrée et de sortie. Mis bout à bout, ils forment l'historique d'un animal, tel qu'il est nécessaire par exemple pour la traçabilité en cas d'épizootie. Un séjour sans date de sortie est encore en cours. Pour les équidés, un séjour peut avoir lieu à l'étranger ; aucune unité locale n'est alors indiquée."@fr,
-        "Il periodo durante il quale un animale singolo si trova su un'unità locale. La BDTA deduce i soggiorni dalle notifiche di entrata e di uscita. Messi in sequenza, formano lo storico di un animale, come è necessario ad esempio per la tracciabilità in caso di epizoozia. Un soggiorno senza data di uscita è ancora in corso. Per gli equidi un soggiorno può trovarsi all'estero; in tal caso non è indicata alcuna unità locale."@it ;
-    :animalTracingTerm "CattleDetailV1StaysResponse", "SheepDetailV1StaysResponse", "GoatDetailV1StaysResponse", "EquidDetailsV1FarmHistoryResponse" ;
-    sh:order 9 ;
-    sh:targetClass :Stay ;
-    sh:property
-    [
-        sh:order 3 ;
-        sh:name "Zugangsdatum"@de,
-            "Date of arrival"@en,
-            "Date d'entrée"@fr,
-            "Data di entrata"@it ;
-        :animalTracingTerm "CattleDetailV1StaysResponse.arrival", "SheepDetailV1StaysResponse.arrival", "GoatDetailV1StaysResponse.arrival", "EquidDetailsV1FarmHistoryResponse.dateOfArrival" ;
-        sh:description "Datum, an dem das Tier auf die örtliche Einheit gekommen ist"@de,
-            "Date on which the animal arrived on the local unit"@en,
-            "Date à laquelle l'animal est arrivé sur l'unité locale"@fr,
-            "Data in cui l'animale è arrivato sull'unità locale"@it ;
-        sh:path :dateOfArrival ;
-        sh:datatype xsd:date ;
-        sh:minCount 1 ;
-        sh:maxCount 1 ;
-    ],
-    [
-        sh:order 4 ;
-        sh:name "Abgangsdatum"@de,
-            "Date of departure"@en,
-            "Date de sortie"@fr,
-            "Data di uscita"@it ;
-        :animalTracingTerm "CattleDetailV1StaysResponse.leaving", "SheepDetailV1StaysResponse.leaving", "GoatDetailV1StaysResponse.leaving", "EquidDetailsV1FarmHistoryResponse.dateOfLeaving" ;
-        sh:description "Datum, an dem das Tier die örtliche Einheit verlassen hat. Fehlt es, hält sich das Tier noch dort auf."@de,
-            "Date on which the animal left the local unit. If it is missing, the animal is still there."@en,
-            "Date à laquelle l'animal a quitté l'unité locale. Si elle manque, l'animal s'y trouve encore."@fr,
-            "Data in cui l'animale ha lasciato l'unità locale. Se manca, l'animale vi si trova ancora."@it ;
-        sh:path :dateOfLeaving ;
-        sh:datatype xsd:date ;
-        sh:maxCount 1 ;
-    ],
-    [
-        sh:order 5 ;
-        sh:name "Im Ausland"@de,
-            "Abroad"@en,
-            "À l'étranger"@fr,
-            "All'estero"@it ;
-        :animalTracingTerm "EquidDetailsV1FarmHistoryResponse.isAbroad" ;
-        sh:description "Nur für Equiden: gibt an, ob sich der Equide während des Aufenthalts im Ausland befand"@de,
-            "Only for equids: states whether the equid was abroad during the stay"@en,
-            "Uniquement pour les équidés : indique si l'équidé se trouvait à l'étranger pendant le séjour"@fr,
-            "Solo per gli equidi: indica se l'equide si trovava all'estero durante il soggiorno"@it ;
-        sh:path :abroad ;
-        sh:datatype xsd:boolean ;
-        sh:maxCount 1 ;
-    ] ;
-    sh:property [
-        sh:order 1 ;
-        sh:name "Einzeltier"@de,
-            "Individual animal"@en,
-            "Animal individuel"@fr,
-            "Animale singolo"@it ;
-        sh:description "Einzeltier, das sich auf der örtlichen Einheit aufhält"@de,
-            "Individual animal that stays on the local unit"@en,
-            "Animal individuel qui séjourne sur l'unité locale"@fr,
-            "Animale singolo che soggiorna sull'unità locale"@it ;
-        :animalTracingTerm "CattleDetailV1Response.eartagNumber", "SheepDetailV1Response.eartagNumber", "GoatDetailV1Response.eartagNumber", "EquidDetailsV1EquidResponse.ueln" ;
-        sh:path :animal ;
-        sh:class :Animal ;
-        sh:minCount 1 ;
-        sh:maxCount 1 ;
-        sh:message "Ein Aufenthalt bezieht sich auf genau ein Einzeltier."@de,
-            "A stay refers to exactly one individual animal."@en,
-            "Un séjour se rapporte à exactement un animal individuel."@fr,
-            "Un soggiorno si riferisce a esattamente un animale singolo."@it ;
-    ],
-    [
-        sh:order 2 ;
-        sh:name "Örtliche Einheit"@de,
-            "Local unit"@en,
-            "Unité locale"@fr,
-            "Unità locale"@it ;
-        :animalTracingTerm "CattleDetailV1StaysResponse.stayLocalUnit", "SheepDetailV1StaysResponse.stayLocalUnit", "GoatDetailV1StaysResponse.stayLocalUnit", "EquidDetailsV1FarmHistoryResponse.localId" ;
-        sh:description "Örtliche Einheit, auf der sich das Tier aufhält. Fehlt bei einem Aufenthalt im Ausland."@de,
-            "Local unit on which the animal stays. Missing for a stay abroad."@en,
-            "Unité locale sur laquelle l'animal séjourne. Manque pour un séjour à l'étranger."@fr,
-            "Unità locale sulla quale l'animale soggiorna. Manca per un soggiorno all'estero."@it ;
-        sh:path :localUnit ;
-        sh:class eCH-0261:LocalUnit ;
-        sh:maxCount 1 ;
-        sh:message "Ein Aufenthalt bezieht sich auf höchstens eine örtliche Einheit."@de,
-            "A stay refers to at most one local unit."@en,
-            "Un séjour se rapporte à au plus une unité locale."@fr,
-            "Un soggiorno si riferisce al massimo a un'unità locale."@it ;
     ] .
