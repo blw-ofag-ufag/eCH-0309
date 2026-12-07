@@ -41,7 +41,9 @@
 @prefix animalhistorystate:     <https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/> .
 @prefix equidnotificationstate: <https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/> .
 @prefix equidwithersclass:      <https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/> .
+@prefix equidspecies:           <https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/> .
 @prefix notificationtype:       <https://agriculture.ld.admin.ch/eCH-0309/1/notificationtype/> .
+@prefix farmtype:               <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/> .
 
 @prefix schema:                 <http://schema.org/> .
 
@@ -64,8 +66,6 @@ codelist:Genus a schema:CategoryCodeSet ;
         genus:Pig,
         genus:Sheep,
         genus:Goat,
-        genus:Camelid,
-        genus:Game,
         genus:Equid,
         genus:Poultry .
 
@@ -116,30 +116,6 @@ genus:Goat a schema:CategoryCode ;
         "Domestic goats"@en,
         "Chèvres domestiques"@fr,
         "Caprini domestici"@it .
-
-genus:Camelid a schema:CategoryCode ;
-    schema:inCodeSet codelist:Genus ;
-    schema:codeValue "Camelid" ;
-    schema:name "Kameliden"@de,
-        "Camelid"@en,
-        "Camélidés"@fr,
-        "Camelidi"@it ;
-    schema:description "Neuweltkameliden"@de,
-        "New World camelids"@en,
-        "Camélidés du Nouveau Monde"@fr,
-        "Camelidi del Nuovo Mondo"@it .
-
-genus:Game a schema:CategoryCode ;
-    schema:inCodeSet codelist:Genus ;
-    schema:codeValue "Game" ;
-    schema:name "Wild"@de,
-        "Game"@en,
-        "Gibier"@fr,
-        "Selvaggina"@it ;
-    schema:description "Wild in Gehegen"@de,
-        "Farmed game in enclosures"@en,
-        "Gibier détenu dans des enclos"@fr,
-        "Selvaggina tenuta in recinti"@it .
 
 genus:Equid a schema:CategoryCode ;
     schema:inCodeSet codelist:Genus ;
@@ -418,6 +394,75 @@ equidwithersclass:GreaterThan148cm a schema:CategoryCode ;
 
 
 # ------------------------------------------------------------------------------
+# Equidenart -- openAPI EquidSpecies
+# No Wertebereich table in the Hilfsmittel. The openAPI value Undefined is not
+# adopted (see tests/test_code_lists.py).
+# ------------------------------------------------------------------------------
+
+codelist:EquidSpecies a schema:CategoryCodeSet ;
+    schema:name "Equidenart"@de,
+        "Equid species"@en,
+        "Espèce d'équidé"@fr,
+        "Specie di equide"@it ;
+    schema:description "Einteilung der Equiden in Pferd, Esel und die beiden Kreuzungen Maultier und Maulesel."@de,
+        "Classification of equids into horse, donkey and the two crosses mule and hinny."@en,
+        "Classification des équidés en cheval, âne et les deux croisements mulet et bardot."@fr,
+        "Suddivisione degli equidi in cavallo, asino e i due incroci mulo e bardotto."@it ;
+    schema:hasCategoryCode equidspecies:Horse,
+        equidspecies:Donkey,
+        equidspecies:Mule,
+        equidspecies:Hinny .
+
+equidspecies:Horse a schema:CategoryCode ;
+    schema:inCodeSet codelist:EquidSpecies ;
+    schema:codeValue "Horse" ;
+    schema:name "Pferd"@de,
+        "Horse"@en,
+        "Cheval"@fr,
+        "Cavallo"@it ;
+    schema:description "Hauspferd (Equus caballus)"@de,
+        "Domestic horse (Equus caballus)"@en,
+        "Cheval domestique (Equus caballus)"@fr,
+        "Cavallo domestico (Equus caballus)"@it .
+
+equidspecies:Donkey a schema:CategoryCode ;
+    schema:inCodeSet codelist:EquidSpecies ;
+    schema:codeValue "Donkey" ;
+    schema:name "Esel"@de,
+        "Donkey"@en,
+        "Âne"@fr,
+        "Asino"@it ;
+    schema:description "Hausesel (Equus asinus)"@de,
+        "Domestic donkey (Equus asinus)"@en,
+        "Âne domestique (Equus asinus)"@fr,
+        "Asino domestico (Equus asinus)"@it .
+
+equidspecies:Mule a schema:CategoryCode ;
+    schema:inCodeSet codelist:EquidSpecies ;
+    schema:codeValue "Mule" ;
+    schema:name "Maultier"@de,
+        "Mule"@en,
+        "Mulet"@fr,
+        "Mulo"@it ;
+    schema:description "Kreuzung aus Eselhengst und Pferdestute"@de,
+        "Cross between a male donkey and a female horse"@en,
+        "Croisement d'un âne et d'une jument"@fr,
+        "Incrocio tra un asino e una cavalla"@it .
+
+equidspecies:Hinny a schema:CategoryCode ;
+    schema:inCodeSet codelist:EquidSpecies ;
+    schema:codeValue "Hinny" ;
+    schema:name "Maulesel"@de,
+        "Hinny"@en,
+        "Bardot"@fr,
+        "Bardotto"@it ;
+    schema:description "Kreuzung aus Pferdehengst und Eselstute"@de,
+        "Cross between a male horse and a female donkey"@en,
+        "Croisement d'un étalon et d'une ânesse"@fr,
+        "Incrocio tra uno stallone e un'asina"@it .
+
+
+# ------------------------------------------------------------------------------
 # Bewegungstyp -- aus dem Hilfsmittel, Tabelle 8: Definition Wertebereich Bewegungstyp
 # ------------------------------------------------------------------------------
 
@@ -523,10 +568,10 @@ notificationtype:Export a schema:CategoryCode ;
         "Export"@en,
         "Exportation"@fr,
         "Esportazione"@it ;
-    schema:description "Bei Equiden: Eigentumsabgabe ins Ausland"@de,
-        "For equids: transfer of ownership abroad"@en,
-        "Pour les équidés : cession de propriété à l'étranger"@fr,
-        "Per gli equidi: cessione di proprietà all'estero"@it .
+    schema:description "Bei Equiden: Standortwechsel ins Ausland"@de,
+        "For equids: change of location abroad"@en,
+        "Pour les équidés : changement de lieu de détention vers l'étranger"@fr,
+        "Per gli equidi: cambiamento di ubicazione verso l'estero"@it .
 
 notificationtype:DayStay a schema:CategoryCode ;
     schema:inCodeSet codelist:NotificationType ;
@@ -668,3 +713,205 @@ equidnotificationstate:LocationChangeAndAcquisitionPending a schema:CategoryCode
         "Notifications of a change of location and of a transfer of ownership have not yet been completed"@en,
         "Les annonces d'un changement de lieu et d'une reprise de propriété ne sont pas encore terminées"@fr,
         "Le notifiche di un cambiamento di ubicazione e di un'acquisizione della proprietà non sono ancora concluse"@it .
+
+# ------------------------------------------------------------------------------
+# Betriebsform -- openAPI LocalUnitResponse.farmType, FarmDataV1Response.farmType
+# The interface delivers an integer (format eCH-0261:farmTypeType, extended with
+# code 0 for unknown) without enumerating the values. Codes and German and
+# French designations follow the AGIS Merkmalskatalog Betriebsdaten (element
+# 2.1.2 farmType, version 1.100); the farm types 16, 17 and 99 are left out
+# because no TVD number can be assigned to them. To be checked against the TVD
+# table Enumerations.LocalUnitType; the Italian designations are drafts.
+# ------------------------------------------------------------------------------
+
+codelist:FarmType a schema:CategoryCodeSet ;
+    schema:name "Betriebsform"@de,
+        "Farm type"@en,
+        "Forme d'exploitation"@fr,
+        "Forma aziendale"@it ;
+    schema:description "Betriebsformen, die eine örtliche Einheit mit TVD-Nummer haben kann."@de,
+        "Farm types that a local unit with a TVD number can have."@en,
+        "Formes d'exploitation que peut avoir une unité locale dotée d'un numéro BDTA."@fr,
+        "Forme aziendali che può avere un'unità locale con numero BDTA."@it ;
+    schema:hasCategoryCode farmtype:0,
+        farmtype:1,
+        farmtype:2,
+        farmtype:4,
+        farmtype:5,
+        farmtype:6,
+        farmtype:9,
+        farmtype:10,
+        farmtype:11,
+        farmtype:12,
+        farmtype:13,
+        farmtype:14,
+        farmtype:15,
+        farmtype:20 .
+
+farmtype:0 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "0" ;
+    schema:name "Unbekannt"@de,
+        "Unknown"@en,
+        "Inconnu"@fr,
+        "Sconosciuto"@it ;
+    schema:description "Code der TVD-Schnittstelle für eine unbekannte Betriebsform"@de,
+        "Code of the TVD interface for an unknown farm type"@en,
+        "Code de l'interface BDTA pour une forme d'exploitation inconnue"@fr,
+        "Codice dell'interfaccia BDTA per una forma aziendale sconosciuta"@it .
+
+farmtype:1 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "1" ;
+    schema:name "Ganzjahresbetrieb"@de,
+        "Year-round farm"@en,
+        "Exploitation à l'année"@fr,
+        "Azienda gestita tutto l'anno"@it ;
+    schema:description "Betrieb nach LBV Art. 6"@de,
+        "Farm within the meaning of LBV Art. 6"@en,
+        "Exploitation au sens de l'art. 6 OTerm"@fr,
+        "Azienda ai sensi dell'art. 6 OTerm"@it .
+
+farmtype:2 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "2" ;
+    schema:name "Produktionsstätte"@de,
+        "Production site"@en,
+        "Unité de production"@fr,
+        "Unità di produzione"@it ;
+    schema:description "Produktionsstätte nach LBV Art. 6 Abs. 2"@de,
+        "Production site within the meaning of LBV Art. 6 para. 2"@en,
+        "Unité de production au sens de l'art. 6, al. 2, OTerm"@fr,
+        "Unità di produzione ai sensi dell'art. 6 cpv. 2 OTerm"@it .
+
+farmtype:4 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "4" ;
+    schema:name "Gemeinschaftsweidebetrieb"@de,
+        "Communal pasture farm"@en,
+        "Exploitation de pâturage communautaire"@fr,
+        "Azienda con pascoli comunitari"@it ;
+    schema:description "Gemeinschaftsweidebetrieb nach LBV Art. 8"@de,
+        "Communal pasture farm within the meaning of LBV Art. 8"@en,
+        "Exploitation de pâturages communautaires au sens de l'art. 8 OTerm"@fr,
+        "Azienda con pascoli comunitari ai sensi dell'art. 8 OTerm"@it .
+
+farmtype:5 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "5" ;
+    schema:name "Sömmerungsbetrieb"@de,
+        "Summering farm"@en,
+        "Exploitation d'estivage"@fr,
+        "Azienda d'estivazione"@it ;
+    schema:description "Sömmerungsbetrieb nach LBV Art. 9"@de,
+        "Summering farm within the meaning of LBV Art. 9"@en,
+        "Exploitation d'estivage au sens de l'art. 9 OTerm"@fr,
+        "Azienda d'estivazione ai sensi dell'art. 9 OTerm"@it .
+
+farmtype:6 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "6" ;
+    schema:name "Betriebsgemeinschaft"@de,
+        "Farm community"@en,
+        "Communauté d'exploitation"@fr,
+        "Comunità aziendale"@it ;
+    schema:description "Betriebsgemeinschaft nach LBV Art. 10"@de,
+        "Farm community within the meaning of LBV Art. 10"@en,
+        "Communauté d'exploitation au sens de l'art. 10 OTerm"@fr,
+        "Comunità aziendale ai sensi dell'art. 10 OTerm"@it .
+
+farmtype:9 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "9" ;
+    schema:name "Viehhandelsunternehmen mit Stallungen und Einrichtungen zum Halten von Tieren"@de,
+        "Livestock trading company with stables and facilities for keeping animals"@en,
+        "Entreprise de marchand de bétail disposant de locaux de stabulation et d'installations destinés à la détention d'animaux"@fr,
+        "Impresa di commercio di bestiame con stalle e installazioni per la detenzione di animali"@it ;
+    schema:description "Tierhaltung nach TSV Art. 6 Bst. o Ziff. 3"@de,
+        "Animal holding within the meaning of TSV Art. 6 let. o no. 3"@en,
+        "Unité d'élevage au sens de l'art. 6, let. o, ch. 3, OFE"@fr,
+        "Detenzione di animali ai sensi dell'art. 6 lett. o n. 3 OFE"@it .
+
+farmtype:10 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "10" ;
+    schema:name "Wanderherde"@de,
+        "Transhumant herd"@en,
+        "Troupeaux en transhumance"@fr,
+        "Gregge transumante"@it ;
+    schema:description "Tierhaltung nach TSV Art. 6 Bst. o Ziff. 2"@de,
+        "Animal holding within the meaning of TSV Art. 6 let. o no. 2"@en,
+        "Unité d'élevage au sens de l'art. 6, let. o, ch. 2, OFE"@fr,
+        "Detenzione di animali ai sensi dell'art. 6 lett. o n. 2 OFE"@it .
+
+farmtype:11 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "11" ;
+    schema:name "Tierklinik"@de,
+        "Veterinary clinic"@en,
+        "Clinique vétérinaire"@fr,
+        "Clinica veterinaria"@it ;
+    schema:description "Tierhaltung nach TSV Art. 6 Bst. o Ziff. 3"@de,
+        "Animal holding within the meaning of TSV Art. 6 let. o no. 3"@en,
+        "Unité d'élevage au sens de l'art. 6, let. o, ch. 3, OFE"@fr,
+        "Detenzione di animali ai sensi dell'art. 6 lett. o n. 3 OFE"@it .
+
+farmtype:12 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "12" ;
+    schema:name "Schlachtbetrieb"@de,
+        "Slaughterhouse"@en,
+        "Abattoir"@fr,
+        "Macello"@it ;
+    schema:description "Tierhaltung nach TSV Art. 6 Bst. o Ziff. 3"@de,
+        "Animal holding within the meaning of TSV Art. 6 let. o no. 3"@en,
+        "Unité d'élevage au sens de l'art. 6, let. o, ch. 3, OFE"@fr,
+        "Detenzione di animali ai sensi dell'art. 6 lett. o n. 3 OFE"@it .
+
+farmtype:13 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "13" ;
+    schema:name "Viehmarkt, Viehauktion, Viehausstellung und ähnliche Veranstaltung"@de,
+        "Livestock market, livestock auction, livestock show and similar event"@en,
+        "Marché de bétail, vente aux enchères de bétail, exposition de bétail et autre manifestation semblable"@fr,
+        "Mercato di bestiame, asta di bestiame, esposizione di bestiame e manifestazione analoga"@it ;
+    schema:description "Tierhaltung nach TSV Art. 6 Bst. o Ziff. 4"@de,
+        "Animal holding within the meaning of TSV Art. 6 let. o no. 4"@en,
+        "Unité d'élevage au sens de l'art. 6, let. o, ch. 4, OFE"@fr,
+        "Detenzione di animali ai sensi dell'art. 6 lett. o n. 4 OFE"@it .
+
+farmtype:14 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "14" ;
+    schema:name "Betriebszweiggemeinschaft"@de,
+        "Farm branch community"@en,
+        "Communauté partielle d'exploitation"@fr,
+        "Comunità aziendale settoriale"@it ;
+    schema:description "Betriebszweiggemeinschaft nach LBV Art. 12"@de,
+        "Farm branch community within the meaning of LBV Art. 12"@en,
+        "Communauté partielle d'exploitation au sens de l'art. 12 OTerm"@fr,
+        "Comunità aziendale settoriale ai sensi dell'art. 12 OTerm"@it .
+
+farmtype:15 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "15" ;
+    schema:name "Nichtkommerzielle Tierhaltung"@de,
+        "Non-commercial animal holding"@en,
+        "Unité d'élevage non commercial"@fr,
+        "Detenzione di animali a scopo non commerciale"@it ;
+    schema:description "Tierhaltung nach TSV Art. 6 Bst. o Ziff. 5"@de,
+        "Animal holding within the meaning of TSV Art. 6 let. o no. 5"@en,
+        "Unité d'élevage au sens de l'art. 6, let. o, ch. 5, OFE"@fr,
+        "Detenzione di animali ai sensi dell'art. 6 lett. o n. 5 OFE"@it .
+
+farmtype:20 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "20" ;
+    schema:name "Tierhaltung"@de,
+        "Animal holding"@en,
+        "Unité d'élevage"@fr,
+        "Detenzione di animali"@it ;
+    schema:description "Tierhaltung nach LBV Art. 11"@de,
+        "Animal holding within the meaning of LBV Art. 11"@en,
+        "Unité d'élevage au sens de l'art. 11 OTerm"@fr,
+        "Detenzione di animali ai sensi dell'art. 11 OTerm"@it .

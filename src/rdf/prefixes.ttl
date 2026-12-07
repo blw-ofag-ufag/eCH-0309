@@ -13,7 +13,9 @@
 @prefix animalhistorystate:<https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/> .
 @prefix equidnotificationstate: <https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/> .
 @prefix equidwithersclass:<https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/> .
+@prefix equidspecies:   <https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/> .
 @prefix notificationtype:<https://agriculture.ld.admin.ch/eCH-0309/1/notificationtype/> .
+@prefix farmtype:       <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/> .
 
 # eCH standards
 @prefix eCH-0261:        <http://www.ech.ch/xmlns/ech-0261/1/> .

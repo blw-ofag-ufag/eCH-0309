@@ -28,31 +28,33 @@ Die Erfahrung BSE führte 1999 zum Aufbau einer nationalen Tierverkehrsdatenbank
 
 Waren ab 1999 vorerst Rinder meldepflichtig, folgten ab 2011 die Schweine und Equiden, wenn auch die Schweine bis heute nicht in Form von Einzeltiermeldungen. Ab 2014, respektive 2020 galt die Meldepflicht in die TVD dann auch für Kleinwiederkäuer (Schafe und Ziegen). Zu Beginn, 2014, betraf diese nur die Schlachtbetriebe. Seit 2014 besteht auch die Meldepflicht für Geflügel [@TVD-Verordnung, Fassung vom 1. Januar 2014, S. 20]. Seit dem Januar 2020 sind auch die Tierhaltenden von Kleinwiederkäuern in das Meldewesen der Einzeltiere eingebunden [@IdTVD-V, Anhang 1]. Die Identifizierung und Kennzeichnung der Klauentiere mit Ohrmarken, die Einzeltierregistrierung von Rindern, Schafen und Ziegen in der TVD, sowie die Meldung von Tierzugängen, Tierabgängen (Tier verlässt eine Tierhaltung lebend), Geburten, Einfuhr, Ausfuhr, Schlachtung, Hofschlachtung und Verendung (Tier wird als nicht mehr lebend abgemeldet), sind für alle Tierhaltenden in der Schweiz obligatorisch [@TSG, Art. 14 und 15a]. Die Meldungen unterliegen zudem gesetzlichen Meldefristen [@TSV, Art. 14].
 
-Die TVD ist Teil einer Systemlandschaft der Bereiche Landwirtschaft, Veterinärwesen und Lebensmittelsicherheit. Die zentrale Eingangspforte bildet dabei das Portal Agate [@blw-agate], mit dem Agrarpolitischen Informationssystem AGIS [@blw-agis] im Zentrum. @fig-system-map zeigt die IT-Systeme und Organisationen rund um die TVD und die Daten, die zwischen ihnen fliessen.
+Die TVD ist Teil einer Systemlandschaft der Bereiche Landwirtschaft, Veterinärwesen und Lebensmittelsicherheit. Die zentrale Eingangspforte bildet dabei das Portal Agate [@blw-agate]. @fig-system-map zeigt die IT-Systeme und Organisationen rund um die TVD und die Daten, die zwischen ihnen fliessen.
 
-![Systemlandschaft der TVD. IT-Systeme, Services und Organisationen rund um die Tierverkehrsdatenbank und die Datenflüsse zwischen ihnen.](../assets/img/tvd_subgraph.svg){#fig-system-map width="100%" .lightbox}
+![Systemlandschaft der TVD. IT-Systeme und Organisationen rund um die Tierverkehrsdatenbank und die Datenflüsse zwischen ihnen, gegliedert nach den Bereichen Landwirtschaft, Veterinärwesen und Lebensmittelsicherheit.](../assets/img/tvd_system_map_de.svg){#fig-system-map width="100%" fig-align="center" .lightbox}
 
-In der Verordnung über die Identitas AG und die Tierverkehrsdatenbank [@IdTVD-V] werden Inhalte zum Tierverkehr und Aufgaben der Identitas AG sowie die Zugriffsrechte auf die Daten weiter ausgeführt. Die Bedeutung der Identifizierung/Kennzeichnung von Nutztieren geht weit über die Seuchenthematik hinaus und fand deshalb auch Eingang in die landwirtschaftliche Gesetzgebung [@LwG] (Landwirtschaftsgesetz LwG Artikel 165g, 177 und 185) und diverse zugehörige Verordnungen. Die Daten aus dem Tierverkehr entwickelten sich zu einem unverzichtbaren Bestandteil in der Umsetzung agrarpolitischer Massnahmen, beispielsweise der tierbezogenen Direktzahlungen [@DZV, Titel 2, Kapitel 5, Abschnitte 7–9], der Bestimmung der Nährstoffflüsse oder des Agrarumweltmonitorings [@blw-agrarumweltmonitoring]. Weiter dienen die Daten auch als Grundlage für die Strukturerhebung der Landwirtschaft in der Schweiz [@bfs-stru] und generell der landwirtschaftlichen Statistik [@sbv-agristat].
+In der Verordnung über die Identitas AG und die Tierverkehrsdatenbank [@IdTVD-V] werden Inhalte zum Tierverkehr und Aufgaben der Identitas AG sowie die Zugriffsrechte auf die Daten weiter ausgeführt. Die Bedeutung der Identifizierung/Kennzeichnung von Nutztieren geht weit über die Seuchenthematik hinaus und fand deshalb auch Eingang in die landwirtschaftliche Gesetzgebung [@LwG] (Landwirtschaftsgesetz LwG Artikel 165g, 177 und 185) und diverse zugehörige Verordnungen. Die Daten aus dem Tierverkehr entwickelten sich zu einem unverzichtbaren Bestandteil in der Umsetzung agrarpolitischer Massnahmen, beispielsweise der tierbezogenen Direktzahlungen [@DZV, Titel 2, Kapitel 5, Abschnitte 7–9], der Bestimmung der Nährstoffflüsse oder des Agrarumweltmonitorings [@blw-agrarumweltmonitoring]. Weiter dienen die Daten auch als Grundlage für die Strukturerhebung der Landwirtschaft in der Schweiz [@bfs-stru] und generell der landwirtschaftlichen Statistik [@sbv-agristat]. Einige dieser Datenflüsse zeigt @fig-system-map.
 
 Rasch etablierte sich das Tiermeldewesen auch entlang der gesamten Lebensmittelwertschöpfungskette. Programme mit Tierwohl-, Rückverfolgbarkeits- und Herkunftsversprechen stützen sich darauf ab [@proviande-herkunft; @identitas-labelbase]. Die Vielfalt der Tierinformation aus dem Meldewesen des Tierverkehrs spiegelt sich auch in den öffentlich verfügbaren Datensätzen der Open Data Plattform Tierstatistik [@identitas-tierstatistik].
 
-Die technische Schnittstellenbeschreibung in diesem Dokument basiert auf der technischen Servicebeschreibung AnimalTracing v1.32, sowie der openAPI-Spezifikation v1.0 [@animaltracing-openapi].
+Die technische Schnittstellenbeschreibung in diesem Dokument basiert auf der technischen Servicebeschreibung AnimalTracing v1.32.1, sowie der openAPI-Spezifikation v1.0 [@animaltracing-openapi].
 
 ## Verweise {#sec-references}
 
 Schnittstellen: AnimalTracing API, Technische Servicebeschreibung AnimalTracing
 
-# Namespaces {#sec-namespaces}
+# Kurznamen und Namespaces {#sec-namespaces}
 
-@tbl-namespaces listet die Präfixe und Namespaces, die in diesem Dokument verwendet werden. Ein Präfix steht stellvertretend für eine Namespace-IRI, den gemeinsamen Anfang der IRIs eines Vokabulars. Die Turtle-Spezifikation beschreibt, wie solche [*Prefixed Names*](https://www.w3.org/TR/turtle/#prefixed-name) aufgelöst werden [@Turtle].
+Im Diagramm und in den Tabellen sind Klassen, Attribute und Werte mit Kurznamen bezeichnet, z.B. `:animal` oder `eCH-0261:LocalUnit`. Der Teil vor dem Doppelpunkt ist ein Präfix. Es steht für den Anfang eines weltweit eindeutigen Namens, einer sogenannten IRI, die wie eine Webadresse aufgebaut ist. @tbl-namespaces zeigt alle Präfixe, die in diesem Hilfsmittel verwendet werden. Die vollständige IRI von `genus:Cattle` lautet <https://agriculture.ld.admin.ch/eCH-0309/1/genus/Cattle>. Eine IRI ist in erster Linie ein Name. Ob sie sich auch aufrufen lässt, hängt davon ab, ob ihr Herausgeber unter dieser Adresse Informationen bereitstellt. Die IRIs dieses Hilfsmittels (mit dem Namespace `https://agriculture.ld.admin.ch/eCH-0309/1/`) stellt das BLW auf LINDAS, dem Linked-Data-Dienst des Bundes, bereit. Sie lassen sich deshalb aufrufen. Präfixe wie `eCH-0261:` zeigen, dass ein Begriff aus einem anderen Standard übernommen ist, hier aus eCH-0261 [@eCH-0261:1.1.0]. Den Namespace legt eCH-0261 selbst fest, unter diesen IRIs ist jedoch nichts abrufbar. Die Turtle-Spezifikation beschreibt, wie solche [*Prefixed Names*](https://www.w3.org/TR/turtle/#prefixed-name) aufgelöst werden [@Turtle].
 
 {{< include namespaces.md >}}
 
 # Datenmodell {#sec-data-model}
 
+Das Datenmodell beschreibt die Daten der TVD auf semantischer bzw. fachlicher Ebene. Es umfasst daher nicht alle Felder der TVD-Schnittstelle. Umfangreiche Wertebereiche wie die Rassen werden nicht aufgezählt. Wie die beschriebenen Attribute der TVD-Schnittstelle entsprechen, zeigt [Anhang D](#sec-appendix-d).
+
 ![UML-Diagramm des Datenmodells von eCH-0309.](../assets/img/uml.png){#fig-uml width="100%" .lightbox}
 
-@fig-uml zeigt die Klassen des Datenmodells und ihre Beziehungen. Jedes Rechteck ist eine Klasse, die Zeilen darin sind ihre Attribute; die eckigen Klammern geben an, wie viele Werte zulässig sind, von der Mindest- bis zur Höchstzahl — `[1..1]` bedeutet genau einen Wert, `[0..1]` höchstens einen. Ein Pfeil führt zu der Klasse, auf die verwiesen wird, und trägt den Namen der Beziehung; mehrere Beziehungen zwischen denselben Klassen teilen sich einen Pfeil. Die Linie mit dem Dreieck verbindet eine Klasse mit ihrer Oberklasse, auf die das Dreieck zeigt: Ein Wiederkäuer und ein Equide sind je ein Einzeltier und haben zusätzlich zu den gezeigten alle Attribute des Einzeltiers, die im Diagramm nicht wiederholt werden. Attribute mit einem Wertebereich sind wie alle übrigen dargestellt; die zulässigen Werte stehen in @sec-code-lists. Datentypen und Beschreibungen führt das Diagramm nicht auf, sie folgen in den Abschnitten zu den einzelnen Klassen.
+@fig-uml zeigt die Klassen des Datenmodells und ihre Beziehungen. Jedes Rechteck stellt eine Klasse dar. In den Klassen sind ausgewählte Attribute mit der minimalen und der maximalen Anzahl an Werten aufgeführt: `[1..1]` bedeutet genau einen Wert, `[0..1]` höchstens einen. Die Pfeile beschreiben die Beziehungen zwischen zwei Klassen. Ein Pfeil führt von der Klasse, welche die Beziehung hat, zu der Klasse, auf die verwiesen wird. Er trägt den Namen der Beziehung, wie er in den Tabellen zu den einzelnen Klassen und in den Daten verwendet wird. Die Anzahl gilt in Pfeilrichtung: `:animal [1..1]` bedeutet, dass sich eine Meldung Einzeltier auf genau ein Einzeltier bezieht. Für die Gegenrichtung ist keine Anzahl angegeben; meist können es beliebig viele sein, so können sich auf ein Einzeltier beliebig viele Meldungen beziehen. Wo die Anzahl von der Nutztierart abhängt, zeigt das Diagramm den allgemeinen Fall; die genauen Regeln stehen in den Abschnitten zu den einzelnen Klassen. Mehrere Beziehungen zwischen denselben Klassen sind in einem Pfeil dargestellt. Die Linie mit dem Dreieck verbindet eine Klasse mit ihrer Oberklasse, auf die das Dreieck zeigt: Ein Wiederkäuer und ein Equide sind je ein Einzeltier und haben zusätzlich zu den gezeigten alle Attribute des Einzeltiers. Die Attribute sind in den Abschnitten zu den einzelnen Klassen beschrieben, die zulässigen Werte der Wertebereiche in @sec-code-lists.
 
 {{< include entities.md >}}
 
@@ -95,10 +97,10 @@ Diese Bestimmungen gelten jedoch nur für die von eCH erarbeiteten Standards, ni
 | Name                           | Organisation                                            |
 |:-------------------------------|:--------------------------------------------------------|
 | Jaquelino Barbosa              | Qualitas AG                                             |
-| Florian Frauchiger             | eOperations Schweiz AG                                  |
+| Florian Frauchiger             | Geschäftsstelle IKT VSKT                                |
 | Daniela Hadorn Schneider       | Bundesamt für Lebensmittelsicherheit und Veterinärwesen |
 | David Joller                   | Identitas AG                                            |
-| Christoph Keller               | Kanton Bern                                             |
+| Christoph Keller               | VSKT                                                    |
 | Damian Oswald                  | Bundesamt für Landwirtschaft                            |
 | Matthieu Perthuis              | GS1 Switzerland                                         |
 | Sara Schärrer                  | Bundesamt für Lebensmittelsicherheit und Veterinärwesen |
@@ -114,6 +116,10 @@ Diese Bestimmungen gelten jedoch nur für die von eCH erarbeiteten Standards, ni
 {{< include glossary.md >}}
 
 # Anhang D - Abbildung auf die TVD-Schnittstelle {#sec-appendix-d .appendix}
+
+@tbl-animaltracing-attributes zeigt für jede Klasse und jedes Attribut des Datenmodells das entsprechende Feld der openAPI-Schnittstelle AnimalTracing [@animaltracing-openapi]. Bei einer Klasse ist das Schema der Schnittstelle angegeben, bei einem Attribut das Feld in der Form `Schema.Feld`. Steht bei einem Attribut nur der Name einer Enumeration, etwa `EnumGenus`, stammen seine Werte aus dieser Enumeration. Unterscheiden sich die Felder je nach Nutztierart, sind alle aufgeführt. Ein Strich bedeutet, dass die openAPI-Schnittstelle kein entsprechendes Feld enthält. Das betrifft die Gruppenmeldungen für Schweine und Geflügel sowie die Meldungen zu Equiden. Diese sind nur im Webservice AnimalTracing beschrieben (technische Servicebeschreibung v1.32.1).
+
+{{< include animaltracing-attributes.md >}}
 
 Bei den Wertebereichen in @tbl-animaltracing-enums ist der Code eines Werts das gleichnamige Element einer Enumeration der TVD-Schnittstelle AnimalTracing.
 
