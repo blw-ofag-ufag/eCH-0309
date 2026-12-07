@@ -749,18 +749,27 @@ def main():
             md_lines.append("")
             
             # skos:scopeNote holds explanations that are not part of the
-            # definition (rdfs:comment); they are shown as a footnote to the
-            # definition's first paragraph, so that the definition stays short.
+            # definition (rdfs:comment), so that the definition stays short.
+            # They are shown as footnotes: the n-th paragraph of the scope note
+            # explains the n-th paragraph of the definition and is anchored at
+            # its end; paragraphs beyond the definition's last one join the
+            # last footnote. One footnote per paragraph keeps each footnote on
+            # the page of the text it explains.
             scope_note = get_localized_value(g, shape, [SKOS.scopeNote], lang)
-            if comment:
-                paragraphs = comment.split("\n\n")
-                if scope_note:
-                    paragraphs[0] += f"[^scopenote-{slug}]"
+            paragraphs = comment.split("\n\n") if comment else [""]
+            notes = scope_note.split("\n\n") if scope_note else []
+            if len(notes) > len(paragraphs):
+                notes = notes[:len(paragraphs) - 1] + ["\n\n    ".join(notes[len(paragraphs) - 1:])]
+            footnotes = []
+            for n, note in enumerate(notes, start=1):
+                ref = f"scopenote-{slug}-{n}"
+                paragraphs[n - 1] += f"[^{ref}]"
+                footnotes.append(f"[^{ref}]: {note}")
+            if comment or footnotes:
                 md_lines.append("\n\n".join(paragraphs))
                 md_lines.append("")
-            if scope_note:
-                note_paragraphs = scope_note.split("\n\n")
-                md_lines.append(f"[^scopenote-{slug}]: " + "\n\n    ".join(note_paragraphs))
+            for footnote in footnotes:
+                md_lines.append(footnote)
                 md_lines.append("")
                 
             q_props = """
