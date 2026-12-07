@@ -618,16 +618,23 @@ def code_list_pages(g, data, lang, trans):
     return lines
 
 
-def used_namespaces(g, shapes):
+def used_namespaces(g, shapes, data=None):
     """Prefixes and namespaces of all IRIs that the data model refers to:
     the node shapes themselves, property paths, target classes, classes,
-    datatypes, referenced shapes and the members of sh:in lists."""
+    datatypes, referenced shapes and the members of sh:in lists, plus the
+    codes of the code lists in the data graph, whose IRIs the chapter on
+    code lists links to and which a query needs."""
     iris = set(shapes)
     for predicate in DATA_POSITIONS:
         iris.update(o for o in g.objects(None, predicate) if isinstance(o, URIRef))
     for head in g.objects(None, SH["in"]):
         iris.update(v for v in rdf_list(g, head) if isinstance(v, URIRef))
     iris.update(e for e in g.objects(None, SKOS.example) if isinstance(e, URIRef))
+    if data is not None:
+        for code_list in data.subjects(RDF.type, SCHEMA.CategoryCodeSet):
+            iris.add(code_list)
+            iris.update(c for c in data.objects(code_list, SCHEMA.hasCategoryCode) if isinstance(c, URIRef))
+            iris.update(c for c in data.subjects(SCHEMA.inCodeSet, code_list) if isinstance(c, URIRef))
     namespaces = {}
     for iri in iris:
         try:
@@ -970,7 +977,7 @@ def main():
             f.write("\n".join(md_lines))
 
         # Prefixes and namespaces used by the data model
-        ns_rows = [[f"{prefix}:", namespace] for prefix, namespace in used_namespaces(g, [s['uri'] for s in shapes_list])]
+        ns_rows = [[f"{prefix}:", namespace] for prefix, namespace in used_namespaces(g, [s['uri'] for s in shapes_list], data)]
         ns_lines = build_grid_table([trans['ns_prefix'], trans['ns_namespace']], ns_rows, [20, 80])
         ns_lines.append(f"\n: {trans['ns_caption']} {{#tbl-namespaces}}")
         with open(docs_dir / lang / "namespaces.md", "w", encoding="utf-8") as f:
