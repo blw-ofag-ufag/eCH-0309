@@ -748,8 +748,19 @@ def main():
             md_lines.append(f"## {label} {{#sec-{slug}}}")
             md_lines.append("")
             
+            # skos:scopeNote holds explanations that are not part of the
+            # definition (rdfs:comment); they are shown as a footnote to the
+            # definition's first paragraph, so that the definition stays short.
+            scope_note = get_localized_value(g, shape, [SKOS.scopeNote], lang)
             if comment:
-                md_lines.append(f"{comment}")
+                paragraphs = comment.split("\n\n")
+                if scope_note:
+                    paragraphs[0] += f"[^scopenote-{slug}]"
+                md_lines.append("\n\n".join(paragraphs))
+                md_lines.append("")
+            if scope_note:
+                note_paragraphs = scope_note.split("\n\n")
+                md_lines.append(f"[^scopenote-{slug}]: " + "\n\n    ".join(note_paragraphs))
                 md_lines.append("")
                 
             q_props = """
@@ -776,6 +787,9 @@ def main():
                 prop_uri = p["prop"]
                 p_name = get_localized_value(g, prop_uri, [SH.name, RDFS.label], lang) or ""
                 p_desc = get_localized_value(g, prop_uri, [SH.description, RDFS.comment, SH.message], lang) or ""
+                p_note = get_localized_value(g, prop_uri, [SKOS.scopeNote], lang)
+                if p_note:  # explanation beside the description, as an inline footnote
+                    p_desc = f"{p_desc}^[{p_note}]"
                 p_path_qname = format_uri(g, p['path']) if p['path'] else ""
                 order = p['order'].toPython() if p['order'] else 9999
                 
