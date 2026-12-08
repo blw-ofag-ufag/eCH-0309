@@ -28,8 +28,6 @@ eCH-0261:LocalUnit a owl:Class .
 
 :GroupNotification a owl:Class .
 
-:Stay a owl:Class .
-
 # ==============================================================================
 # OBJECT PROPERTIES
 # ==============================================================================
@@ -99,12 +97,6 @@ eCH-0261:LocalUnit a owl:Class .
 :microchipNumber a owl:DatatypeProperty .
 
 :placeOfBirth a owl:DatatypeProperty .
-
-:dateOfArrival a owl:DatatypeProperty .
-
-:dateOfLeaving a owl:DatatypeProperty .
-
-:abroad a owl:DatatypeProperty .
 
 :groupInformation a owl:DatatypeProperty .
 

@@ -618,16 +618,23 @@ def code_list_pages(g, data, lang, trans):
     return lines
 
 
-def used_namespaces(g, shapes):
+def used_namespaces(g, shapes, data=None):
     """Prefixes and namespaces of all IRIs that the data model refers to:
     the node shapes themselves, property paths, target classes, classes,
-    datatypes, referenced shapes and the members of sh:in lists."""
+    datatypes, referenced shapes and the members of sh:in lists, plus the
+    codes of the code lists in the data graph, whose IRIs the chapter on
+    code lists links to and which a query needs."""
     iris = set(shapes)
     for predicate in DATA_POSITIONS:
         iris.update(o for o in g.objects(None, predicate) if isinstance(o, URIRef))
     for head in g.objects(None, SH["in"]):
         iris.update(v for v in rdf_list(g, head) if isinstance(v, URIRef))
     iris.update(e for e in g.objects(None, SKOS.example) if isinstance(e, URIRef))
+    if data is not None:
+        for code_list in data.subjects(RDF.type, SCHEMA.CategoryCodeSet):
+            iris.add(code_list)
+            iris.update(c for c in data.objects(code_list, SCHEMA.hasCategoryCode) if isinstance(c, URIRef))
+            iris.update(c for c in data.subjects(SCHEMA.inCodeSet, code_list) if isinstance(c, URIRef))
     namespaces = {}
     for iri in iris:
         try:
@@ -748,8 +755,28 @@ def main():
             md_lines.append(f"## {label} {{#sec-{slug}}}")
             md_lines.append("")
             
-            if comment:
-                md_lines.append(f"{comment}")
+            # skos:scopeNote holds explanations that are not part of the
+            # definition (rdfs:comment), so that the definition stays short.
+            # They are shown as footnotes: the n-th paragraph of the scope note
+            # explains the n-th paragraph of the definition and is anchored at
+            # its end; paragraphs beyond the definition's last one join the
+            # last footnote. One footnote per paragraph keeps each footnote on
+            # the page of the text it explains.
+            scope_note = get_localized_value(g, shape, [SKOS.scopeNote], lang)
+            paragraphs = comment.split("\n\n") if comment else [""]
+            notes = scope_note.split("\n\n") if scope_note else []
+            if len(notes) > len(paragraphs):
+                notes = notes[:len(paragraphs) - 1] + ["\n\n    ".join(notes[len(paragraphs) - 1:])]
+            footnotes = []
+            for n, note in enumerate(notes, start=1):
+                ref = f"scopenote-{slug}-{n}"
+                paragraphs[n - 1] += f"[^{ref}]"
+                footnotes.append(f"[^{ref}]: {note}")
+            if comment or footnotes:
+                md_lines.append("\n\n".join(paragraphs))
+                md_lines.append("")
+            for footnote in footnotes:
+                md_lines.append(footnote)
                 md_lines.append("")
                 
             q_props = """
@@ -776,6 +803,9 @@ def main():
                 prop_uri = p["prop"]
                 p_name = get_localized_value(g, prop_uri, [SH.name, RDFS.label], lang) or ""
                 p_desc = get_localized_value(g, prop_uri, [SH.description, RDFS.comment, SH.message], lang) or ""
+                p_note = get_localized_value(g, prop_uri, [SKOS.scopeNote], lang)
+                if p_note:  # explanation beside the description, as an inline footnote
+                    p_desc = f"{p_desc}^[{p_note}]"
                 p_path_qname = format_uri(g, p['path']) if p['path'] else ""
                 order = p['order'].toPython() if p['order'] else 9999
                 
@@ -947,7 +977,7 @@ def main():
             f.write("\n".join(md_lines))
 
         # Prefixes and namespaces used by the data model
-        ns_rows = [[f"{prefix}:", namespace] for prefix, namespace in used_namespaces(g, [s['uri'] for s in shapes_list])]
+        ns_rows = [[f"{prefix}:", namespace] for prefix, namespace in used_namespaces(g, [s['uri'] for s in shapes_list], data)]
         ns_lines = build_grid_table([trans['ns_prefix'], trans['ns_namespace']], ns_rows, [20, 80])
         ns_lines.append(f"\n: {trans['ns_caption']} {{#tbl-namespaces}}")
         with open(docs_dir / lang / "namespaces.md", "w", encoding="utf-8") as f:

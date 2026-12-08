@@ -715,7 +715,7 @@ equidnotificationstate:LocationChangeAndAcquisitionPending a schema:CategoryCode
         "Le notifiche di un cambiamento di ubicazione e di un'acquisizione della proprietà non sono ancora concluse"@it .
 
 # ------------------------------------------------------------------------------
-# Betriebsform -- openAPI LocalUnitResponse.farmType, FarmDataV1Response.farmType
+# Tierhaltungstyp -- openAPI LocalUnitResponse.farmType, FarmDataV1Response.farmType
 # The interface delivers an integer (format eCH-0261:farmTypeType, extended with
 # code 0 for unknown) without enumerating the values. Codes and German and
 # French designations follow the AGIS Merkmalskatalog Betriebsdaten (element
@@ -725,14 +725,14 @@ equidnotificationstate:LocationChangeAndAcquisitionPending a schema:CategoryCode
 # ------------------------------------------------------------------------------
 
 codelist:FarmType a schema:CategoryCodeSet ;
-    schema:name "Betriebsform"@de,
-        "Farm type"@en,
-        "Forme d'exploitation"@fr,
-        "Forma aziendale"@it ;
-    schema:description "Betriebsformen, die eine örtliche Einheit mit TVD-Nummer haben kann."@de,
-        "Farm types that a local unit with a TVD number can have."@en,
-        "Formes d'exploitation que peut avoir une unité locale dotée d'un numéro BDTA."@fr,
-        "Forme aziendali che può avere un'unità locale con numero BDTA."@it ;
+    schema:name "Tierhaltungstyp"@de,
+        "Animal holding type"@en,
+        "Type d'unité d'élevage"@fr,
+        "Tipo di detenzione di animali"@it ;
+    schema:description "Tierhaltungstypen, die eine örtliche Einheit mit TVD-Nummer haben kann."@de,
+        "Animal holding types that a local unit with a TVD number can have."@en,
+        "Types d'unité d'élevage que peut avoir une unité locale dotée d'un numéro BDTA."@fr,
+        "Tipi di detenzione di animali che può avere un'unità locale con numero BDTA."@it ;
     schema:hasCategoryCode farmtype:0,
         farmtype:1,
         farmtype:2,
@@ -755,10 +755,10 @@ farmtype:0 a schema:CategoryCode ;
         "Unknown"@en,
         "Inconnu"@fr,
         "Sconosciuto"@it ;
-    schema:description "Code der TVD-Schnittstelle für eine unbekannte Betriebsform"@de,
-        "Code of the TVD interface for an unknown farm type"@en,
-        "Code de l'interface BDTA pour une forme d'exploitation inconnue"@fr,
-        "Codice dell'interfaccia BDTA per una forma aziendale sconosciuta"@it .
+    schema:description "Code der TVD-Schnittstelle für einen unbekannten Tierhaltungstyp"@de,
+        "Code of the TVD interface for an unknown animal holding type"@en,
+        "Code de l'interface BDTA pour un type d'unité d'élevage inconnu"@fr,
+        "Codice dell'interfaccia BDTA per un tipo di detenzione di animali sconosciuto"@it .
 
 farmtype:1 a schema:CategoryCode ;
     schema:inCodeSet codelist:FarmType ;
