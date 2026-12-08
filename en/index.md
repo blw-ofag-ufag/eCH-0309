@@ -1,6 +1,6 @@
 # Animal movement data
 
-December 7, 2026
+December 8, 2026
 
 - [Note](#sec-note)
 - [<span class="toc-section-number">1</span>
@@ -32,18 +32,16 @@ December 7, 2026
     notification](#sec-nodeshape-animalnotification)
   - [<span class="toc-section-number">3.8</span> Group
     notification](#sec-nodeshape-groupnotification)
-  - [<span class="toc-section-number">3.9</span>
-    Stay](#sec-nodeshape-stay)
 - [<span class="toc-section-number">4</span> Code
   lists](#sec-code-lists)
   - [<span class="toc-section-number">4.1</span> Animal history
     state](#sec-codelist-animalhistorystate)
-  - [<span class="toc-section-number">4.2</span> Equid notification
-    state](#sec-codelist-equidnotificationstate)
-  - [<span class="toc-section-number">4.3</span> Equid
-    species](#sec-codelist-equidspecies)
-  - [<span class="toc-section-number">4.4</span> Farm
+  - [<span class="toc-section-number">4.2</span> Animal holding
     type](#sec-codelist-farmtype)
+  - [<span class="toc-section-number">4.3</span> Equid notification
+    state](#sec-codelist-equidnotificationstate)
+  - [<span class="toc-section-number">4.4</span> Equid
+    species](#sec-codelist-equidspecies)
   - [<span class="toc-section-number">4.5</span>
     Gender](#sec-codelist-gender)
   - [<span class="toc-section-number">4.6</span>
@@ -220,14 +218,23 @@ names*](https://www.w3.org/TR/turtle/#prefixed-name) are resolved
 
 Table 1: Namespaces used in eCH-0309 – Animal movement data.
 
-| Prefix    | Namespace                                            |
-|:----------|:-----------------------------------------------------|
-| :         | https://agriculture.ld.admin.ch/eCH-0309/1/          |
+| Prefix | Namespace |
+|:---|:---|
+| : | https://agriculture.ld.admin.ch/eCH-0309/1/ |
+| animalhistorystate: | https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/ |
+| animaltypeofuse: | https://agriculture.ld.admin.ch/eCH-0309/1/animaltypeofuse/ |
 | codelist: | https://agriculture.ld.admin.ch/eCH-0309/1/codelist/ |
-| eCH-0261: | http://www.ech.ch/xmlns/ech-0261/1/                  |
-| genus:    | https://agriculture.ld.admin.ch/eCH-0309/1/genus/    |
-| schema:   | http://schema.org/                                   |
-| xsd:      | http://www.w3.org/2001/XMLSchema#                    |
+| eCH-0261: | http://www.ech.ch/xmlns/ech-0261/1/ |
+| equidnotificationstate: | https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/ |
+| equidspecies: | https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/ |
+| equidtypeofusage: | https://agriculture.ld.admin.ch/eCH-0309/1/equidtypeofusage/ |
+| equidwithersclass: | https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/ |
+| farmtype: | https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/ |
+| gender: | https://agriculture.ld.admin.ch/eCH-0309/1/gender/ |
+| genus: | https://agriculture.ld.admin.ch/eCH-0309/1/genus/ |
+| notificationtype: | https://agriculture.ld.admin.ch/eCH-0309/1/notificationtype/ |
+| schema: | http://schema.org/ |
+| xsd: | http://www.w3.org/2001/XMLSchema# |
 
 </div>
 
@@ -283,8 +290,11 @@ system for this data is the FSO’s UID register. The cantonal
 agricultural systems take the UID from there and deliver it to AGIS,
 from which the TVD obtains the data. The attributes are described in
 [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf),
-chapter 3.1. Organisations and persons without a UID are instead given
-an organisation number by Identitas AG in the TVD (IdTVD-V Art. 2 let.
+chapter 3.1. The class comes from
+[eCH-0261](https://www.ech.ch/de/ech/ech-0261/1.1.0), which extends the
+legal unit of eCH-0108 with agriculture-specific characteristics.
+Organisations and persons without a UID are instead given an
+organisation number by Identitas AG in the TVD (IdTVD-V Art. 2 let.
 e<sup>quater</sup>).
 
 ### Overview
@@ -300,14 +310,8 @@ Class
 
 An animal keeper in the sense of the TVD is whoever runs an animal
 holding (see Local unit) on their own account and at their own risk
-(IdTVD-V Art. 2 let. a). For agricultural animal holdings, this is the
-farm manager (Bewirtschafter) of the farm (LBV Arts. 2 and 11a). Because
-the TVD uses the broader term of animal holding, animal keepers also
-include, for example, operators of slaughterhouses or veterinary clinics
-who are not farm managers within the meaning of the LBV. An animal
-keeper may be responsible for several animal holdings, e.g. for the
-production sites of a year-round farm and for one or more summering
-farms.
+(IdTVD-V Art. 2 let. a). Animal keepers registered in the UID register
+are at the same time legal units (see Legal unit).[^1]
 
 Responsibility for reporting lies with the animal keeper for all
 livestock species except equids. For equids it lies with the owner.
@@ -326,39 +330,15 @@ Class
 A local unit as defined in
 [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf),
 chapter 1.5, is a facility at a given location where an economic
-activity is carried out. It is identified by its BUR number and is
-always assigned to a legal unit (or enterprise). It may consist of one
-or more buildings, each identified by an EGID. The EGID assigned to the
-BUR number refers to «the centre» of the local unit, that is, its main
-building.
-
-In the TVD, local units are called «animal holdings». The cantons record
-the animal holdings and deliver the data to the agricultural policy
-information system AGIS, which is operated by the FOAG (TSV Arts. 7 and
-18a). The TVD obtains the data from AGIS (IdTVD-V Art. 12 let. a), and
-Identitas AG assigns a TVD number to each animal holding (IdTVD-V Art.
-15).
-
-The legal bases define the term animal holding with different scope.
-Under the LBV, it covers the stables and facilities for the regular
-keeping of animals on a production site or on a summering or communal
-pasture farm (LBV Art. 11). The TVD uses the broader term of the TSV
-(IdTVD-V Art. 2 let. b). Besides these agricultural animal holdings, it
-also covers transhumant herds, livestock trading companies with stables,
-veterinary clinics, slaughterhouses, livestock markets and similar
-events, non-commercial animal holdings and aquaculture operations (TSV
-Art. 6 let. o). The farm type shows which kind of animal holding it is.
-
-An animal holding is therefore not the same as an agricultural farm. A
-farm may comprise several production sites (LBV Art. 2 para. 2 and Art.
-6). If a production site extends over several cantons, there is one
-animal holding per canton (LBV Art. 11 para. 4). Depending on the case,
-the local unit with a TVD number is an entire farm (e.g. a year-round
-farm or a summering farm), a production site or a separate local unit
-with the farm type «animal holding». The TVD does not record which farm
-or production site an animal holding belongs to. For evaluations per
-farm, the TVD data must therefore be linked with the farm data from AGIS
-via the BUR number.
+activity is carried out. It is always assigned to a legal unit (or
+enterprise). The class comes from
+[eCH-0261](https://www.ech.ch/de/ech/ech-0261/1.1.0), which extends the
+local unit of eCH-0108 with agriculture-specific characteristics such as
+the animal holding type. In the TVD, local units are called «animal
+holdings». Identitas AG assigns a TVD number to each animal holding
+(IdTVD-V Art. 15). In notifications, the animal holding is given by its
+TVD or BUR number (IdTVD-V Annex 1). Each animal holding is assigned to
+the animal keeper who runs it (see Animal keeper).[^2]
 
 ### Overview
 
@@ -411,14 +391,14 @@ href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a>)</li>
 <td style="text-align: right;">1..1</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Farm type</strong> (<a
+<td style="text-align: left;"><strong>Animal holding type</strong> (<a
 href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>):
-Farm type of the local unit as recorded by the canton. It shows what
-kind of animal holding it is.</td>
+Animal holding type of the local unit as recorded by the canton (TSV
+Art. 7 para. 1 let. c).</td>
 <td style="text-align: left;"><ul>
 <li>Type: <a
 href="http://schema.org/CategoryCode">schema:CategoryCode</a>, see code
-list <a href="#sec-codelist-farmtype">Farm type</a></li>
+list <a href="#sec-codelist-farmtype">Animal holding type</a></li>
 </ul></td>
 <td style="text-align: right;">1..1</td>
 </tr>
@@ -852,10 +832,12 @@ notifications, notifications of basic data, changes to individual
 attributes of the basic data as well as final notifications. For
 ruminants, a notification always refers to the local unit at which the
 event took place and may in addition state the local unit of origin; it
-is reported by the authorised persons of the animal holding. For equids,
-responsibility for reporting lies with the owner: a notification always
-refers to the responsible equid owner, and a local unit is not given in
-every case.
+is reported by the authorised persons of the animal holding. From the
+arrival and departure notifications, the TVD derives the stays of a
+ruminant on the local units; taken in sequence, they make up the
+animal’s history. For equids, responsibility for reporting lies with the
+owner: a notification always refers to the responsible equid owner, and
+a local unit is not given in every case.
 
 ### Overview
 
@@ -1146,93 +1128,6 @@ href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a>)</li>
 </tbody>
 </table>
 
-## Stay
-
-The period during which an individual animal is located on a local unit.
-The TVD derives stays from arrival and departure notifications. Taken in
-sequence, they form an animal’s history, as needed for instance to trace
-animals in the event of a disease outbreak. A stay without a date of
-departure is still ongoing. For equids, a stay may be abroad; in that
-case no local unit is given.
-
-### Overview
-
-<div class="ech-facts">
-
-Class  
-[:Stay](https://agriculture.ld.admin.ch/eCH-0309/1/Stay)
-
-</div>
-
-### Properties
-
-<table style="width:99%;">
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 39%" />
-<col style="width: 9%" />
-</colgroup>
-<thead>
-<tr>
-<th style="text-align: left;">Description</th>
-<th style="text-align: left;">Details</th>
-<th style="text-align: right;">Cardinality</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Individual animal</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/animal">:animal</a>):
-Individual animal that stays on the local unit</td>
-<td style="text-align: left;"><ul>
-<li>Type: <a href="#sec-nodeshape-animal">Individual animal</a></li>
-</ul></td>
-<td style="text-align: right;">1..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Local unit</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/localUnit">:localUnit</a>):
-Local unit on which the animal stays. Missing for a stay abroad.</td>
-<td style="text-align: left;"><ul>
-<li>Type: <a href="#sec-nodeshape-localunit">Local unit</a></li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Date of arrival</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfArrival">:dateOfArrival</a>):
-Date on which the animal arrived on the local unit</td>
-<td style="text-align: left;"><ul>
-<li>Type: Date (<a
-href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>)</li>
-</ul></td>
-<td style="text-align: right;">1..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Date of departure</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfLeaving">:dateOfLeaving</a>):
-Date on which the animal left the local unit. If it is missing, the
-animal is still there.</td>
-<td style="text-align: left;"><ul>
-<li>Type: Date (<a
-href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>)</li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Abroad</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/abroad">:abroad</a>):
-Only for equids: states whether the equid was abroad during the
-stay</td>
-<td style="text-align: left;"><ul>
-<li>Type: Boolean (<a
-href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a>)</li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-</tbody>
-</table>
-
 # Code lists
 
 The following code lists define the permitted values of the
@@ -1261,6 +1156,33 @@ Table 2: Values of the code list Animal history state.
 
 </div>
 
+## Animal holding type
+
+Animal holding types that a local unit with a TVD number can have.
+
+<div id="tbl-codelist-farmtype">
+
+Table 3: Values of the code list Animal holding type.
+
+| Code | Name | Description |
+|:---|:---|:---|
+| [`0`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/0) | Unknown | Code of the TVD interface for an unknown animal holding type |
+| [`1`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/1) | Year-round farm | Farm within the meaning of LBV Art. 6 |
+| [`2`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/2) | Production site | Production site within the meaning of LBV Art. 6 para. 2 |
+| [`4`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/4) | Communal pasture farm | Communal pasture farm within the meaning of LBV Art. 8 |
+| [`5`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/5) | Summering farm | Summering farm within the meaning of LBV Art. 9 |
+| [`6`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/6) | Farm community | Farm community within the meaning of LBV Art. 10 |
+| [`9`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/9) | Livestock trading company with stables and facilities for keeping animals | Animal holding within the meaning of TSV Art. 6 let. o no. 3 |
+| [`10`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/10) | Transhumant herd | Animal holding within the meaning of TSV Art. 6 let. o no. 2 |
+| [`11`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/11) | Veterinary clinic | Animal holding within the meaning of TSV Art. 6 let. o no. 3 |
+| [`12`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/12) | Slaughterhouse | Animal holding within the meaning of TSV Art. 6 let. o no. 3 |
+| [`13`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/13) | Livestock market, livestock auction, livestock show and similar event | Animal holding within the meaning of TSV Art. 6 let. o no. 4 |
+| [`14`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/14) | Farm branch community | Farm branch community within the meaning of LBV Art. 12 |
+| [`15`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/15) | Non-commercial animal holding | Animal holding within the meaning of TSV Art. 6 let. o no. 5 |
+| [`20`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/20) | Animal holding | Animal holding within the meaning of LBV Art. 11 |
+
+</div>
+
 ## Equid notification state
 
 State of the notifications about an equid: whether a change of location
@@ -1268,7 +1190,7 @@ or a transfer of ownership is still pending.
 
 <div id="tbl-codelist-equidnotificationstate">
 
-Table 3: Values of the code list Equid notification state.
+Table 4: Values of the code list Equid notification state.
 
 | Code | Name | Description |
 |:---|:---|:---|
@@ -1286,7 +1208,7 @@ hinny.
 
 <div id="tbl-codelist-equidspecies">
 
-Table 4: Values of the code list Equid species.
+Table 5: Values of the code list Equid species.
 
 | Code | Name | Description |
 |:---|:---|:---|
@@ -1294,33 +1216,6 @@ Table 4: Values of the code list Equid species.
 | [`Hinny`](https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Hinny) | Hinny | Cross between a male horse and a female donkey |
 | [`Horse`](https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Horse) | Horse | Domestic horse (Equus caballus) |
 | [`Mule`](https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Mule) | Mule | Cross between a male donkey and a female horse |
-
-</div>
-
-## Farm type
-
-Farm types that a local unit with a TVD number can have.
-
-<div id="tbl-codelist-farmtype">
-
-Table 5: Values of the code list Farm type.
-
-| Code | Name | Description |
-|:---|:---|:---|
-| [`0`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/0) | Unknown | Code of the TVD interface for an unknown farm type |
-| [`1`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/1) | Year-round farm | Farm within the meaning of LBV Art. 6 |
-| [`2`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/2) | Production site | Production site within the meaning of LBV Art. 6 para. 2 |
-| [`4`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/4) | Communal pasture farm | Communal pasture farm within the meaning of LBV Art. 8 |
-| [`5`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/5) | Summering farm | Summering farm within the meaning of LBV Art. 9 |
-| [`6`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/6) | Farm community | Farm community within the meaning of LBV Art. 10 |
-| [`9`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/9) | Livestock trading company with stables and facilities for keeping animals | Animal holding within the meaning of TSV Art. 6 let. o no. 3 |
-| [`10`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/10) | Transhumant herd | Animal holding within the meaning of TSV Art. 6 let. o no. 2 |
-| [`11`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/11) | Veterinary clinic | Animal holding within the meaning of TSV Art. 6 let. o no. 3 |
-| [`12`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/12) | Slaughterhouse | Animal holding within the meaning of TSV Art. 6 let. o no. 3 |
-| [`13`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/13) | Livestock market, livestock auction, livestock show and similar event | Animal holding within the meaning of TSV Art. 6 let. o no. 4 |
-| [`14`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/14) | Farm branch community | Farm branch community within the meaning of LBV Art. 12 |
-| [`15`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/15) | Non-commercial animal holding | Animal holding within the meaning of TSV Art. 6 let. o no. 5 |
-| [`20`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/20) | Animal holding | Animal holding within the meaning of LBV Art. 11 |
 
 </div>
 
@@ -1961,7 +1856,7 @@ style="text-align: left;"><code>FarmDataV1Response.atdNumber</code><br />
 </tr>
 <tr>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">Farm type (<a
+<td style="text-align: left;">Animal holding type (<a
 href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>)</td>
 <td
 style="text-align: left;"><code>FarmDataV1Response.farmType</code><br />
@@ -2283,63 +2178,6 @@ href="#sec-nodeshape-groupnotification">Group notification</a></td>
 <td style="text-align: left;">(class)</td>
 <td style="text-align: left;">–</td>
 </tr>
-<tr>
-<td style="text-align: left;"><a
-href="#sec-nodeshape-stay">Stay</a></td>
-<td style="text-align: left;">(class)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse</code><br />
-<code>EquidDetailsV1FarmHistoryResponse</code><br />
-<code>GoatDetailV1StaysResponse</code><br />
-<code>SheepDetailV1StaysResponse</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Individual animal (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/animal">:animal</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1Response.eartagNumber</code><br />
-<code>EquidDetailsV1EquidResponse.ueln</code><br />
-<code>GoatDetailV1Response.eartagNumber</code><br />
-<code>SheepDetailV1Response.eartagNumber</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Local unit (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/localUnit">:localUnit</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse.stayLocalUnit</code><br />
-<code>EquidDetailsV1FarmHistoryResponse.localId</code><br />
-<code>GoatDetailV1StaysResponse.stayLocalUnit</code><br />
-<code>SheepDetailV1StaysResponse.stayLocalUnit</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Date of arrival (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfArrival">:dateOfArrival</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse.arrival</code><br />
-<code>EquidDetailsV1FarmHistoryResponse.dateOfArrival</code><br />
-<code>GoatDetailV1StaysResponse.arrival</code><br />
-<code>SheepDetailV1StaysResponse.arrival</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Date of departure (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfLeaving">:dateOfLeaving</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse.leaving</code><br />
-<code>EquidDetailsV1FarmHistoryResponse.dateOfLeaving</code><br />
-<code>GoatDetailV1StaysResponse.leaving</code><br />
-<code>SheepDetailV1StaysResponse.leaving</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Abroad (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/abroad">:abroad</a>)</td>
-<td
-style="text-align: left;"><code>EquidDetailsV1FarmHistoryResponse.isAbroad</code></td>
-</tr>
 </tbody>
 </table>
 
@@ -2497,3 +2335,25 @@ GitHub](https://github.com/blw-ofag-ufag/eCH-0309/releases).
 # Annex F - Table of figures
 
 # Annex G - Table of tables
+
+[^1]: Animal keepers within the meaning of the LBV are farm managers
+    (Bewirtschafter) who keep animals (LBV Art. 11a). Animal keepers
+    also include, for example, operators of slaughterhouses or
+    veterinary clinics (TSV Art. 6 let. o). The TVD calls them all
+    «Bewirtschafter» (farm managers), even if they are not farm managers
+    within the meaning of the LBV.
+
+[^2]: The cantons record the animal holdings and deliver the data to the
+    agricultural policy information system AGIS, which is operated by
+    the FOAG (TSV Arts. 7 and 18a). The TVD obtains the data from AGIS
+    (IdTVD-V Art. 12 let. a). The legal bases define the term animal
+    holding with different scope. Under the LBV, it covers the stables
+    and facilities for the regular keeping of animals on a production
+    site or on a summering or communal pasture farm (LBV Art. 11). The
+    TVD uses the broader term of the TSV (IdTVD-V Art. 2 let. b).
+    Besides these agricultural animal holdings, it also covers
+    transhumant herds, livestock trading companies with stables,
+    veterinary clinics, slaughterhouses, livestock markets and similar
+    events, non-commercial animal holdings and aquaculture operations
+    (TSV Art. 6 let. o). In the TVD, the attribute «animal holding type»
+    states which kind of animal holding it is.

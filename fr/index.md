@@ -1,6 +1,6 @@
 # Données sur le trafic des animaux
 
-7 décembre 2026
+8 décembre 2026
 
 - [Remarque](#sec-note)
 - [<span class="toc-section-number">1</span>
@@ -32,8 +32,6 @@
     individuel](#sec-nodeshape-animalnotification)
   - [<span class="toc-section-number">3.8</span> Notification de
     groupe](#sec-nodeshape-groupnotification)
-  - [<span class="toc-section-number">3.9</span>
-    Séjour](#sec-nodeshape-stay)
 - [<span class="toc-section-number">4</span> Domaines de
   valeurs](#sec-code-lists)
   - [<span class="toc-section-number">4.1</span> Catégorie de
@@ -42,14 +40,14 @@
     rente](#sec-codelist-genus)
   - [<span class="toc-section-number">4.3</span> Espèce
     d’équidé](#sec-codelist-equidspecies)
-  - [<span class="toc-section-number">4.4</span> Forme
-    d’exploitation](#sec-codelist-farmtype)
-  - [<span class="toc-section-number">4.5</span>
+  - [<span class="toc-section-number">4.4</span>
     Sexe](#sec-codelist-gender)
-  - [<span class="toc-section-number">4.6</span> Statut d’annonce de
+  - [<span class="toc-section-number">4.5</span> Statut d’annonce de
     l’équidé](#sec-codelist-equidnotificationstate)
-  - [<span class="toc-section-number">4.7</span> Statut de l’historique
+  - [<span class="toc-section-number">4.6</span> Statut de l’historique
     de l’animal](#sec-codelist-animalhistorystate)
+  - [<span class="toc-section-number">4.7</span> Type d’unité
+    d’élevage](#sec-codelist-farmtype)
   - [<span class="toc-section-number">4.8</span> Type d’utilisation
     (bovins, ovins, caprins)](#sec-codelist-animaltypeofuse)
   - [<span class="toc-section-number">4.9</span> Type d’utilisation
@@ -238,14 +236,23 @@ names*](https://www.w3.org/TR/turtle/#prefixed-name) sont résolus
 Tableau 1: Espaces de noms utilisés dans eCH-0309 – Données sur le
 trafic des animaux.
 
-| Préfixe   | Espace de noms                                       |
-|:----------|:-----------------------------------------------------|
-| :         | https://agriculture.ld.admin.ch/eCH-0309/1/          |
+| Préfixe | Espace de noms |
+|:---|:---|
+| : | https://agriculture.ld.admin.ch/eCH-0309/1/ |
+| animalhistorystate: | https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/ |
+| animaltypeofuse: | https://agriculture.ld.admin.ch/eCH-0309/1/animaltypeofuse/ |
 | codelist: | https://agriculture.ld.admin.ch/eCH-0309/1/codelist/ |
-| eCH-0261: | http://www.ech.ch/xmlns/ech-0261/1/                  |
-| genus:    | https://agriculture.ld.admin.ch/eCH-0309/1/genus/    |
-| schema:   | http://schema.org/                                   |
-| xsd:      | http://www.w3.org/2001/XMLSchema#                    |
+| eCH-0261: | http://www.ech.ch/xmlns/ech-0261/1/ |
+| equidnotificationstate: | https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/ |
+| equidspecies: | https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/ |
+| equidtypeofusage: | https://agriculture.ld.admin.ch/eCH-0309/1/equidtypeofusage/ |
+| equidwithersclass: | https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/ |
+| farmtype: | https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/ |
+| gender: | https://agriculture.ld.admin.ch/eCH-0309/1/gender/ |
+| genus: | https://agriculture.ld.admin.ch/eCH-0309/1/genus/ |
+| notificationtype: | https://agriculture.ld.admin.ch/eCH-0309/1/notificationtype/ |
+| schema: | http://schema.org/ |
+| xsd: | http://www.w3.org/2001/XMLSchema# |
 
 </div>
 
@@ -306,9 +313,12 @@ IDE de l’OFS. Les systèmes agricoles cantonaux en reprennent l’IDE et le
 livrent à SIPA, dont la BDTA obtient les données. Les attributs sont
 décrits dans
 l’[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf),
-chapitre 3.1. Les organisations et les personnes sans IDE reçoivent à la
-place, dans la BDTA, un numéro d’organisation attribué par Identitas SA
-(OId-BDTA, art. 2, let. e<sup>quater</sup>).
+chapitre 3.1. La classe provient de
+l’[eCH-0261](https://www.ech.ch/de/ech/ech-0261/1.1.0), qui complète
+l’unité juridique de l’eCH-0108 par des caractéristiques propres à
+l’agriculture. Les organisations et les personnes sans IDE reçoivent à
+la place, dans la BDTA, un numéro d’organisation attribué par Identitas
+SA (OId-BDTA, art. 2, let. e<sup>quater</sup>).
 
 ### Aperçu
 
@@ -323,15 +333,9 @@ Classe
 
 Est détenteur d’animaux au sens de la BDTA quiconque gère une unité
 d’élevage (voir Unité locale) pour son propre compte et à ses risques et
-périls (OId-BDTA, art. 2, let. a). Pour les unités d’élevage agricoles,
-il s’agit de l’exploitant de l’exploitation (OTerm, art. 2 et 11a).
-Comme la BDTA utilise la notion plus large d’unité d’élevage, les
-détenteurs d’animaux comprennent aussi p. ex. les responsables
-d’abattoirs ou de cliniques vétérinaires qui ne sont pas exploitants au
-sens de l’OTerm. Un détenteur d’animaux peut être responsable de
-plusieurs unités d’élevage, p. ex. des unités de production d’une
-exploitation à l’année et d’une ou de plusieurs exploitations
-d’estivage.
+périls (OId-BDTA, art. 2, let. a). Les détenteurs d’animaux inscrits au
+registre IDE sont en même temps des unités juridiques (voir Unité
+juridique).[^1]
 
 La responsabilité des notifications incombe au détenteur d’animaux pour
 toutes les espèces d’animaux de rente à l’exception des équidés. Pour
@@ -351,44 +355,16 @@ Classe
 Une unité locale au sens de
 l’[eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf),
 chapitre 1.5, est une installation située en un lieu déterminé où
-s’exerce une activité économique. Elle est identifiée par son numéro REE
-et toujours rattachée à une unité juridique (ou entreprise). Elle peut
-se composer d’un ou de plusieurs bâtiments, chacun identifié par un
-EGID. L’EGID attribué au numéro REE se rapporte au «centre» de l’unité
-locale, respectivement à son bâtiment principal.
-
-Dans la BDTA, les unités locales sont appelées «unités d’élevage». Les
-cantons saisissent les unités d’élevage et livrent les données au
-système d’information sur la politique agricole SIPA, exploité par
-l’OFAG (OFE, art. 7 et 18a). La BDTA obtient les données de SIPA
-(OId-BDTA, art. 12, let. a), et Identitas SA attribue un numéro BDTA à
-chaque unité d’élevage (OId-BDTA, art. 15).
-
-Les bases légales donnent à la notion d’unité d’élevage une portée
-différente. Selon l’OTerm, il s’agit des étables et installations
-servant à la garde régulière d’animaux sur une unité de production ou
-sur une exploitation d’estivage ou de pâturages communautaires (OTerm,
-art. 11). La BDTA utilise la notion plus large de l’OFE (OId-BDTA, art.
-2, let. b). Outre ces unités d’élevage agricoles, celle-ci comprend
-aussi les troupeaux en transhumance, les entreprises de marchands de
-bétail disposant d’étables, les cliniques vétérinaires, les abattoirs,
-les marchés de bétail et manifestations semblables, les unités d’élevage
-non commerciales ainsi que les exploitations aquacoles (OFE, art. 6,
-let. o). La forme d’exploitation indique de quel type d’unité d’élevage
-il s’agit.
-
-Une unité d’élevage n’est donc pas la même chose qu’une exploitation
-agricole. Une exploitation peut comprendre plusieurs unités de
-production (OTerm, art. 2, al. 2, et art. 6). Si une unité de production
-s’étend sur plusieurs cantons, il existe une unité d’élevage par canton
-(OTerm, art. 11, al. 4). Selon le cas, l’unité locale dotée d’un numéro
-BDTA est une exploitation entière (p. ex. une exploitation à l’année ou
-une exploitation d’estivage), une unité de production ou une unité
-locale distincte de la forme d’exploitation «unité d’élevage». La BDTA
-n’enregistre pas à quelle exploitation ou unité de production appartient
-une unité d’élevage. Pour des évaluations par exploitation, les données
-de la BDTA doivent donc être reliées aux données d’exploitation de SIPA
-au moyen du numéro REE.
+s’exerce une activité économique. Elle est toujours rattachée à une
+unité juridique (ou entreprise). La classe provient de
+l’[eCH-0261](https://www.ech.ch/de/ech/ech-0261/1.1.0), qui complète
+l’unité locale de l’eCH-0108 par des caractéristiques propres à
+l’agriculture, comme le type d’unité d’élevage. Dans la BDTA, les unités
+locales sont appelées «unités d’élevage». Identitas SA attribue un
+numéro BDTA à chaque unité d’élevage (OId-BDTA, art. 15). Dans les
+notifications, l’unité d’élevage est désignée par son numéro BDTA ou REE
+(OId-BDTA, annexe 1). Chaque unité d’élevage est rattachée au détenteur
+d’animaux qui la gère (voir Détenteur d’animaux).[^2]
 
 ### Aperçu
 
@@ -442,15 +418,16 @@ href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a>)</li>
 <td style="text-align: right;">1..1</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Forme d’exploitation</strong> (<a
+<td style="text-align: left;"><strong>Type d’unité d’élevage</strong>
+(<a
 href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>):
-Forme d’exploitation de l’unité locale telle que le canton la saisit.
-Elle indique de quel type d’unité d’élevage il s’agit.</td>
+Type d’unité d’élevage de l’unité locale tel que le canton le saisit
+(OFE, art. 7, al. 1, let. c).</td>
 <td style="text-align: left;"><ul>
 <li>Type: <a
 href="http://schema.org/CategoryCode">schema:CategoryCode</a>, voir la
-liste de codes <a href="#sec-codelist-farmtype">Forme
-d’exploitation</a></li>
+liste de codes <a href="#sec-codelist-farmtype">Type d’unité
+d’élevage</a></li>
 </ul></td>
 <td style="text-align: right;">1..1</td>
 </tr>
@@ -901,10 +878,13 @@ de base, les modifications d’attributs individuels des données de base
 ainsi que les notifications finales. Pour les ruminants, une
 notification se rapporte toujours à l’unité locale où l’événement a eu
 lieu et peut en outre indiquer l’unité locale de provenance ; elle est
-annoncée par les personnes autorisées de l’unité d’élevage. Pour les
-équidés, la responsabilité des notifications incombe au propriétaire :
-une notification se rapporte toujours au propriétaire d’équidés
-responsable, et une unité locale n’est pas indiquée dans tous les cas.
+annoncée par les personnes autorisées de l’unité d’élevage. À partir des
+notifications d’entrée et de sortie, la BDTA déduit les séjours d’un
+ruminant sur les unités locales ; mis bout à bout, ils retracent le
+parcours de l’animal. Pour les équidés, la responsabilité des
+notifications incombe au propriétaire : une notification se rapporte
+toujours au propriétaire d’équidés responsable, et une unité locale
+n’est pas indiquée dans tous les cas.
 
 ### Aperçu
 
@@ -1205,95 +1185,6 @@ href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a>)</li>
 </tbody>
 </table>
 
-## Séjour
-
-La période pendant laquelle un animal individuel se trouve sur une unité
-locale. La BDTA déduit les séjours des notifications d’entrée et de
-sortie. Mis bout à bout, ils forment l’historique d’un animal, tel qu’il
-est nécessaire par exemple pour la traçabilité en cas d’épizootie. Un
-séjour sans date de sortie est encore en cours. Pour les équidés, un
-séjour peut avoir lieu à l’étranger ; aucune unité locale n’est alors
-indiquée.
-
-### Aperçu
-
-<div class="ech-facts">
-
-Classe  
-[:Stay](https://agriculture.ld.admin.ch/eCH-0309/1/Stay)
-
-</div>
-
-### Propriétés
-
-<table style="width:99%;">
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 39%" />
-<col style="width: 9%" />
-</colgroup>
-<thead>
-<tr>
-<th style="text-align: left;">Description</th>
-<th style="text-align: left;">Détails</th>
-<th style="text-align: right;">Cardinalité</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Animal individuel</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/animal">:animal</a>):
-Animal individuel qui séjourne sur l’unité locale</td>
-<td style="text-align: left;"><ul>
-<li>Type: <a href="#sec-nodeshape-animal">Animal individuel</a></li>
-</ul></td>
-<td style="text-align: right;">1..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Unité locale</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/localUnit">:localUnit</a>):
-Unité locale sur laquelle l’animal séjourne. Manque pour un séjour à
-l’étranger.</td>
-<td style="text-align: left;"><ul>
-<li>Type: <a href="#sec-nodeshape-localunit">Unité locale</a></li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Date d’entrée</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfArrival">:dateOfArrival</a>):
-Date à laquelle l’animal est arrivé sur l’unité locale</td>
-<td style="text-align: left;"><ul>
-<li>Type: Date (<a
-href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>)</li>
-</ul></td>
-<td style="text-align: right;">1..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Date de sortie</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfLeaving">:dateOfLeaving</a>):
-Date à laquelle l’animal a quitté l’unité locale. Si elle manque,
-l’animal s’y trouve encore.</td>
-<td style="text-align: left;"><ul>
-<li>Type: Date (<a
-href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>)</li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>À l’étranger</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/abroad">:abroad</a>):
-Uniquement pour les équidés : indique si l’équidé se trouvait à
-l’étranger pendant le séjour</td>
-<td style="text-align: left;"><ul>
-<li>Type: Booléen (<a
-href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a>)</li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-</tbody>
-</table>
-
 # Domaines de valeurs
 
 Les domaines de valeurs suivants définissent les valeurs admises pour
@@ -1358,41 +1249,13 @@ Tableau 4: Valeurs de la liste de codes Espèce d’équidé.
 
 </div>
 
-## Forme d’exploitation
-
-Formes d’exploitation que peut avoir une unité locale dotée d’un numéro
-BDTA.
-
-<div id="tbl-codelist-farmtype">
-
-Tableau 5: Valeurs de la liste de codes Forme d’exploitation.
-
-| Code | Nom | Description |
-|:---|:---|:---|
-| [`0`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/0) | Inconnu | Code de l’interface BDTA pour une forme d’exploitation inconnue |
-| [`1`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/1) | Exploitation à l’année | Exploitation au sens de l’art. 6 OTerm |
-| [`2`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/2) | Unité de production | Unité de production au sens de l’art. 6, al. 2, OTerm |
-| [`4`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/4) | Exploitation de pâturage communautaire | Exploitation de pâturages communautaires au sens de l’art. 8 OTerm |
-| [`5`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/5) | Exploitation d’estivage | Exploitation d’estivage au sens de l’art. 9 OTerm |
-| [`6`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/6) | Communauté d’exploitation | Communauté d’exploitation au sens de l’art. 10 OTerm |
-| [`9`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/9) | Entreprise de marchand de bétail disposant de locaux de stabulation et d’installations destinés à la détention d’animaux | Unité d’élevage au sens de l’art. 6, let. o, ch. 3, OFE |
-| [`10`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/10) | Troupeaux en transhumance | Unité d’élevage au sens de l’art. 6, let. o, ch. 2, OFE |
-| [`11`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/11) | Clinique vétérinaire | Unité d’élevage au sens de l’art. 6, let. o, ch. 3, OFE |
-| [`12`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/12) | Abattoir | Unité d’élevage au sens de l’art. 6, let. o, ch. 3, OFE |
-| [`13`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/13) | Marché de bétail, vente aux enchères de bétail, exposition de bétail et autre manifestation semblable | Unité d’élevage au sens de l’art. 6, let. o, ch. 4, OFE |
-| [`14`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/14) | Communauté partielle d’exploitation | Communauté partielle d’exploitation au sens de l’art. 12 OTerm |
-| [`15`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/15) | Unité d’élevage non commercial | Unité d’élevage au sens de l’art. 6, let. o, ch. 5, OFE |
-| [`20`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/20) | Unité d’élevage | Unité d’élevage au sens de l’art. 11 OTerm |
-
-</div>
-
 ## Sexe
 
 Sexe d’un animal individuel.
 
 <div id="tbl-codelist-gender">
 
-Tableau 6: Valeurs de la liste de codes Sexe.
+Tableau 5: Valeurs de la liste de codes Sexe.
 
 | Code | Nom | Description |
 |:---|:---|:---|
@@ -1408,7 +1271,7 @@ reprise de propriété est-il encore en attente.
 
 <div id="tbl-codelist-equidnotificationstate">
 
-Tableau 7: Valeurs de la liste de codes Statut d’annonce de l’équidé.
+Tableau 6: Valeurs de la liste de codes Statut d’annonce de l’équidé.
 
 | Code | Nom | Description |
 |:---|:---|:---|
@@ -1426,7 +1289,7 @@ Non pertinent pour les équidés.
 
 <div id="tbl-codelist-animalhistorystate">
 
-Tableau 8: Valeurs de la liste de codes Statut de l’historique de
+Tableau 7: Valeurs de la liste de codes Statut de l’historique de
 l’animal.
 
 | Code | Nom | Description |
@@ -1436,6 +1299,34 @@ l’animal.
 | [`NotOk`](https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/NotOk) | Erroné | L’historique de l’animal contient des erreurs ou des lacunes |
 | [`Ok`](https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/Ok) | OK | L’historique de l’animal est complet et correct |
 | [`TemporaryOk`](https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/TemporaryOk) | Provisoirement OK | L’historique de l’animal est provisoirement considéré comme correct |
+
+</div>
+
+## Type d’unité d’élevage
+
+Types d’unité d’élevage que peut avoir une unité locale dotée d’un
+numéro BDTA.
+
+<div id="tbl-codelist-farmtype">
+
+Tableau 8: Valeurs de la liste de codes Type d’unité d’élevage.
+
+| Code | Nom | Description |
+|:---|:---|:---|
+| [`0`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/0) | Inconnu | Code de l’interface BDTA pour un type d’unité d’élevage inconnu |
+| [`1`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/1) | Exploitation à l’année | Exploitation au sens de l’art. 6 OTerm |
+| [`2`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/2) | Unité de production | Unité de production au sens de l’art. 6, al. 2, OTerm |
+| [`4`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/4) | Exploitation de pâturage communautaire | Exploitation de pâturages communautaires au sens de l’art. 8 OTerm |
+| [`5`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/5) | Exploitation d’estivage | Exploitation d’estivage au sens de l’art. 9 OTerm |
+| [`6`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/6) | Communauté d’exploitation | Communauté d’exploitation au sens de l’art. 10 OTerm |
+| [`9`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/9) | Entreprise de marchand de bétail disposant de locaux de stabulation et d’installations destinés à la détention d’animaux | Unité d’élevage au sens de l’art. 6, let. o, ch. 3, OFE |
+| [`10`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/10) | Troupeaux en transhumance | Unité d’élevage au sens de l’art. 6, let. o, ch. 2, OFE |
+| [`11`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/11) | Clinique vétérinaire | Unité d’élevage au sens de l’art. 6, let. o, ch. 3, OFE |
+| [`12`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/12) | Abattoir | Unité d’élevage au sens de l’art. 6, let. o, ch. 3, OFE |
+| [`13`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/13) | Marché de bétail, vente aux enchères de bétail, exposition de bétail et autre manifestation semblable | Unité d’élevage au sens de l’art. 6, let. o, ch. 4, OFE |
+| [`14`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/14) | Communauté partielle d’exploitation | Communauté partielle d’exploitation au sens de l’art. 12 OTerm |
+| [`15`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/15) | Unité d’élevage non commercial | Unité d’élevage au sens de l’art. 6, let. o, ch. 5, OFE |
+| [`20`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/20) | Unité d’élevage | Unité d’élevage au sens de l’art. 11 OTerm |
 
 </div>
 
@@ -2042,7 +1933,7 @@ style="text-align: left;"><code>FarmDataV1Response.atdNumber</code><br />
 </tr>
 <tr>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">Forme d’exploitation (<a
+<td style="text-align: left;">Type d’unité d’élevage (<a
 href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>)</td>
 <td
 style="text-align: left;"><code>FarmDataV1Response.farmType</code><br />
@@ -2364,63 +2255,6 @@ href="#sec-nodeshape-groupnotification">Notification de groupe</a></td>
 <td style="text-align: left;">(classe)</td>
 <td style="text-align: left;">–</td>
 </tr>
-<tr>
-<td style="text-align: left;"><a
-href="#sec-nodeshape-stay">Séjour</a></td>
-<td style="text-align: left;">(classe)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse</code><br />
-<code>EquidDetailsV1FarmHistoryResponse</code><br />
-<code>GoatDetailV1StaysResponse</code><br />
-<code>SheepDetailV1StaysResponse</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Animal individuel (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/animal">:animal</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1Response.eartagNumber</code><br />
-<code>EquidDetailsV1EquidResponse.ueln</code><br />
-<code>GoatDetailV1Response.eartagNumber</code><br />
-<code>SheepDetailV1Response.eartagNumber</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Unité locale (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/localUnit">:localUnit</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse.stayLocalUnit</code><br />
-<code>EquidDetailsV1FarmHistoryResponse.localId</code><br />
-<code>GoatDetailV1StaysResponse.stayLocalUnit</code><br />
-<code>SheepDetailV1StaysResponse.stayLocalUnit</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Date d’entrée (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfArrival">:dateOfArrival</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse.arrival</code><br />
-<code>EquidDetailsV1FarmHistoryResponse.dateOfArrival</code><br />
-<code>GoatDetailV1StaysResponse.arrival</code><br />
-<code>SheepDetailV1StaysResponse.arrival</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Date de sortie (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfLeaving">:dateOfLeaving</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse.leaving</code><br />
-<code>EquidDetailsV1FarmHistoryResponse.dateOfLeaving</code><br />
-<code>GoatDetailV1StaysResponse.leaving</code><br />
-<code>SheepDetailV1StaysResponse.leaving</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">À l’étranger (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/abroad">:abroad</a>)</td>
-<td
-style="text-align: left;"><code>EquidDetailsV1FarmHistoryResponse.isAbroad</code></td>
-</tr>
 </tbody>
 </table>
 
@@ -2579,3 +2413,27 @@ GitHub](https://github.com/blw-ofag-ufag/eCH-0309/releases).
 # Annexe F - Table des illustrations
 
 # Annexe G - Liste des tableaux
+
+[^1]: Les détenteurs d’animaux au sens de l’OTerm sont les exploitants
+    qui élèvent des animaux (OTerm, art. 11a). Sont toutefois aussi
+    détenteurs d’animaux p. ex. les responsables d’abattoirs ou de
+    cliniques vétérinaires (OFE, art. 6, let. o). La BDTA les appelle
+    tous « exploitants », même s’ils ne sont pas exploitants au sens de
+    l’OTerm.
+
+[^2]: Les cantons saisissent les unités d’élevage et livrent les données
+    au système d’information sur la politique agricole SIPA, exploité
+    par l’OFAG (OFE, art. 7 et 18a). La BDTA obtient les données de SIPA
+    (OId-BDTA, art. 12, let. a). Les bases légales donnent à la notion
+    d’unité d’élevage une portée différente. Selon l’OTerm, il s’agit
+    des étables et installations servant à la garde régulière d’animaux
+    sur une unité de production ou sur une exploitation d’estivage ou de
+    pâturages communautaires (OTerm, art. 11). La BDTA utilise la notion
+    plus large de l’OFE (OId-BDTA, art. 2, let. b). Outre ces unités
+    d’élevage agricoles, celle-ci comprend aussi les troupeaux en
+    transhumance, les entreprises de marchands de bétail disposant
+    d’étables, les cliniques vétérinaires, les abattoirs, les marchés de
+    bétail et manifestations semblables, les unités d’élevage non
+    commerciales ainsi que les exploitations aquacoles (OFE, art. 6,
+    let. o). Dans la BDTA, l’attribut « type d’unité d’élevage » indique
+    de quelle sorte d’unité d’élevage il s’agit.

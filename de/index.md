@@ -1,6 +1,6 @@
 # Tierverkehrsdaten
 
-7. Dezember 2026
+8. Dezember 2026
 
 - [Hinweis](#sec-note)
 - [<span class="toc-section-number">1</span>
@@ -32,26 +32,24 @@
     Einzeltier](#sec-nodeshape-animalnotification)
   - [<span class="toc-section-number">3.8</span>
     Gruppenmeldung](#sec-nodeshape-groupnotification)
-  - [<span class="toc-section-number">3.9</span>
-    Aufenthalt](#sec-nodeshape-stay)
 - [<span class="toc-section-number">4</span>
   Wertebereiche](#sec-code-lists)
   - [<span class="toc-section-number">4.1</span>
-    Betriebsform](#sec-codelist-farmtype)
-  - [<span class="toc-section-number">4.2</span>
     Bewegungstyp](#sec-codelist-notificationtype)
-  - [<span class="toc-section-number">4.3</span>
+  - [<span class="toc-section-number">4.2</span>
     Equidenart](#sec-codelist-equidspecies)
-  - [<span class="toc-section-number">4.4</span>
+  - [<span class="toc-section-number">4.3</span>
     Geschlecht](#sec-codelist-gender)
-  - [<span class="toc-section-number">4.5</span>
+  - [<span class="toc-section-number">4.4</span>
     Grössenkategorie](#sec-codelist-equidwithersclass)
-  - [<span class="toc-section-number">4.6</span> Meldestatus
+  - [<span class="toc-section-number">4.5</span> Meldestatus
     Equide](#sec-codelist-equidnotificationstate)
-  - [<span class="toc-section-number">4.7</span>
+  - [<span class="toc-section-number">4.6</span>
     Nutztierart](#sec-codelist-genus)
-  - [<span class="toc-section-number">4.8</span>
+  - [<span class="toc-section-number">4.7</span>
     Tiergeschichtestatus](#sec-codelist-animalhistorystate)
+  - [<span class="toc-section-number">4.8</span>
+    Tierhaltungstyp](#sec-codelist-farmtype)
   - [<span class="toc-section-number">4.9</span> Zweck
     (Equiden)](#sec-codelist-equidtypeofusage)
   - [<span class="toc-section-number">4.10</span> Zweck (Rinder, Schafe,
@@ -228,14 +226,23 @@ aufgelöst werden \[Turtle\].
 
 Tabelle 1: In eCH-0309 – Tierverkehrsdaten verwendete Namespaces.
 
-| Präfix    | Namespace                                            |
-|:----------|:-----------------------------------------------------|
-| :         | https://agriculture.ld.admin.ch/eCH-0309/1/          |
+| Präfix | Namespace |
+|:---|:---|
+| : | https://agriculture.ld.admin.ch/eCH-0309/1/ |
+| animalhistorystate: | https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/ |
+| animaltypeofuse: | https://agriculture.ld.admin.ch/eCH-0309/1/animaltypeofuse/ |
 | codelist: | https://agriculture.ld.admin.ch/eCH-0309/1/codelist/ |
-| eCH-0261: | http://www.ech.ch/xmlns/ech-0261/1/                  |
-| genus:    | https://agriculture.ld.admin.ch/eCH-0309/1/genus/    |
-| schema:   | http://schema.org/                                   |
-| xsd:      | http://www.w3.org/2001/XMLSchema#                    |
+| eCH-0261: | http://www.ech.ch/xmlns/ech-0261/1/ |
+| equidnotificationstate: | https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/ |
+| equidspecies: | https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/ |
+| equidtypeofusage: | https://agriculture.ld.admin.ch/eCH-0309/1/equidtypeofusage/ |
+| equidwithersclass: | https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/ |
+| farmtype: | https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/ |
+| gender: | https://agriculture.ld.admin.ch/eCH-0309/1/gender/ |
+| genus: | https://agriculture.ld.admin.ch/eCH-0309/1/genus/ |
+| notificationtype: | https://agriculture.ld.admin.ch/eCH-0309/1/notificationtype/ |
+| schema: | http://schema.org/ |
+| xsd: | http://www.w3.org/2001/XMLSchema# |
 
 </div>
 
@@ -293,9 +300,12 @@ diese Daten ist das UID-Register des BFS. Die kantonalen
 Landwirtschaftssysteme übernehmen die UID von dort und liefern sie an
 AGIS, aus dem die TVD die Daten bezieht. Die Attribute sind in
 [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf),
-Kapitel 3.1, beschrieben. Organisationen und Personen ohne UID erhalten
-in der TVD stattdessen eine Organisationsnummer der Identitas AG
-(IdTVD-V Art. 2 Bst. e<sup>quater</sup>).
+Kapitel 3.1, beschrieben. Die Klasse stammt aus
+[eCH-0261](https://www.ech.ch/de/ech/ech-0261/1.1.0), das die rechtliche
+Einheit von eCH-0108 um agrarspezifische Merkmale ergänzt.
+Organisationen und Personen ohne UID erhalten in der TVD stattdessen
+eine Organisationsnummer der Identitas AG (IdTVD-V Art. 2 Bst.
+e<sup>quater</sup>).
 
 ### Übersicht
 
@@ -310,13 +320,8 @@ Klasse
 
 Tierhaltender im Sinne der TVD ist, wer eine Tierhaltung (siehe Örtliche
 Einheit) auf eigene Rechnung und Gefahr führt (IdTVD-V Art. 2 Bst. a).
-Bei landwirtschaftlichen Tierhaltungen ist das der Bewirtschafter des
-Betriebs (LBV Art. 2 und 11a). Weil die TVD den weiteren Begriff der
-Tierhaltung verwendet, sind Tierhaltende z.B. auch Betreiber von
-Schlachtbetrieben oder Tierkliniken, die keine Bewirtschafter im Sinne
-der LBV sind. Ein Tierhaltender kann für mehrere Tierhaltungen
-verantwortlich sein, z.B. für die Produktionsstätten eines
-Ganzjahresbetriebs und für einen oder mehrere Sömmerungsbetriebe.
+Tierhaltende, die im UID-Register eingetragen sind, sind zugleich
+rechtliche Einheiten (siehe Rechtliche Einheit).[^1]
 
 Die Verantwortung für das Meldewesen obliegt dem Tierhaltenden für alle
 Nutztierarten mit Ausnahme der Equiden. Bei Equiden liegt sie beim
@@ -336,43 +341,16 @@ Klasse
 Eine örtliche Einheit nach
 [eCH-0108](https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf),
 Kapitel 1.5, ist eine Einrichtung an einem bestimmten Ort, an der eine
-wirtschaftliche Tätigkeit ausgeübt wird. Sie wird über die BUR-Nummer
-identifiziert und ist immer einer rechtlichen Einheit (bzw. einem
-Unternehmen) zugeordnet. Sie kann aus einem oder mehreren Gebäuden
-bestehen, die jeweils über eine EGID identifiziert werden. Die der
-BUR-Nummer zugewiesene EGID bezieht sich auf «das Zentrum» der örtlichen
-Einheit, resp. das Hauptgebäude.
-
-In der TVD werden die örtlichen Einheiten «Tierhaltungen» genannt. Die
-Kantone erfassen die Tierhaltungen und liefern die Daten an das
-Agrarpolitische Informationssystem AGIS, das vom BLW betrieben wird (TSV
-Art. 7 und 18a). Die TVD bezieht die Daten aus AGIS (IdTVD-V Art. 12
-Bst. a), und die Identitas AG teilt jeder Tierhaltung eine TVD-Nummer zu
-(IdTVD-V Art. 15).
-
-Der Begriff Tierhaltung ist in den Rechtsgrundlagen unterschiedlich weit
-gefasst. Nach der LBV sind es die Stallungen und Einrichtungen zum
-regelmässigen Halten von Tieren auf einer Produktionsstätte oder auf
-einem Sömmerungs- oder Gemeinschaftsweidebetrieb (LBV Art. 11). Die TVD
-verwendet den weiteren Begriff der TSV (IdTVD-V Art. 2 Bst. b). Er
-umfasst neben diesen landwirtschaftlichen Tierhaltungen auch
-Wanderherden, Viehhandelsunternehmen mit Stallungen, Tierkliniken,
-Schlachtbetriebe, Viehmärkte und ähnliche Veranstaltungen,
-nichtkommerzielle Tierhaltungen sowie Aquakulturbetriebe (TSV Art. 6
-Bst. o). Um welche Art von Tierhaltung es sich handelt, zeigt die
-Betriebsform.
-
-Eine Tierhaltung ist deshalb nicht dasselbe wie ein landwirtschaftlicher
-Betrieb. Ein Betrieb kann mehrere Produktionsstätten umfassen (LBV Art.
-2 Abs. 2 und Art. 6). Erstreckt sich eine Produktionsstätte über mehrere
-Kantone, besteht pro Kanton eine Tierhaltung (LBV Art. 11 Abs. 4). Je
-nach Fall ist die örtliche Einheit mit TVD-Nummer ein ganzer Betrieb
-(z.B. ein Ganzjahres- oder Sömmerungsbetrieb), eine Produktionsstätte
-oder eine eigene örtliche Einheit mit der Betriebsform «Tierhaltung». In
-der TVD wird nicht erfasst, zu welchem Betrieb oder welcher
-Produktionsstätte eine Tierhaltung gehört. Für Auswertungen pro Betrieb
-müssen die TVD-Daten deshalb über die BUR-Nummer mit den Betriebsdaten
-aus AGIS verknüpft werden.
+wirtschaftliche Tätigkeit ausgeübt wird. Sie ist immer einer rechtlichen
+Einheit (bzw. einem Unternehmen) zugeordnet. Die Klasse stammt aus
+[eCH-0261](https://www.ech.ch/de/ech/ech-0261/1.1.0), das die örtliche
+Einheit von eCH-0108 um agrarspezifische Merkmale wie den
+Tierhaltungstyp ergänzt. In der TVD werden die örtlichen Einheiten
+«Tierhaltungen» genannt. Die Identitas AG teilt jeder Tierhaltung eine
+TVD-Nummer zu (IdTVD-V Art. 15). In den Meldungen wird die Tierhaltung
+mit ihrer TVD- oder BUR-Nummer angegeben (IdTVD-V Anhang 1). Jede
+Tierhaltung ist dem Tierhaltenden zugeordnet, der sie führt (siehe
+Tierhaltender).[^2]
 
 ### Übersicht
 
@@ -425,14 +403,14 @@ href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a>)</li>
 <td style="text-align: right;">1..1</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Betriebsform</strong> (<a
+<td style="text-align: left;"><strong>Tierhaltungstyp</strong> (<a
 href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>):
-Betriebsform der örtlichen Einheit, wie sie der Kanton erfasst. Sie
-zeigt, um welche Art von Tierhaltung es sich handelt.</td>
+Tierhaltungstyp der örtlichen Einheit, wie ihn der Kanton erfasst (TSV
+Art. 7 Abs. 1 Bst. c).</td>
 <td style="text-align: left;"><ul>
 <li>Typ: <a
 href="http://schema.org/CategoryCode">schema:CategoryCode</a>, siehe
-Codeliste <a href="#sec-codelist-farmtype">Betriebsform</a></li>
+Codeliste <a href="#sec-codelist-farmtype">Tierhaltungstyp</a></li>
 </ul></td>
 <td style="text-align: right;">1..1</td>
 </tr>
@@ -871,10 +849,13 @@ Attribute der Grunddaten sowie finale Meldungen. Bei Wiederkäuern
 bezieht sich eine Meldung immer auf die örtliche Einheit, auf der das
 Ereignis stattgefunden hat, und kann zusätzlich die örtliche Einheit der
 Herkunft angeben; gemeldet wird sie durch die berechtigten Personen der
-Tierhaltung. Bei Equiden liegt die Verantwortung für das Meldewesen beim
-Eigentümer oder bei der Eigentümerin: Eine Meldung bezieht sich immer
-auf den verantwortlichen Equideneigentümer, eine örtliche Einheit ist
-nicht in jedem Fall angegeben.
+Tierhaltung. Aus den Zugangs- und Abgangsmeldungen leitet die TVD die
+Aufenthalte eines Wiederkäuers auf den örtlichen Einheiten ab;
+aneinandergereiht ergeben sie den Verlauf des Tiers. Bei Equiden liegt
+die Verantwortung für das Meldewesen beim Eigentümer oder bei der
+Eigentümerin: Eine Meldung bezieht sich immer auf den verantwortlichen
+Equideneigentümer, eine örtliche Einheit ist nicht in jedem Fall
+angegeben.
 
 ### Übersicht
 
@@ -1172,94 +1153,6 @@ href="http://www.w3.org/2001/XMLSchema#integer">xsd:integer</a>)</li>
 </tbody>
 </table>
 
-## Aufenthalt
-
-Der Zeitraum, während dem sich ein Einzeltier auf einer örtlichen
-Einheit befindet. Die TVD leitet die Aufenthalte aus den Zugangs- und
-Abgangsmeldungen ab. Aneinandergereiht ergeben sie den Verlauf eines
-Tiers, wie er etwa für die Rückverfolgung im Seuchenfall benötigt wird.
-Ein Aufenthalt ohne Abgangsdatum dauert noch an. Bei Equiden kann ein
-Aufenthalt im Ausland liegen; dann ist keine örtliche Einheit angegeben.
-
-### Übersicht
-
-<div class="ech-facts">
-
-Klasse  
-[:Stay](https://agriculture.ld.admin.ch/eCH-0309/1/Stay)
-
-</div>
-
-### Eigenschaften
-
-<table style="width:99%;">
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 39%" />
-<col style="width: 9%" />
-</colgroup>
-<thead>
-<tr>
-<th style="text-align: left;">Beschreibung</th>
-<th style="text-align: left;">Details</th>
-<th style="text-align: right;">Kardinalität</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Einzeltier</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/animal">:animal</a>):
-Einzeltier, das sich auf der örtlichen Einheit aufhält</td>
-<td style="text-align: left;"><ul>
-<li>Typ: <a href="#sec-nodeshape-animal">Einzeltier</a></li>
-</ul></td>
-<td style="text-align: right;">1..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Örtliche Einheit</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/localUnit">:localUnit</a>):
-Örtliche Einheit, auf der sich das Tier aufhält. Fehlt bei einem
-Aufenthalt im Ausland.</td>
-<td style="text-align: left;"><ul>
-<li>Typ: <a href="#sec-nodeshape-localunit">Örtliche Einheit</a></li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Zugangsdatum</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfArrival">:dateOfArrival</a>):
-Datum, an dem das Tier auf die örtliche Einheit gekommen ist</td>
-<td style="text-align: left;"><ul>
-<li>Typ: Datum (<a
-href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>)</li>
-</ul></td>
-<td style="text-align: right;">1..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Abgangsdatum</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfLeaving">:dateOfLeaving</a>):
-Datum, an dem das Tier die örtliche Einheit verlassen hat. Fehlt es,
-hält sich das Tier noch dort auf.</td>
-<td style="text-align: left;"><ul>
-<li>Typ: Datum (<a
-href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>)</li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Im Ausland</strong> (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/abroad">:abroad</a>):
-Nur für Equiden: gibt an, ob sich der Equide während des Aufenthalts im
-Ausland befand</td>
-<td style="text-align: left;"><ul>
-<li>Typ: Wahrheitswert (<a
-href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a>)</li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-</tbody>
-</table>
-
 # Wertebereiche
 
 Die folgenden Wertebereiche legen die zulässigen Werte der
@@ -1269,33 +1162,6 @@ Wertebereich ist als `schema:CategoryCodeSet` modelliert und jeder
 seiner Werte als `schema:CategoryCode`. Wie die Codes den Enumerationen
 der TVD-Schnittstelle entsprechen, zeigt [Anhang D](#sec-appendix-d).
 
-## Betriebsform
-
-Betriebsformen, die eine örtliche Einheit mit TVD-Nummer haben kann.
-
-<div id="tbl-codelist-farmtype">
-
-Tabelle 2: Werte der Codeliste Betriebsform.
-
-| Code | Name | Beschreibung |
-|:---|:---|:---|
-| [`0`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/0) | Unbekannt | Code der TVD-Schnittstelle für eine unbekannte Betriebsform |
-| [`1`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/1) | Ganzjahresbetrieb | Betrieb nach LBV Art. 6 |
-| [`2`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/2) | Produktionsstätte | Produktionsstätte nach LBV Art. 6 Abs. 2 |
-| [`4`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/4) | Gemeinschaftsweidebetrieb | Gemeinschaftsweidebetrieb nach LBV Art. 8 |
-| [`5`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/5) | Sömmerungsbetrieb | Sömmerungsbetrieb nach LBV Art. 9 |
-| [`6`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/6) | Betriebsgemeinschaft | Betriebsgemeinschaft nach LBV Art. 10 |
-| [`9`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/9) | Viehhandelsunternehmen mit Stallungen und Einrichtungen zum Halten von Tieren | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 3 |
-| [`10`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/10) | Wanderherde | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 2 |
-| [`11`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/11) | Tierklinik | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 3 |
-| [`12`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/12) | Schlachtbetrieb | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 3 |
-| [`13`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/13) | Viehmarkt, Viehauktion, Viehausstellung und ähnliche Veranstaltung | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 4 |
-| [`14`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/14) | Betriebszweiggemeinschaft | Betriebszweiggemeinschaft nach LBV Art. 12 |
-| [`15`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/15) | Nichtkommerzielle Tierhaltung | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 5 |
-| [`20`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/20) | Tierhaltung | Tierhaltung nach LBV Art. 11 |
-
-</div>
-
 ## Bewegungstyp
 
 Art einer Meldung zu einem Einzeltier, z. B. eine Bewegung, eine Geburt
@@ -1303,7 +1169,7 @@ oder eine Schlachtung.
 
 <div id="tbl-codelist-notificationtype">
 
-Tabelle 3: Werte der Codeliste Bewegungstyp.
+Tabelle 2: Werte der Codeliste Bewegungstyp.
 
 | Code | Name | Beschreibung |
 |:---|:---|:---|
@@ -1330,7 +1196,7 @@ und Maulesel.
 
 <div id="tbl-codelist-equidspecies">
 
-Tabelle 4: Werte der Codeliste Equidenart.
+Tabelle 3: Werte der Codeliste Equidenart.
 
 | Code | Name | Beschreibung |
 |:---|:---|:---|
@@ -1347,7 +1213,7 @@ Geschlecht eines Einzeltiers.
 
 <div id="tbl-codelist-gender">
 
-Tabelle 5: Werte der Codeliste Geschlecht.
+Tabelle 4: Werte der Codeliste Geschlecht.
 
 | Code | Name | Beschreibung |
 |:---|:---|:---|
@@ -1362,7 +1228,7 @@ Einteilung der Equiden in zwei Kategorien nach ihrer Widerristhöhe.
 
 <div id="tbl-codelist-equidwithersclass">
 
-Tabelle 6: Werte der Codeliste Grössenkategorie.
+Tabelle 5: Werte der Codeliste Grössenkategorie.
 
 | Code | Name | Beschreibung |
 |:---|:---|:---|
@@ -1378,7 +1244,7 @@ Eigentumsübernahme noch hängig ist.
 
 <div id="tbl-codelist-equidnotificationstate">
 
-Tabelle 7: Werte der Codeliste Meldestatus Equide.
+Tabelle 6: Werte der Codeliste Meldestatus Equide.
 
 | Code | Name | Beschreibung |
 |:---|:---|:---|
@@ -1396,7 +1262,7 @@ gemeldet werden.
 
 <div id="tbl-codelist-genus">
 
-Tabelle 8: Werte der Codeliste Nutztierart.
+Tabelle 7: Werte der Codeliste Nutztierart.
 
 | Code | Name | Beschreibung |
 |:---|:---|:---|
@@ -1416,7 +1282,7 @@ relevant für Equiden.
 
 <div id="tbl-codelist-animalhistorystate">
 
-Tabelle 9: Werte der Codeliste Tiergeschichtestatus.
+Tabelle 8: Werte der Codeliste Tiergeschichtestatus.
 
 | Code | Name | Beschreibung |
 |:---|:---|:---|
@@ -1425,6 +1291,33 @@ Tabelle 9: Werte der Codeliste Tiergeschichtestatus.
 | [`NotOk`](https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/NotOk) | Fehlerhaft | Die Tiergeschichte enthält Fehler oder Lücken |
 | [`Ok`](https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/Ok) | OK | Die Tiergeschichte ist vollständig und korrekt |
 | [`TemporaryOk`](https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/TemporaryOk) | Temporär OK | Die Tiergeschichte gilt vorläufig als korrekt |
+
+</div>
+
+## Tierhaltungstyp
+
+Tierhaltungstypen, die eine örtliche Einheit mit TVD-Nummer haben kann.
+
+<div id="tbl-codelist-farmtype">
+
+Tabelle 9: Werte der Codeliste Tierhaltungstyp.
+
+| Code | Name | Beschreibung |
+|:---|:---|:---|
+| [`0`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/0) | Unbekannt | Code der TVD-Schnittstelle für einen unbekannten Tierhaltungstyp |
+| [`1`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/1) | Ganzjahresbetrieb | Betrieb nach LBV Art. 6 |
+| [`2`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/2) | Produktionsstätte | Produktionsstätte nach LBV Art. 6 Abs. 2 |
+| [`4`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/4) | Gemeinschaftsweidebetrieb | Gemeinschaftsweidebetrieb nach LBV Art. 8 |
+| [`5`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/5) | Sömmerungsbetrieb | Sömmerungsbetrieb nach LBV Art. 9 |
+| [`6`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/6) | Betriebsgemeinschaft | Betriebsgemeinschaft nach LBV Art. 10 |
+| [`9`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/9) | Viehhandelsunternehmen mit Stallungen und Einrichtungen zum Halten von Tieren | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 3 |
+| [`10`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/10) | Wanderherde | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 2 |
+| [`11`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/11) | Tierklinik | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 3 |
+| [`12`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/12) | Schlachtbetrieb | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 3 |
+| [`13`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/13) | Viehmarkt, Viehauktion, Viehausstellung und ähnliche Veranstaltung | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 4 |
+| [`14`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/14) | Betriebszweiggemeinschaft | Betriebszweiggemeinschaft nach LBV Art. 12 |
+| [`15`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/15) | Nichtkommerzielle Tierhaltung | Tierhaltung nach TSV Art. 6 Bst. o Ziff. 5 |
+| [`20`](https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/20) | Tierhaltung | Tierhaltung nach LBV Art. 11 |
 
 </div>
 
@@ -1994,7 +1887,7 @@ style="text-align: left;"><code>FarmDataV1Response.atdNumber</code><br />
 </tr>
 <tr>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">Betriebsform (<a
+<td style="text-align: left;">Tierhaltungstyp (<a
 href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>)</td>
 <td
 style="text-align: left;"><code>FarmDataV1Response.farmType</code><br />
@@ -2315,63 +2208,6 @@ href="#sec-nodeshape-groupnotification">Gruppenmeldung</a></td>
 <td style="text-align: left;">(Klasse)</td>
 <td style="text-align: left;">–</td>
 </tr>
-<tr>
-<td style="text-align: left;"><a
-href="#sec-nodeshape-stay">Aufenthalt</a></td>
-<td style="text-align: left;">(Klasse)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse</code><br />
-<code>EquidDetailsV1FarmHistoryResponse</code><br />
-<code>GoatDetailV1StaysResponse</code><br />
-<code>SheepDetailV1StaysResponse</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Einzeltier (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/animal">:animal</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1Response.eartagNumber</code><br />
-<code>EquidDetailsV1EquidResponse.ueln</code><br />
-<code>GoatDetailV1Response.eartagNumber</code><br />
-<code>SheepDetailV1Response.eartagNumber</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Örtliche Einheit (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/localUnit">:localUnit</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse.stayLocalUnit</code><br />
-<code>EquidDetailsV1FarmHistoryResponse.localId</code><br />
-<code>GoatDetailV1StaysResponse.stayLocalUnit</code><br />
-<code>SheepDetailV1StaysResponse.stayLocalUnit</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Zugangsdatum (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfArrival">:dateOfArrival</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse.arrival</code><br />
-<code>EquidDetailsV1FarmHistoryResponse.dateOfArrival</code><br />
-<code>GoatDetailV1StaysResponse.arrival</code><br />
-<code>SheepDetailV1StaysResponse.arrival</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Abgangsdatum (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfLeaving">:dateOfLeaving</a>)</td>
-<td
-style="text-align: left;"><code>CattleDetailV1StaysResponse.leaving</code><br />
-<code>EquidDetailsV1FarmHistoryResponse.dateOfLeaving</code><br />
-<code>GoatDetailV1StaysResponse.leaving</code><br />
-<code>SheepDetailV1StaysResponse.leaving</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Im Ausland (<a
-href="https://agriculture.ld.admin.ch/eCH-0309/1/abroad">:abroad</a>)</td>
-<td
-style="text-align: left;"><code>EquidDetailsV1FarmHistoryResponse.isAbroad</code></td>
-</tr>
 </tbody>
 </table>
 
@@ -2530,3 +2366,26 @@ festgehalten.
 # Anhang F - Abbildungsverzeichnis
 
 # Anhang G - Tabellenverzeichnis
+
+[^1]: Tierhaltender im Sinne der LBV ist, wer als Bewirtschafterin oder
+    Bewirtschafter Tiere hält (LBV Art. 11a). Tierhaltende sind aber
+    z.B. auch Betreiberinnen und Betreiber von Schlachtbetrieben oder
+    Tierkliniken (TSV Art. 6 Bst. o). Die TVD nennt sie alle
+    «Bewirtschafter», auch wenn sie keine Bewirtschafterinnen oder
+    Bewirtschafter im Sinne der LBV sind.
+
+[^2]: Die Kantone erfassen die Tierhaltungen und liefern die Daten an
+    das Agrarpolitische Informationssystem AGIS, das vom BLW betrieben
+    wird (TSV Art. 7 und 18a). Die TVD bezieht die Daten aus AGIS
+    (IdTVD-V Art. 12 Bst. a). Der Begriff Tierhaltung ist in den
+    Rechtsgrundlagen unterschiedlich weit gefasst. Nach der LBV sind es
+    die Stallungen und Einrichtungen zum regelmässigen Halten von Tieren
+    auf einer Produktionsstätte oder auf einem Sömmerungs- oder
+    Gemeinschaftsweidebetrieb (LBV Art. 11). Die TVD verwendet den
+    weiteren Begriff der TSV (IdTVD-V Art. 2 Bst. b). Er umfasst neben
+    diesen landwirtschaftlichen Tierhaltungen auch Wanderherden,
+    Viehhandelsunternehmen mit Stallungen, Tierkliniken,
+    Schlachtbetriebe, Viehmärkte und ähnliche Veranstaltungen,
+    nichtkommerzielle Tierhaltungen sowie Aquakulturbetriebe (TSV Art. 6
+    Bst. o). In der TVD gibt das Merkmal «Tierhaltungstyp» an, um welche
+    Art von Tierhaltung es sich handelt.

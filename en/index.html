@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-12-07">
+<meta name="dcterms.date" content="2026-12-08">
 
 <title>eCH-0309 – Animal movement data – eCH-0309 Version 1.0.0 (Working Draft)</title>
 <style>
@@ -369,14 +369,13 @@ div.csl-indent {
   <li><a href="#sec-nodeshape-equid" id="toc-sec-nodeshape-equid" class="nav-link" data-scroll-target="#sec-nodeshape-equid"><span class="header-section-number">3.6</span> Equid</a></li>
   <li><a href="#sec-nodeshape-animalnotification" id="toc-sec-nodeshape-animalnotification" class="nav-link" data-scroll-target="#sec-nodeshape-animalnotification"><span class="header-section-number">3.7</span> Individual animal notification</a></li>
   <li><a href="#sec-nodeshape-groupnotification" id="toc-sec-nodeshape-groupnotification" class="nav-link" data-scroll-target="#sec-nodeshape-groupnotification"><span class="header-section-number">3.8</span> Group notification</a></li>
-  <li><a href="#sec-nodeshape-stay" id="toc-sec-nodeshape-stay" class="nav-link" data-scroll-target="#sec-nodeshape-stay"><span class="header-section-number">3.9</span> Stay</a></li>
   </ul></li>
   <li><a href="#sec-code-lists" id="toc-sec-code-lists" class="nav-link" data-scroll-target="#sec-code-lists"><span class="header-section-number">4</span> Code lists</a>
   <ul class="collapse">
   <li><a href="#sec-codelist-animalhistorystate" id="toc-sec-codelist-animalhistorystate" class="nav-link" data-scroll-target="#sec-codelist-animalhistorystate"><span class="header-section-number">4.1</span> Animal history state</a></li>
-  <li><a href="#sec-codelist-equidnotificationstate" id="toc-sec-codelist-equidnotificationstate" class="nav-link" data-scroll-target="#sec-codelist-equidnotificationstate"><span class="header-section-number">4.2</span> Equid notification state</a></li>
-  <li><a href="#sec-codelist-equidspecies" id="toc-sec-codelist-equidspecies" class="nav-link" data-scroll-target="#sec-codelist-equidspecies"><span class="header-section-number">4.3</span> Equid species</a></li>
-  <li><a href="#sec-codelist-farmtype" id="toc-sec-codelist-farmtype" class="nav-link" data-scroll-target="#sec-codelist-farmtype"><span class="header-section-number">4.4</span> Farm type</a></li>
+  <li><a href="#sec-codelist-farmtype" id="toc-sec-codelist-farmtype" class="nav-link" data-scroll-target="#sec-codelist-farmtype"><span class="header-section-number">4.2</span> Animal holding type</a></li>
+  <li><a href="#sec-codelist-equidnotificationstate" id="toc-sec-codelist-equidnotificationstate" class="nav-link" data-scroll-target="#sec-codelist-equidnotificationstate"><span class="header-section-number">4.3</span> Equid notification state</a></li>
+  <li><a href="#sec-codelist-equidspecies" id="toc-sec-codelist-equidspecies" class="nav-link" data-scroll-target="#sec-codelist-equidspecies"><span class="header-section-number">4.4</span> Equid species</a></li>
   <li><a href="#sec-codelist-gender" id="toc-sec-codelist-gender" class="nav-link" data-scroll-target="#sec-codelist-gender"><span class="header-section-number">4.5</span> Gender</a></li>
   <li><a href="#sec-codelist-genus" id="toc-sec-codelist-genus" class="nav-link" data-scroll-target="#sec-codelist-genus"><span class="header-section-number">4.6</span> Genus</a></li>
   <li><a href="#sec-codelist-notificationtype" id="toc-sec-codelist-notificationtype" class="nav-link" data-scroll-target="#sec-codelist-notificationtype"><span class="header-section-number">4.7</span> Notification type</a></li>
@@ -398,7 +397,7 @@ div.csl-indent {
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="index.pdf"><i class="bi bi-file-earmark-pdf"></i>PDF</a></li><li><a href="index.md"><i class="bi bi-markdown"></i>Markdown</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -455,7 +454,7 @@ div.csl-indent {
     <div>
     <dt>Date of issue</dt>
     <dd>
-                        <p>December 7, 2026</p>
+                        <p>December 8, 2026</p>
                       </dd>
   </div>
     <div>
@@ -559,8 +558,8 @@ div.csl-indent {
 <div aria-describedby="tbl-namespaces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 20%">
-<col style="width: 79%">
+<col style="width: 24%">
+<col style="width: 75%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -574,6 +573,14 @@ div.csl-indent {
 <td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">animalhistorystate:</td>
+<td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/animalhistorystate/</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">animaltypeofuse:</td>
+<td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/animaltypeofuse/</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">codelist:</td>
 <td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/codelist/</td>
 </tr>
@@ -582,14 +589,42 @@ div.csl-indent {
 <td style="text-align: left;">http://www.ech.ch/xmlns/ech-0261/1/</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;">equidnotificationstate:</td>
+<td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">equidspecies:</td>
+<td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">equidtypeofusage:</td>
+<td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/equidtypeofusage/</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">equidwithersclass:</td>
+<td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/equidwithersclass/</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">farmtype:</td>
+<td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">gender:</td>
+<td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/gender/</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">genus:</td>
 <td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/genus/</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;">notificationtype:</td>
+<td style="text-align: left;">https://agriculture.ld.admin.ch/eCH-0309/1/notificationtype/</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">schema:</td>
 <td style="text-align: left;">http://schema.org/</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">xsd:</td>
 <td style="text-align: left;">http://www.w3.org/2001/XMLSchema#</td>
 </tr>
@@ -599,7 +634,7 @@ div.csl-indent {
 </figure>
 </div>
 </section>
-<section id="sec-data-model" class="level1" data-number="3">
+<section id="sec-data-model" class="level1 page-columns page-full" data-number="3">
 <h1 data-number="3"><span class="header-section-number">3</span> Data Model</h1>
 <p>The data model describes the TVD data at the semantic, subject-matter level. It therefore does not cover every field of the TVD interface. Extensive code lists such as the breeds are not listed. <a href="#sec-appendix-d">Annex D</a> shows how the attributes described correspond to the TVD interface.</p>
 <div id="fig-uml" class="lightbox quarto-float quarto-figure quarto-figure-center anchored">
@@ -615,7 +650,7 @@ div.csl-indent {
 <p><a href="#fig-uml" class="quarto-xref">Figure&nbsp;2</a> shows the classes of the data model and their relationships. Each rectangle represents a class. The classes list selected attributes with the minimum and the maximum number of values: <code>[1..1]</code> means exactly one value, <code>[0..1]</code> at most one. The arrows describe the relationships between two classes. An arrow leads from the class that has the relationship to the class being referred to. It carries the name of the relationship as used in the tables on the individual classes and in the data. The number applies in the direction of the arrow: <code>:animal [1..1]</code> means that an individual animal notification refers to exactly one individual animal. No number is given for the opposite direction; usually there can be any number, so any number of notifications can refer to one individual animal. Where the number depends on the livestock species, the diagram shows the general case; the exact rules are given in the sections on the individual classes. Several relationships between the same classes are shown in one arrow. The line with the triangle connects a class to its superclass, at which the triangle points: a ruminant and an equid are each an individual animal and have, in addition to the attributes shown, all attributes of the individual animal. The attributes are described in the sections on the individual classes, the permitted values of the code lists in <a href="#sec-code-lists" class="quarto-xref">Section&nbsp;4</a>.</p>
 <section id="sec-nodeshape-legalunit" class="level2" data-number="3.1">
 <h2 data-number="3.1" class="anchored" data-anchor-id="sec-nodeshape-legalunit"><span class="header-section-number">3.1</span> Legal unit</h2>
-<p>A legal unit as defined in eCH-0108 is a legal entity (e.g.&nbsp;a public limited company or a limited liability company), a partnership (e.g.&nbsp;a general partnership) or a self-employed natural person that is subject to the federal act on the business identification number (UIDG) and has an entry in the UID register. It identifies, for example, the taxable entity for the tax authorities or the person liable for social insurance contributions. The legal unit is identified by its UID. The master system for this data is the FSO’s UID register. The cantonal agricultural systems take the UID from there and deliver it to AGIS, from which the TVD obtains the data. The attributes are described in <a href="https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf">eCH-0108</a>, chapter 3.1. Organisations and persons without a UID are instead given an organisation number by Identitas AG in the TVD (IdTVD-V Art. 2 let. e<sup>quater</sup>).</p>
+<p>A legal unit as defined in eCH-0108 is a legal entity (e.g.&nbsp;a public limited company or a limited liability company), a partnership (e.g.&nbsp;a general partnership) or a self-employed natural person that is subject to the federal act on the business identification number (UIDG) and has an entry in the UID register. It identifies, for example, the taxable entity for the tax authorities or the person liable for social insurance contributions. The legal unit is identified by its UID. The master system for this data is the FSO’s UID register. The cantonal agricultural systems take the UID from there and deliver it to AGIS, from which the TVD obtains the data. The attributes are described in <a href="https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf">eCH-0108</a>, chapter 3.1. The class comes from <a href="https://www.ech.ch/de/ech/ech-0261/1.1.0">eCH-0261</a>, which extends the legal unit of eCH-0108 with agriculture-specific characteristics. Organisations and persons without a UID are instead given an organisation number by Identitas AG in the TVD (IdTVD-V Art. 2 let. e<sup>quater</sup>).</p>
 <section id="sec-nodeshape-legalunit-overview" class="level3 unlisted" data-number="3.1.1">
 <h3 class="unlisted anchored" data-number="3.1.1" data-anchor-id="sec-nodeshape-legalunit-overview"><span class="header-section-number">3.1.1</span> Overview</h3>
 <div class="ech-facts">
@@ -628,10 +663,10 @@ div.csl-indent {
 </div>
 </section>
 </section>
-<section id="sec-nodeshape-animalkeeper" class="level2" data-number="3.2">
+<section id="sec-nodeshape-animalkeeper" class="level2 page-columns page-full" data-number="3.2">
 <h2 data-number="3.2" class="anchored" data-anchor-id="sec-nodeshape-animalkeeper"><span class="header-section-number">3.2</span> Animal keeper</h2>
-<p>An animal keeper in the sense of the TVD is whoever runs an animal holding (see Local unit) on their own account and at their own risk (IdTVD-V Art. 2 let. a). For agricultural animal holdings, this is the farm manager (Bewirtschafter) of the farm (LBV Arts. 2 and 11a). Because the TVD uses the broader term of animal holding, animal keepers also include, for example, operators of slaughterhouses or veterinary clinics who are not farm managers within the meaning of the LBV. An animal keeper may be responsible for several animal holdings, e.g.&nbsp;for the production sites of a year-round farm and for one or more summering farms.</p>
-<p>Responsibility for reporting lies with the animal keeper for all livestock species except equids. For equids it lies with the owner.</p>
+<p>An animal keeper in the sense of the TVD is whoever runs an animal holding (see Local unit) on their own account and at their own risk (IdTVD-V Art. 2 let. a). Animal keepers registered in the UID register are at the same time legal units (see Legal unit).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;Animal keepers within the meaning of the LBV are farm managers (Bewirtschafter) who keep animals (LBV Art. 11a). Animal keepers also include, for example, operators of slaughterhouses or veterinary clinics (TSV Art. 6 let. o). The TVD calls them all «Bewirtschafter» (farm managers), even if they are not farm managers within the meaning of the LBV.</p></div></div><p>Responsibility for reporting lies with the animal keeper for all livestock species except equids. For equids it lies with the owner.</p>
 <section id="sec-nodeshape-animalkeeper-overview" class="level3 unlisted" data-number="3.2.1">
 <h3 class="unlisted anchored" data-number="3.2.1" data-anchor-id="sec-nodeshape-animalkeeper-overview"><span class="header-section-number">3.2.1</span> Overview</h3>
 <div class="ech-facts">
@@ -644,13 +679,10 @@ div.csl-indent {
 </div>
 </section>
 </section>
-<section id="sec-nodeshape-localunit" class="level2" data-number="3.3">
+<section id="sec-nodeshape-localunit" class="level2 page-columns page-full" data-number="3.3">
 <h2 data-number="3.3" class="anchored" data-anchor-id="sec-nodeshape-localunit"><span class="header-section-number">3.3</span> Local unit</h2>
-<p>A local unit as defined in <a href="https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf">eCH-0108</a>, chapter 1.5, is a facility at a given location where an economic activity is carried out. It is identified by its BUR number and is always assigned to a legal unit (or enterprise). It may consist of one or more buildings, each identified by an EGID. The EGID assigned to the BUR number refers to «the centre» of the local unit, that is, its main building.</p>
-<p>In the TVD, local units are called «animal holdings». The cantons record the animal holdings and deliver the data to the agricultural policy information system AGIS, which is operated by the FOAG (TSV Arts. 7 and 18a). The TVD obtains the data from AGIS (IdTVD-V Art. 12 let. a), and Identitas AG assigns a TVD number to each animal holding (IdTVD-V Art. 15).</p>
-<p>The legal bases define the term animal holding with different scope. Under the LBV, it covers the stables and facilities for the regular keeping of animals on a production site or on a summering or communal pasture farm (LBV Art. 11). The TVD uses the broader term of the TSV (IdTVD-V Art. 2 let. b). Besides these agricultural animal holdings, it also covers transhumant herds, livestock trading companies with stables, veterinary clinics, slaughterhouses, livestock markets and similar events, non-commercial animal holdings and aquaculture operations (TSV Art. 6 let. o). The farm type shows which kind of animal holding it is.</p>
-<p>An animal holding is therefore not the same as an agricultural farm. A farm may comprise several production sites (LBV Art. 2 para. 2 and Art. 6). If a production site extends over several cantons, there is one animal holding per canton (LBV Art. 11 para. 4). Depending on the case, the local unit with a TVD number is an entire farm (e.g.&nbsp;a year-round farm or a summering farm), a production site or a separate local unit with the farm type «animal holding». The TVD does not record which farm or production site an animal holding belongs to. For evaluations per farm, the TVD data must therefore be linked with the farm data from AGIS via the BUR number.</p>
-<section id="sec-nodeshape-localunit-overview" class="level3 unlisted" data-number="3.3.1">
+<p>A local unit as defined in <a href="https://ech.ch/sites/default/files/imce/eCH-Dossier/eCH-Dossier_PDF_Publikationen/Hauptdokument/STAN_d_DEF_2023-12-21_eCH-0108_V6.0.0_Unternehmensstammdaten%20Unternehmensregister.pdf">eCH-0108</a>, chapter 1.5, is a facility at a given location where an economic activity is carried out. It is always assigned to a legal unit (or enterprise). The class comes from <a href="https://www.ech.ch/de/ech/ech-0261/1.1.0">eCH-0261</a>, which extends the local unit of eCH-0108 with agriculture-specific characteristics such as the animal holding type. In the TVD, local units are called «animal holdings». Identitas AG assigns a TVD number to each animal holding (IdTVD-V Art. 15). In notifications, the animal holding is given by its TVD or BUR number (IdTVD-V Annex 1). Each animal holding is assigned to the animal keeper who runs it (see Animal keeper).<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<div class="no-row-height column-margin column-container"><div id="fn2"><p><sup>2</sup>&nbsp;The cantons record the animal holdings and deliver the data to the agricultural policy information system AGIS, which is operated by the FOAG (TSV Arts. 7 and 18a). The TVD obtains the data from AGIS (IdTVD-V Art. 12 let. a). The legal bases define the term animal holding with different scope. Under the LBV, it covers the stables and facilities for the regular keeping of animals on a production site or on a summering or communal pasture farm (LBV Art. 11). The TVD uses the broader term of the TSV (IdTVD-V Art. 2 let. b). Besides these agricultural animal holdings, it also covers transhumant herds, livestock trading companies with stables, veterinary clinics, slaughterhouses, livestock markets and similar events, non-commercial animal holdings and aquaculture operations (TSV Art. 6 let. o). In the TVD, the attribute «animal holding type» states which kind of animal holding it is.</p></div></div><section id="sec-nodeshape-localunit-overview" class="level3 unlisted" data-number="3.3.1">
 <h3 class="unlisted anchored" data-number="3.3.1" data-anchor-id="sec-nodeshape-localunit-overview"><span class="header-section-number">3.3.1</span> Overview</h3>
 <div class="ech-facts">
 <dl>
@@ -694,9 +726,9 @@ div.csl-indent {
 <td style="text-align: right;">1..1</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>Farm type</strong> (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>): Farm type of the local unit as recorded by the canton. It shows what kind of animal holding it is.</td>
+<td style="text-align: left;"><strong>Animal holding type</strong> (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>): Animal holding type of the local unit as recorded by the canton (TSV Art. 7 para. 1 let. c).</td>
 <td style="text-align: left;"><ul>
-<li>Type: <a href="http://schema.org/CategoryCode">schema:CategoryCode</a>, see code list <a href="#sec-codelist-farmtype">Farm type</a></li>
+<li>Type: <a href="http://schema.org/CategoryCode">schema:CategoryCode</a>, see code list <a href="#sec-codelist-farmtype">Animal holding type</a></li>
 </ul></td>
 <td style="text-align: right;">1..1</td>
 </tr>
@@ -1016,7 +1048,7 @@ div.csl-indent {
 </section>
 <section id="sec-nodeshape-animalnotification" class="level2" data-number="3.7">
 <h2 data-number="3.7" class="anchored" data-anchor-id="sec-nodeshape-animalnotification"><span class="header-section-number">3.7</span> Individual animal notification</h2>
-<p>An event concerning an individual animal. Events comprise movement notifications, notifications of basic data, changes to individual attributes of the basic data as well as final notifications. For ruminants, a notification always refers to the local unit at which the event took place and may in addition state the local unit of origin; it is reported by the authorised persons of the animal holding. For equids, responsibility for reporting lies with the owner: a notification always refers to the responsible equid owner, and a local unit is not given in every case.</p>
+<p>An event concerning an individual animal. Events comprise movement notifications, notifications of basic data, changes to individual attributes of the basic data as well as final notifications. For ruminants, a notification always refers to the local unit at which the event took place and may in addition state the local unit of origin; it is reported by the authorised persons of the animal holding. From the arrival and departure notifications, the TVD derives the stays of a ruminant on the local units; taken in sequence, they make up the animal’s history. For equids, responsibility for reporting lies with the owner: a notification always refers to the responsible equid owner, and a local unit is not given in every case.</p>
 <section id="sec-nodeshape-animalnotification-overview" class="level3 unlisted" data-number="3.7.1">
 <h3 class="unlisted anchored" data-number="3.7.1" data-anchor-id="sec-nodeshape-animalnotification-overview"><span class="header-section-number">3.7.1</span> Overview</h3>
 <div class="ech-facts">
@@ -1234,75 +1266,6 @@ div.csl-indent {
 </table>
 </section>
 </section>
-<section id="sec-nodeshape-stay" class="level2" data-number="3.9">
-<h2 data-number="3.9" class="anchored" data-anchor-id="sec-nodeshape-stay"><span class="header-section-number">3.9</span> Stay</h2>
-<p>The period during which an individual animal is located on a local unit. The TVD derives stays from arrival and departure notifications. Taken in sequence, they form an animal’s history, as needed for instance to trace animals in the event of a disease outbreak. A stay without a date of departure is still ongoing. For equids, a stay may be abroad; in that case no local unit is given.</p>
-<section id="sec-nodeshape-stay-overview" class="level3 unlisted" data-number="3.9.1">
-<h3 class="unlisted anchored" data-number="3.9.1" data-anchor-id="sec-nodeshape-stay-overview"><span class="header-section-number">3.9.1</span> Overview</h3>
-<div class="ech-facts">
-<dl>
-<dt>Class</dt>
-<dd>
-<a href="https://agriculture.ld.admin.ch/eCH-0309/1/Stay">:Stay</a>
-</dd>
-</dl>
-</div>
-</section>
-<section id="sec-nodeshape-stay-properties" class="level3 unlisted" data-number="3.9.2">
-<h3 class="unlisted anchored" data-number="3.9.2" data-anchor-id="sec-nodeshape-stay-properties"><span class="header-section-number">3.9.2</span> Properties</h3>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 39%">
-<col style="width: 9%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Description</th>
-<th style="text-align: left;">Details</th>
-<th style="text-align: right;">Cardinality</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Individual animal</strong> (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/animal">:animal</a>): Individual animal that stays on the local unit</td>
-<td style="text-align: left;"><ul>
-<li>Type: <a href="#sec-nodeshape-animal">Individual animal</a></li>
-</ul></td>
-<td style="text-align: right;">1..1</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Local unit</strong> (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/localUnit">:localUnit</a>): Local unit on which the animal stays. Missing for a stay abroad.</td>
-<td style="text-align: left;"><ul>
-<li>Type: <a href="#sec-nodeshape-localunit">Local unit</a></li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Date of arrival</strong> (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfArrival">:dateOfArrival</a>): Date on which the animal arrived on the local unit</td>
-<td style="text-align: left;"><ul>
-<li>Type: Date (<a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>)</li>
-</ul></td>
-<td style="text-align: right;">1..1</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Date of departure</strong> (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfLeaving">:dateOfLeaving</a>): Date on which the animal left the local unit. If it is missing, the animal is still there.</td>
-<td style="text-align: left;"><ul>
-<li>Type: Date (<a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>)</li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Abroad</strong> (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/abroad">:abroad</a>): Only for equids: states whether the equid was abroad during the stay</td>
-<td style="text-align: left;"><ul>
-<li>Type: Boolean (<a href="http://www.w3.org/2001/XMLSchema#boolean">xsd:boolean</a>)</li>
-</ul></td>
-<td style="text-align: right;">0..1</td>
-</tr>
-</tbody>
-</table>
-</section>
-</section>
 </section>
 <section id="sec-code-lists" class="level1" data-number="4">
 <h1 data-number="4"><span class="header-section-number">4</span> Code lists</h1>
@@ -1361,111 +1324,13 @@ div.csl-indent {
 </figure>
 </div>
 </section>
-<section id="sec-codelist-equidnotificationstate" class="level2" data-number="4.2">
-<h2 data-number="4.2" class="anchored" data-anchor-id="sec-codelist-equidnotificationstate"><span class="header-section-number">4.2</span> Equid notification state</h2>
-<p>State of the notifications about an equid: whether a change of location or a transfer of ownership is still pending.</p>
-<div id="tbl-codelist-equidnotificationstate" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[42,23,35]">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-codelist-equidnotificationstate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<strong>Table&nbsp;3:</strong> Values of the code list Equid notification state.
-</figcaption>
-<div aria-describedby="tbl-codelist-equidnotificationstate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 42%">
-<col style="width: 23%">
-<col style="width: 35%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Code</th>
-<th style="text-align: left;">Name</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/LocationChangeAndAcquisitionPending"><code>LocationChangeAndAcquisitionPending</code></a></td>
-<td style="text-align: left;">Change of location and transfer of ownership pending</td>
-<td style="text-align: left;">Notifications of a change of location and of a transfer of ownership have not yet been completed</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/LocationChangePending"><code>LocationChangePending</code></a></td>
-<td style="text-align: left;">Change of location pending</td>
-<td style="text-align: left;">A notification of a change of location has not yet been completed</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/Ok"><code>Ok</code></a></td>
-<td style="text-align: left;">OK</td>
-<td style="text-align: left;">No notification is pending for the equid</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/OwnershipAcquisitionPending"><code>OwnershipAcquisitionPending</code></a></td>
-<td style="text-align: left;">Transfer of ownership pending</td>
-<td style="text-align: left;">A notification of a transfer of ownership has not yet been completed</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-</section>
-<section id="sec-codelist-equidspecies" class="level2" data-number="4.3">
-<h2 data-number="4.3" class="anchored" data-anchor-id="sec-codelist-equidspecies"><span class="header-section-number">4.3</span> Equid species</h2>
-<p>Classification of equids into horse, donkey and the two crosses mule and hinny.</p>
-<div id="tbl-codelist-equidspecies" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[16,34,50]">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-codelist-equidspecies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<strong>Table&nbsp;4:</strong> Values of the code list Equid species.
-</figcaption>
-<div aria-describedby="tbl-codelist-equidspecies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 16%">
-<col style="width: 34%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Code</th>
-<th style="text-align: left;">Name</th>
-<th style="text-align: left;">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Donkey"><code>Donkey</code></a></td>
-<td style="text-align: left;">Donkey</td>
-<td style="text-align: left;">Domestic donkey (Equus asinus)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Hinny"><code>Hinny</code></a></td>
-<td style="text-align: left;">Hinny</td>
-<td style="text-align: left;">Cross between a male horse and a female donkey</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Horse"><code>Horse</code></a></td>
-<td style="text-align: left;">Horse</td>
-<td style="text-align: left;">Domestic horse (Equus caballus)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Mule"><code>Mule</code></a></td>
-<td style="text-align: left;">Mule</td>
-<td style="text-align: left;">Cross between a male donkey and a female horse</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-</section>
-<section id="sec-codelist-farmtype" class="level2" data-number="4.4">
-<h2 data-number="4.4" class="anchored" data-anchor-id="sec-codelist-farmtype"><span class="header-section-number">4.4</span> Farm type</h2>
-<p>Farm types that a local unit with a TVD number can have.</p>
+<section id="sec-codelist-farmtype" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="sec-codelist-farmtype"><span class="header-section-number">4.2</span> Animal holding type</h2>
+<p>Animal holding types that a local unit with a TVD number can have.</p>
 <div id="tbl-codelist-farmtype" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[16,34,50]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-codelist-farmtype-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<strong>Table&nbsp;5:</strong> Values of the code list Farm type.
+<strong>Table&nbsp;3:</strong> Values of the code list Animal holding type.
 </figcaption>
 <div aria-describedby="tbl-codelist-farmtype-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1485,7 +1350,7 @@ div.csl-indent {
 <tr class="odd">
 <td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/0"><code>0</code></a></td>
 <td style="text-align: left;">Unknown</td>
-<td style="text-align: left;">Code of the TVD interface for an unknown farm type</td>
+<td style="text-align: left;">Code of the TVD interface for an unknown animal holding type</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/1"><code>1</code></a></td>
@@ -1551,6 +1416,104 @@ div.csl-indent {
 <td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/20"><code>20</code></a></td>
 <td style="text-align: left;">Animal holding</td>
 <td style="text-align: left;">Animal holding within the meaning of LBV Art. 11</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-codelist-equidnotificationstate" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="sec-codelist-equidnotificationstate"><span class="header-section-number">4.3</span> Equid notification state</h2>
+<p>State of the notifications about an equid: whether a change of location or a transfer of ownership is still pending.</p>
+<div id="tbl-codelist-equidnotificationstate" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[42,23,35]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-codelist-equidnotificationstate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<strong>Table&nbsp;4:</strong> Values of the code list Equid notification state.
+</figcaption>
+<div aria-describedby="tbl-codelist-equidnotificationstate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 42%">
+<col style="width: 23%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/LocationChangeAndAcquisitionPending"><code>LocationChangeAndAcquisitionPending</code></a></td>
+<td style="text-align: left;">Change of location and transfer of ownership pending</td>
+<td style="text-align: left;">Notifications of a change of location and of a transfer of ownership have not yet been completed</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/LocationChangePending"><code>LocationChangePending</code></a></td>
+<td style="text-align: left;">Change of location pending</td>
+<td style="text-align: left;">A notification of a change of location has not yet been completed</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/Ok"><code>Ok</code></a></td>
+<td style="text-align: left;">OK</td>
+<td style="text-align: left;">No notification is pending for the equid</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidnotificationstate/OwnershipAcquisitionPending"><code>OwnershipAcquisitionPending</code></a></td>
+<td style="text-align: left;">Transfer of ownership pending</td>
+<td style="text-align: left;">A notification of a transfer of ownership has not yet been completed</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-codelist-equidspecies" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="sec-codelist-equidspecies"><span class="header-section-number">4.4</span> Equid species</h2>
+<p>Classification of equids into horse, donkey and the two crosses mule and hinny.</p>
+<div id="tbl-codelist-equidspecies" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[16,34,50]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-codelist-equidspecies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<strong>Table&nbsp;5:</strong> Values of the code list Equid species.
+</figcaption>
+<div aria-describedby="tbl-codelist-equidspecies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 34%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Donkey"><code>Donkey</code></a></td>
+<td style="text-align: left;">Donkey</td>
+<td style="text-align: left;">Domestic donkey (Equus asinus)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Hinny"><code>Hinny</code></a></td>
+<td style="text-align: left;">Hinny</td>
+<td style="text-align: left;">Cross between a male horse and a female donkey</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Horse"><code>Horse</code></a></td>
+<td style="text-align: left;">Horse</td>
+<td style="text-align: left;">Domestic horse (Equus caballus)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://agriculture.ld.admin.ch/eCH-0309/1/equidspecies/Mule"><code>Mule</code></a></td>
+<td style="text-align: left;">Mule</td>
+<td style="text-align: left;">Cross between a male donkey and a female horse</td>
 </tr>
 </tbody>
 </table>
@@ -1893,6 +1856,7 @@ div.csl-indent {
 
 
 
+
 <div id="quarto-appendix" class="default"><section id="sec-appendix-a" class="level1 appendix" data-number="8"><h2 class="anchored quarto-appendix-heading"><span class="header-section-number">8</span> Annex A - References</h2><div class="quarto-appendix-contents">
 
 <div id="refs" class="references csl-bib-body" role="list">
@@ -2210,7 +2174,7 @@ div.csl-indent {
 </tr>
 <tr class="even">
 <td style="text-align: left;"></td>
-<td style="text-align: left;">Farm type (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>)</td>
+<td style="text-align: left;">Animal holding type (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/farmType">:farmType</a>)</td>
 <td style="text-align: left;"><code>FarmDataV1Response.farmType</code><br>
 <code>LocalUnitResponse.farmType</code></td>
 </tr>
@@ -2464,51 +2428,6 @@ div.csl-indent {
 <td style="text-align: left;">(class)</td>
 <td style="text-align: left;">–</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"><a href="#sec-nodeshape-stay">Stay</a></td>
-<td style="text-align: left;">(class)</td>
-<td style="text-align: left;"><code>CattleDetailV1StaysResponse</code><br>
-<code>EquidDetailsV1FarmHistoryResponse</code><br>
-<code>GoatDetailV1StaysResponse</code><br>
-<code>SheepDetailV1StaysResponse</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Individual animal (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/animal">:animal</a>)</td>
-<td style="text-align: left;"><code>CattleDetailV1Response.eartagNumber</code><br>
-<code>EquidDetailsV1EquidResponse.ueln</code><br>
-<code>GoatDetailV1Response.eartagNumber</code><br>
-<code>SheepDetailV1Response.eartagNumber</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Local unit (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/localUnit">:localUnit</a>)</td>
-<td style="text-align: left;"><code>CattleDetailV1StaysResponse.stayLocalUnit</code><br>
-<code>EquidDetailsV1FarmHistoryResponse.localId</code><br>
-<code>GoatDetailV1StaysResponse.stayLocalUnit</code><br>
-<code>SheepDetailV1StaysResponse.stayLocalUnit</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Date of arrival (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfArrival">:dateOfArrival</a>)</td>
-<td style="text-align: left;"><code>CattleDetailV1StaysResponse.arrival</code><br>
-<code>EquidDetailsV1FarmHistoryResponse.dateOfArrival</code><br>
-<code>GoatDetailV1StaysResponse.arrival</code><br>
-<code>SheepDetailV1StaysResponse.arrival</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Date of departure (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/dateOfLeaving">:dateOfLeaving</a>)</td>
-<td style="text-align: left;"><code>CattleDetailV1StaysResponse.leaving</code><br>
-<code>EquidDetailsV1FarmHistoryResponse.dateOfLeaving</code><br>
-<code>GoatDetailV1StaysResponse.leaving</code><br>
-<code>SheepDetailV1StaysResponse.leaving</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"></td>
-<td style="text-align: left;">Abroad (<a href="https://agriculture.ld.admin.ch/eCH-0309/1/abroad">:abroad</a>)</td>
-<td style="text-align: left;"><code>EquidDetailsV1FarmHistoryResponse.isAbroad</code></td>
-</tr>
 </tbody>
 </table>
 </div>
@@ -2682,9 +2601,9 @@ div.csl-indent {
 <ul>
 <li><a href="#tbl-namespaces"><strong>Table&nbsp;1:</strong> Namespaces used in eCH-0309 – Animal movement data.</a></li>
 <li><a href="#tbl-codelist-animalhistorystate"><strong>Table&nbsp;2:</strong> Values of the code list Animal history state.</a></li>
-<li><a href="#tbl-codelist-equidnotificationstate"><strong>Table&nbsp;3:</strong> Values of the code list Equid notification state.</a></li>
-<li><a href="#tbl-codelist-equidspecies"><strong>Table&nbsp;4:</strong> Values of the code list Equid species.</a></li>
-<li><a href="#tbl-codelist-farmtype"><strong>Table&nbsp;5:</strong> Values of the code list Farm type.</a></li>
+<li><a href="#tbl-codelist-farmtype"><strong>Table&nbsp;3:</strong> Values of the code list Animal holding type.</a></li>
+<li><a href="#tbl-codelist-equidnotificationstate"><strong>Table&nbsp;4:</strong> Values of the code list Equid notification state.</a></li>
+<li><a href="#tbl-codelist-equidspecies"><strong>Table&nbsp;5:</strong> Values of the code list Equid species.</a></li>
 <li><a href="#tbl-codelist-gender"><strong>Table&nbsp;6:</strong> Values of the code list Gender.</a></li>
 <li><a href="#tbl-codelist-genus"><strong>Table&nbsp;7:</strong> Values of the code list Genus.</a></li>
 <li><a href="#tbl-codelist-notificationtype"><strong>Table&nbsp;8:</strong> Values of the code list Notification type.</a></li>
