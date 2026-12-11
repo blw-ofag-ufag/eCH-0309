@@ -1,6 +1,6 @@
 # Tierverkehrsdaten
 
-8. Dezember 2026
+11. Dezember 2026
 
 - [Hinweis](#sec-note)
 - [<span class="toc-section-number">1</span>
@@ -55,24 +55,24 @@
   - [<span class="toc-section-number">4.10</span> Zweck (Rinder, Schafe,
     Ziegen)](#sec-codelist-animaltypeofuse)
 - [<span class="toc-section-number">5</span>
-  Sicherheitsaspekte](#sec-safety-consideration)
-- [<span class="toc-section-number">6</span>
-  Haftungsausschluss](#sec-disclaimer)
+  Sicherheitsüberlegungen](#sec-safety-consideration)
+- [<span class="toc-section-number">6</span> Haftungsausschluss/Hinweise
+  auf Rechte Dritter](#sec-disclaimer)
 - [<span class="toc-section-number">7</span>
   Urheberrechte](#sec-copyrights)
-- [<span class="toc-section-number">8</span> Anhang A -
-  Referenzen](#sec-appendix-a)
-- [<span class="toc-section-number">9</span> Anhang B - Mitwirkung und
-  Prüfung](#sec-appendix-b)
-- [<span class="toc-section-number">10</span> Anhang C - Abkürzungen und
+- [<span class="toc-section-number">8</span> Anhang A – Referenzen &
+  Bibliographie](#sec-appendix-a)
+- [<span class="toc-section-number">9</span> Anhang B – Mitarbeit &
+  Überprüfung](#sec-appendix-b)
+- [<span class="toc-section-number">10</span> Anhang C – Abkürzungen und
   Glossar](#sec-appendix-c)
-- [<span class="toc-section-number">11</span> Anhang D - Abbildung auf
+- [<span class="toc-section-number">11</span> Anhang D – Abbildung auf
   die TVD-Schnittstelle](#sec-appendix-d)
-- [<span class="toc-section-number">12</span> Anhang E - Änderungen
-  gegenüber der Vorversion](#sec-appendix-e)
-- [<span class="toc-section-number">13</span> Anhang F -
+- [<span class="toc-section-number">12</span> Anhang E – Änderungen
+  gegenüber Vorversion](#sec-appendix-e)
+- [<span class="toc-section-number">13</span> Anhang F –
   Abbildungsverzeichnis](#sec-appendix-f)
-- [<span class="toc-section-number">14</span> Anhang G -
+- [<span class="toc-section-number">14</span> Anhang G –
   Tabellenverzeichnis](#sec-appendix-g)
 
 # Hinweis
@@ -94,8 +94,9 @@ Schreibweisen werden nicht verwendet.
 
 ## Status
 
-In Arbeit: Der Gebrauch ist nur innerhalb der Fachgruppe, bzw. im
-Expertenausschuss zugelassen.
+Entwurf: Das Dokument wurde von den zuständigen Referentinnen und
+Referenten aus dem Expertenausschuss zur öffentlichen Konsultation
+freigegeben und entsprechend publiziert.
 
 ## Anwendungsgebiet
 
@@ -1352,62 +1353,71 @@ Tabelle 11: Werte der Codeliste Zweck (Rinder, Schafe, Ziegen).
 
 </div>
 
-# Sicherheitsaspekte
+# Sicherheitsüberlegungen
 
-Informationen zu den ausdrücklich massgeblichen rechtlichen Grundlagen
-oder ein Hinweis darauf, dass bei der Umsetzung die entsprechenden
-rechtlichen Grundlagen zu beachten sind.
+Bei der Umsetzung sind die folgenden gesetzlichen Grundlagen zu
+beachten:
 
-# Haftungsausschluss
+- Tierseuchengesetz \[TSG\]
+- Tierseuchenverordnung \[TSV\]
+- Verordnung über die Identitas AG und die Tierverkehrsdatenbank
+  \[IdTVD-V\]
+- Landwirtschaftsgesetz \[LwG\]
+- Landwirtschaftliche Begriffsverordnung \[LBV\]
+- Datenschutzgesetz \[DSG\]
 
-eCH-Standards, die der Verein eCH dem Anwender kostenlos zur Verfügung
-stellt oder die auf eCH verweisen, haben nur den Status von
-Empfehlungen. Der Verein eCH haftet in keinem Fall für Entscheidungen
-oder Massnahmen, die der Anwender auf der Grundlage dieser Dokumente
-trifft bzw. ergreift. Der Anwender ist dafür verantwortlich, die
-Dokumente vor ihrer Verwendung selbst zu überprüfen und gegebenenfalls
-fachlichen Rat einzuholen. eCH-Standards können und sollen die
-technische, organisatorische oder rechtliche Beratung im Einzelfall
-nicht ersetzen.
+# Haftungsausschluss/Hinweise auf Rechte Dritter
 
-Dokumente, Verfahren, Methoden, Produkte und Standards, auf die in
-eCH-Standards verwiesen wird, sind möglicherweise durch Marken-,
-Urheber- oder Patentrechte geschützt. Es liegt in der ausschliesslichen
-Verantwortung des Anwenders, die erforderlichen Lizenzen von den
-berechtigten Personen und/oder Organisationen einzuholen.
+eCH-Standards, welche der Verein eCH den Benutzenden zur unentgeltlichen
+Nutzung zur Verfügung stellen oder welche eCH referenzieren, haben nur
+den Status von Empfehlungen. Der Verein eCH haftet in keinem Fall für
+Entscheidungen oder Massnahmen, welche den Benutzenden auf Grund dieser
+Dokumente trifft und / oder ergreift. Die Benutzenden sind verpflichtet,
+die Dokumente vor deren Nutzung selbst zu überprüfen und sich
+gegebenenfalls beraten zu lassen. eCH-Standards können und sollen die
+technische, organisatorische oder juristische Beratung im konkreten
+Einzelfall nicht ersetzen.
 
-Obwohl der Verein eCH bei der Erstellung der eCH-Standards mit
-angemessener Sorgfalt vorgegangen ist, kann er keine Gewährleistung oder
-Garantie dafür übernehmen, dass die bereitgestellten Informationen und
-Dokumente aktuell, vollständig, richtig oder fehlerfrei sind. eCH behält
-sich das Recht vor, die Inhalte der eCH-Standards jederzeit und ohne
-vorherige Ankündigung zu ändern.
+In eCH-Standards referenzierte Dokumente, Verfahren, Methoden, Produkte
+und Standards sind unter Umständen markenrechtlich, urheberrechtlich
+oder patentrechtlich geschützt. Es liegt in der ausschliesslichen
+Verantwortlichkeit der Benutzenden, sich die allenfalls erforderlichen
+Rechte bei den jeweils berechtigten Personen und/oder Organisationen zu
+beschaffen.
 
-Jede Haftung für Schäden, die durch die Nutzung der eCH-Standards durch
-den Anwender entstehen, wird im gesetzlich zulässigen Rahmen
-ausgeschlossen.
+Obwohl der Verein eCH all seine Sorgfalt darauf verwendet, die
+eCH-Standards sorgfältig auszuarbeiten, kann keine Zusicherung oder
+Garantie auf Aktualität, Vollständigkeit, Richtigkeit bzw.
+Fehlerfreiheit der zur Verfügung gestellten Informationen und Dokumente
+gegeben werden. Der Inhalt von eCH-Standards kann jederzeit und ohne
+Ankündigung geändert werden.
+
+Jede Haftung für Schäden, welche den Benutzenden aus dem Gebrauch der
+eCH-Standards entstehen ist, soweit gesetzlich zulässig, wegbedungen.
 
 # Urheberrechte
 
-Personen, die eCH-Standards erarbeiten, bleiben Inhaber ihrer geistigen
-Eigentumsrechte. Diese Personen verpflichten sich jedoch, ihre geistigen
-Eigentumsrechte oder andere Rechte an geistigen Eigentumsrechten
-Dritter, soweit möglich, den jeweiligen Fachgruppen und dem Verein eCH
-kostenlos und zur uneingeschränkten Nutzung und Weiterentwicklung im
-Rahmen des Vereinszwecks zur Verfügung zu stellen.
+Wer eCH-Standards erarbeitet, behält das geistige Eigentum an diesen.
+Allerdings verpflichten sich die Erarbeitenden, ihr betreffendes
+geistiges Eigentum oder ihre Rechte an geistigem Eigentum anderer,
+sofern möglich, den jeweiligen Fachgruppen und dem Verein eCH kostenlos
+zur uneingeschränkten Nutzung und Weiterentwicklung im Rahmen des
+Vereinszweckes zur Verfügung zu stellen.
 
-Die von den Fachgruppen erarbeiteten Standards dürfen unter Nennung des
-jeweiligen Autors von eCH kostenlos und in uneingeschränktem Umfang
-genutzt, verbreitet und weiterentwickelt werden.
+Die von den Fachgruppen erarbeiteten Standards können unter Nennung der
+jeweiligen urhebenden Person von eCH unentgeltlich und uneingeschränkt
+genutzt, weiterverbreitet und weiterentwickelt werden.
 
 eCH-Standards sind vollständig dokumentiert und frei von lizenz-
 und/oder patentrechtlichen Einschränkungen. Die dazugehörige
-Dokumentation kann kostenlos angefordert werden. Diese Bestimmungen
-gelten jedoch nur für die von eCH erarbeiteten Standards, nicht aber für
-Standards oder Produkte Dritter, die auf eCH-Standards verweisen. Die
-Standards enthalten die entsprechenden Hinweise auf Rechte Dritter.
+Dokumentation kann unentgeltlich bezogen werden.
 
-# Anhang A - Referenzen
+Diese Bestimmungen gelten ausschliesslich für die von eCH erarbeiteten
+Standards, nicht jedoch für Standards oder Produkte Dritter, auf welche
+in den eCH-Standards Bezug genommen wird. Die Standards enthalten die
+entsprechenden Hinweise auf die Rechte Dritter.
+
+# Anhang A – Referenzen & Bibliographie
 
 <div id="refs" class="references csl-bib-body">
 
@@ -1460,6 +1470,16 @@ abgerufen am 2026-10-30</span>
 
 </div>
 
+<div id="ref-DSG" class="csl-entry">
+
+<span class="csl-left-margin">\[DSG\]
+</span><span class="csl-right-inline">[Bundesgesetz vom 25. September
+2020 über den Datenschutz (Datenschutzgesetz,
+DSG)](https://www.fedlex.admin.ch/eli/cc/2022/491/de), 2020. — SR
+235.1</span>
+
+</div>
+
 <div id="ref-DZV" class="csl-entry">
 
 <span class="csl-left-margin">\[DZV\]
@@ -1508,6 +1528,17 @@ EU-Gesetzgebung</span>
 </span><span class="csl-right-inline">Identitas AG: *Labelbase*. URL
 <https://www.identitas.ch/produkte/labelbase>. - abgerufen am
 2026-10-30</span>
+
+</div>
+
+<div id="ref-LBV" class="csl-entry">
+
+<span class="csl-left-margin">\[LBV\]
+</span><span class="csl-right-inline">[Verordnung vom 7. Dezember 1998
+über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen
+(Landwirtschaftliche Begriffsverordnung,
+LBV)](https://www.fedlex.admin.ch/eli/cc/1999/13/de), 1998. — SR
+910.91</span>
 
 </div>
 
@@ -1588,7 +1619,7 @@ Recommendation) : World Wide Web Consortium (W3C), 2014</span>
 
 </div>
 
-# Anhang B - Mitwirkung und Prüfung
+# Anhang B – Mitarbeit & Überprüfung
 
 <div id="tbl-authors">
 
@@ -1611,7 +1642,7 @@ Tabelle 12: Autoren und Revision
 
 </div>
 
-# Anhang C - Abkürzungen und Glossar
+# Anhang C – Abkürzungen und Glossar
 
 <div id="tbl-glossary">
 
@@ -1811,7 +1842,7 @@ Nebenprodukte</strong> (VTNP)</td>
 
 </div>
 
-# Anhang D - Abbildung auf die TVD-Schnittstelle
+# Anhang D – Abbildung auf die TVD-Schnittstelle
 
 <a href="#tbl-animaltracing-attributes"
 class="quarto-xref">Tabelle 14</a> zeigt für jede Klasse und jedes
@@ -2355,7 +2386,7 @@ style="text-align: left;"><code>EnumCattleNotificationType.Slaughtering</code><b
 
 </div>
 
-# Anhang E - Änderungen gegenüber der Vorversion
+# Anhang E – Änderungen gegenüber Vorversion
 
 Die Version 1.0.0 ist die erste Version dieses Hilfsmittels. Es gibt
 daher keine Vorversion und keine Änderungen gegenüber einer solchen.
@@ -2363,9 +2394,9 @@ Künftige Änderungen je Version werden in den [Releases auf
 GitHub](https://github.com/blw-ofag-ufag/eCH-0309/releases)
 festgehalten.
 
-# Anhang F - Abbildungsverzeichnis
+# Anhang F – Abbildungsverzeichnis
 
-# Anhang G - Tabellenverzeichnis
+# Anhang G – Tabellenverzeichnis
 
 [^1]: Tierhaltender im Sinne der LBV ist, wer als Bewirtschafterin oder
     Bewirtschafter Tiere hält (LBV Art. 11a). Tierhaltende sind aber

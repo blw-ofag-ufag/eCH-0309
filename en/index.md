@@ -1,6 +1,6 @@
 # Animal movement data
 
-December 8, 2026
+December 11, 2026
 
 - [Note](#sec-note)
 - [<span class="toc-section-number">1</span>
@@ -92,8 +92,9 @@ asterisks and similar spellings are not used.
 
 ## Status
 
-In progress: Use is permitted only within the technical group and the
-Experts’ Committee.
+Draft: The document has been released for public consultation by the
+responsible rapporteurs of the Expert Committee and published
+accordingly.
 
 ## Field of application
 
@@ -1330,8 +1331,14 @@ Table 11: Values of the code list Withers class.
 
 # Safety considerations
 
-Information about the explicitly relevant legal bases or a note that
-during the implementation the rele-vant legal bases must be observed.
+The following legal bases must be observed during the implementation:
+
+- Animal Diseases Act \[TSG\]
+- Animal Diseases Ordinance \[TSV\]
+- Ordinance on Identitas AG and the Animal Movement Database \[IdTVD-V\]
+- Agriculture Act \[LwG\]
+- Agricultural Terminology Ordinance \[LBV\]
+- Data Protection Act \[DSG\]
 
 # Disclaimer
 
@@ -1376,9 +1383,11 @@ name of the respective author of eCH.
 
 eCH-standards are fully documented and free of any restrictions of
 licence and/or patent law. The associated documentation can be requested
-for free. These provisions shall apply to the standards prepared by eCH
-only, however, not to any standards or products of third parties which
-include reference to eCH-standards. The standards include the relevant
+for free.
+
+These provisions shall apply to the standards prepared by eCH only,
+however, not to any standards or products of third parties which include
+reference to eCH-standards. The standards include the relevant
 references to third party rights.
 
 # Annex A - References
@@ -1434,6 +1443,16 @@ retrieved 2026-10-30</span>
 
 </div>
 
+<div id="ref-DSG" class="csl-entry">
+
+<span class="csl-left-margin">\[DSG\]
+</span><span class="csl-right-inline">[Bundesgesetz vom 25. September
+2020 über den Datenschutz (Datenschutzgesetz,
+DSG)](https://www.fedlex.admin.ch/eli/cc/2022/491/de), 2020. — SR
+235.1</span>
+
+</div>
+
 <div id="ref-DZV" class="csl-entry">
 
 <span class="csl-left-margin">\[DZV\]
@@ -1482,6 +1501,17 @@ EU-Gesetzgebung</span>
 </span><span class="csl-right-inline">Identitas AG: *Labelbase*. URL
 <https://www.identitas.ch/produkte/labelbase>. - retrieved
 2026-10-30</span>
+
+</div>
+
+<div id="ref-LBV" class="csl-entry">
+
+<span class="csl-left-margin">\[LBV\]
+</span><span class="csl-right-inline">[Verordnung vom 7. Dezember 1998
+über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen
+(Landwirtschaftliche Begriffsverordnung,
+LBV)](https://www.fedlex.admin.ch/eli/cc/1999/13/de), 1998. — SR
+910.91</span>
 
 </div>
 

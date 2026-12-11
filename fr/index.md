@@ -1,6 +1,6 @@
 # Données sur le trafic des animaux
 
-8 décembre 2026
+11 décembre 2026
 
 - [Remarque](#sec-note)
 - [<span class="toc-section-number">1</span>
@@ -94,8 +94,9 @@ les typographies similaires ne sont pas utilisés.
 
 ## Statut
 
-En cours : L’utilisation n’est autorisée qu’au sein du groupe spécialisé
-et du comité d’experts.
+Projet: Le document a été validé par les référents et référentes
+compétents du Comité des experts en vue de sa consultation publique, et
+a été publié en conséquence.
 
 ## Domaine d’application
 
@@ -1391,9 +1392,16 @@ Tableau 11: Valeurs de la liste de codes Type de mouvement.
 
 # Considérations de sécurité
 
-Informations sur les bases légales expressément déterminantes ou
-remarque indiquant que les bases légales pertinentes doivent être
-respectées lors de la mise en œuvre.
+Les bases légales suivantes doivent être respectées lors de la mise en
+œuvre :
+
+- Loi sur les épizooties \[TSG\]
+- Ordonnance sur les épizooties \[TSV\]
+- Ordonnance relative à Identitas SA et à la banque de données sur le
+  trafic des animaux \[IdTVD-V\]
+- Loi sur l’agriculture \[LwG\]
+- Ordonnance sur la terminologie agricole \[LBV\]
+- Loi sur la protection des données \[DSG\]
 
 # Clause de non-responsabilité
 
@@ -1440,11 +1448,12 @@ mentionnant le nom de l’auteur respectif d’eCH.
 
 Les standards eCH sont entièrement documentés et libres de toute
 restriction de droit de licence et/ou de brevet. La documentation
-correspondante peut être demandée gratuitement. Ces dispositions ne
-s’appliquent toutefois qu’aux standards élaborés par eCH, et non aux
-standards ou produits de tiers qui font référence aux standards eCH. Les
-standards contiennent les références correspondantes aux droits de
-tiers.
+correspondante peut être demandée gratuitement.
+
+Ces dispositions ne s’appliquent toutefois qu’aux standards élaborés par
+eCH, et non aux standards ou produits de tiers qui font référence aux
+standards eCH. Les standards contiennent les références correspondantes
+aux droits de tiers.
 
 # Annexe A - Références
 
@@ -1499,6 +1508,16 @@ consulté 2026-10-30</span>
 
 </div>
 
+<div id="ref-DSG" class="csl-entry">
+
+<span class="csl-left-margin">\[DSG\]
+</span><span class="csl-right-inline">[Bundesgesetz vom 25. September
+2020 über den Datenschutz (Datenschutzgesetz,
+DSG)](https://www.fedlex.admin.ch/eli/cc/2022/491/de), 2020. — SR
+235.1</span>
+
+</div>
+
 <div id="ref-DZV" class="csl-entry">
 
 <span class="csl-left-margin">\[DZV\]
@@ -1547,6 +1566,17 @@ EU-Gesetzgebung</span>
 </span><span class="csl-right-inline">Identitas AG: *Labelbase*. URL
 <https://www.identitas.ch/produkte/labelbase>. - consulté
 2026-10-30</span>
+
+</div>
+
+<div id="ref-LBV" class="csl-entry">
+
+<span class="csl-left-margin">\[LBV\]
+</span><span class="csl-right-inline">[Verordnung vom 7. Dezember 1998
+über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen
+(Landwirtschaftliche Begriffsverordnung,
+LBV)](https://www.fedlex.admin.ch/eli/cc/1999/13/de), 1998. — SR
+910.91</span>
 
 </div>
 
