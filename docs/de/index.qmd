@@ -14,7 +14,7 @@ Im vorliegenden Dokument wird bei der Bezeichnung von Personen eine geschlechtsn
 
 ## Status {#sec-status}
 
-In Arbeit: Der Gebrauch ist nur innerhalb der Fachgruppe, bzw. im Expertenausschuss zugelassen.
+{{< ech status >}}
 
 ## Anwendungsgebiet {#sec-scope-of-application}
 
@@ -64,35 +64,43 @@ Die folgenden Wertebereiche legen die zulässigen Werte der entsprechenden Attri
 
 {{< include codelists.md >}}
 
-# Sicherheitsaspekte {#sec-safety-consideration}
+# Sicherheitsüberlegungen {#sec-safety-consideration}
 
-Informationen zu den ausdrücklich massgeblichen rechtlichen Grundlagen oder ein Hinweis darauf, dass bei der Umsetzung die entsprechenden rechtlichen Grundlagen zu beachten sind.
+Bei der Umsetzung sind die folgenden gesetzlichen Grundlagen zu beachten:
 
-# Haftungsausschluss {#sec-disclaimer}
+- Tierseuchengesetz [@TSG]
+- Tierseuchenverordnung [@TSV]
+- Verordnung über die Identitas AG und die Tierverkehrsdatenbank [@IdTVD-V]
+- Landwirtschaftsgesetz [@LwG]
+- Landwirtschaftliche Begriffsverordnung [@LBV]
+- Datenschutzgesetz [@DSG]
 
-eCH-Standards, die der Verein eCH dem Anwender kostenlos zur Verfügung stellt oder die auf eCH verweisen, haben nur den Status von Empfehlungen. Der Verein eCH haftet in keinem Fall für Entscheidungen oder Massnahmen, die der Anwender auf der Grundlage dieser Dokumente trifft bzw. ergreift. Der Anwender ist dafür verantwortlich, die Dokumente vor ihrer Verwendung selbst zu überprüfen und gegebenenfalls fachlichen Rat einzuholen. eCH-Standards können und sollen die technische, organisatorische oder rechtliche Beratung im Einzelfall nicht ersetzen.
+# Haftungsausschluss/Hinweise auf Rechte Dritter {#sec-disclaimer}
 
-Dokumente, Verfahren, Methoden, Produkte und Standards, auf die in eCH-Standards verwiesen wird, sind möglicherweise durch Marken-, Urheber- oder Patentrechte geschützt. Es liegt in der ausschliesslichen Verantwortung des Anwenders, die erforderlichen Lizenzen von den berechtigten Personen und/oder Organisationen einzuholen.
+eCH-Standards, welche der Verein eCH den Benutzenden zur unentgeltlichen Nutzung zur Verfügung stellen oder welche eCH referenzieren, haben nur den Status von Empfehlungen. Der Verein eCH haftet in keinem Fall für Entscheidungen oder Massnahmen, welche den Benutzenden auf Grund dieser Dokumente trifft und / oder ergreift. Die Benutzenden sind verpflichtet, die Dokumente vor deren Nutzung selbst zu überprüfen und sich gegebenenfalls beraten zu lassen. eCH-Standards können und sollen die technische, organisatorische oder juristische Beratung im konkreten Einzelfall nicht ersetzen.
 
-Obwohl der Verein eCH bei der Erstellung der eCH-Standards mit angemessener Sorgfalt vorgegangen ist, kann er keine Gewährleistung oder Garantie dafür übernehmen, dass die bereitgestellten Informationen und Dokumente aktuell, vollständig, richtig oder fehlerfrei sind. eCH behält sich das Recht vor, die Inhalte der eCH-Standards jederzeit und ohne vorherige Ankündigung zu ändern.
+In eCH-Standards referenzierte Dokumente, Verfahren, Methoden, Produkte und Standards sind unter Umständen markenrechtlich, urheberrechtlich oder patentrechtlich geschützt. Es liegt in der ausschliesslichen Verantwortlichkeit der Benutzenden, sich die allenfalls erforderlichen Rechte bei den jeweils berechtigten Personen und/oder Organisationen zu beschaffen.
 
-Jede Haftung für Schäden, die durch die Nutzung der eCH-Standards durch den Anwender entstehen, wird im gesetzlich zulässigen Rahmen ausgeschlossen.
+Obwohl der Verein eCH all seine Sorgfalt darauf verwendet, die eCH-Standards sorgfältig auszuarbeiten, kann keine Zusicherung oder Garantie auf Aktualität, Vollständigkeit, Richtigkeit bzw. Fehlerfreiheit der zur Verfügung gestellten Informationen und Dokumente gegeben werden. Der Inhalt von eCH-Standards kann jederzeit und ohne Ankündigung geändert werden.
+
+Jede Haftung für Schäden, welche den Benutzenden aus dem Gebrauch der eCH-Standards entstehen ist, soweit gesetzlich zulässig, wegbedungen.
 
 # Urheberrechte {#sec-copyrights}
 
-Personen, die eCH-Standards erarbeiten, bleiben Inhaber ihrer geistigen Eigentumsrechte. Diese Personen verpflichten sich jedoch, ihre geistigen Eigentumsrechte oder andere Rechte an geistigen Eigentumsrechten Dritter, soweit möglich, den jeweiligen Fachgruppen und dem Verein eCH kostenlos und zur uneingeschränkten Nutzung und Weiterentwicklung im Rahmen des Vereinszwecks zur Verfügung zu stellen.
+Wer eCH-Standards erarbeitet, behält das geistige Eigentum an diesen. Allerdings verpflichten sich die Erarbeitenden, ihr betreffendes geistiges Eigentum oder ihre Rechte an geistigem Eigentum anderer, sofern möglich, den jeweiligen Fachgruppen und dem Verein eCH kostenlos zur uneingeschränkten Nutzung und Weiterentwicklung im Rahmen des Vereinszweckes zur Verfügung zu stellen.
 
-Die von den Fachgruppen erarbeiteten Standards dürfen unter Nennung des jeweiligen Autors von eCH kostenlos und in uneingeschränktem Umfang genutzt, verbreitet und weiterentwickelt werden.
+Die von den Fachgruppen erarbeiteten Standards können unter Nennung der jeweiligen urhebenden Person von eCH unentgeltlich und uneingeschränkt genutzt, weiterverbreitet und weiterentwickelt werden.
 
-eCH-Standards sind vollständig dokumentiert und frei von lizenz- und/oder patentrechtlichen Einschränkungen. Die dazugehörige Dokumentation kann kostenlos angefordert werden.
-Diese Bestimmungen gelten jedoch nur für die von eCH erarbeiteten Standards, nicht aber für Standards oder Produkte Dritter, die auf eCH-Standards verweisen. Die Standards enthalten die entsprechenden Hinweise auf Rechte Dritter.
+eCH-Standards sind vollständig dokumentiert und frei von lizenz- und/oder patentrechtlichen Einschränkungen. Die dazugehörige Dokumentation kann unentgeltlich bezogen werden.
 
-# Anhang A - Referenzen {#sec-appendix-a .appendix}
+Diese Bestimmungen gelten ausschliesslich für die von eCH erarbeiteten Standards, nicht jedoch für Standards oder Produkte Dritter, auf welche in den eCH-Standards Bezug genommen wird. Die Standards enthalten die entsprechenden Hinweise auf die Rechte Dritter.
+
+# Anhang A – Referenzen & Bibliographie {#sec-appendix-a .appendix}
 
 ::: {#refs}
 :::
 
-# Anhang B - Mitwirkung und Prüfung {#sec-appendix-b .appendix}
+# Anhang B – Mitarbeit & Überprüfung {#sec-appendix-b .appendix}
 
 | Name                           | Organisation                                            |
 |:-------------------------------|:--------------------------------------------------------|
@@ -111,11 +119,11 @@ Diese Bestimmungen gelten jedoch nur für die von eCH erarbeiteten Standards, ni
 
 : Autoren und Revision {#tbl-authors tbl-colwidths="[50,50]"}
 
-# Anhang C - Abkürzungen und Glossar {#sec-appendix-c .appendix}
+# Anhang C – Abkürzungen und Glossar {#sec-appendix-c .appendix}
 
 {{< include glossary.md >}}
 
-# Anhang D - Abbildung auf die TVD-Schnittstelle {#sec-appendix-d .appendix}
+# Anhang D – Abbildung auf die TVD-Schnittstelle {#sec-appendix-d .appendix}
 
 @tbl-animaltracing-attributes zeigt für jede Klasse und jedes Attribut des Datenmodells das entsprechende Feld der openAPI-Schnittstelle AnimalTracing [@animaltracing-openapi]. Bei einer Klasse ist das Schema der Schnittstelle angegeben, bei einem Attribut das Feld in der Form `Schema.Feld`. Steht bei einem Attribut nur der Name einer Enumeration, etwa `EnumGenus`, stammen seine Werte aus dieser Enumeration. Unterscheiden sich die Felder je nach Nutztierart, sind alle aufgeführt. Ein Strich bedeutet, dass die openAPI-Schnittstelle kein entsprechendes Feld enthält. Das betrifft die Gruppenmeldungen für Schweine und Geflügel sowie die Meldungen zu Equiden. Diese sind nur im Webservice AnimalTracing beschrieben (technische Servicebeschreibung v1.32.1).
 
@@ -127,14 +135,14 @@ Beim Bewegungstyp führt die Schnittstelle die Bewegungstypen je Nutztierart in 
 
 {{< include animaltracing.md >}}
 
-# Anhang E - Änderungen gegenüber der Vorversion {#sec-appendix-e .appendix}
+# Anhang E – Änderungen gegenüber Vorversion {#sec-appendix-e .appendix}
 
 Die Version {{< meta ech.version >}} ist die erste Version dieses Hilfsmittels. Es gibt daher keine Vorversion und keine Änderungen gegenüber einer solchen. Künftige Änderungen je Version werden in den [Releases auf GitHub](https://github.com/blw-ofag-ufag/eCH-0309/releases) festgehalten.
 
-# Anhang F - Abbildungsverzeichnis {#sec-appendix-f .appendix}
+# Anhang F – Abbildungsverzeichnis {#sec-appendix-f .appendix}
 
 {{< ech figures >}}
 
-# Anhang G - Tabellenverzeichnis {#sec-appendix-g .appendix}
+# Anhang G – Tabellenverzeichnis {#sec-appendix-g .appendix}
 
 {{< ech tables >}}
