@@ -4,7 +4,7 @@
 # the eCH title page by docs/assets/ech_metadata.lua, using the vocabulary in
 # docs/assets/ech_vocabulary.yml (which also lists the allowed codes).
 
-date: 2026-10-12          # date of issue (Ausgabedatum)
+date: 2026-12-11          # date of issue (Ausgabedatum)
 date-format: iso
 
 ech:
@@ -12,7 +12,7 @@ ech:
   category: auxiliary     # standard | best-practice | auxiliary | white-paper | addendum
   maturity: experimental  # experimental | defined | established
   version: 1.0.0
-  status: in-progress     # in-progress | draft | proposal | approved | replaced | repealed | suspended
+  status: draft           # in-progress | draft | proposal | approved | replaced | repealed | suspended
   decision-date: null
   replaces:
     version: null

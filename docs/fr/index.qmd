@@ -14,7 +14,7 @@ Dans le présent document, les désignations de personnes sont formulées de man
 
 ## Statut {#sec-status}
 
-En cours : L'utilisation n'est autorisée qu'au sein du groupe spécialisé et du comité d'experts.
+{{< ech status >}}
 
 ## Domaine d'application {#sec-scope-of-application}
 
@@ -66,7 +66,14 @@ Les domaines de valeurs suivants définissent les valeurs admises pour les attri
 
 # Considérations de sécurité {#sec-safety-consideration}
 
-Informations sur les bases légales expressément déterminantes ou remarque indiquant que les bases légales pertinentes doivent être respectées lors de la mise en œuvre.
+Les bases légales suivantes doivent être respectées lors de la mise en œuvre :
+
+- Loi sur les épizooties [@TSG]
+- Ordonnance sur les épizooties [@TSV]
+- Ordonnance relative à Identitas SA et à la banque de données sur le trafic des animaux [@IdTVD-V]
+- Loi sur l'agriculture [@LwG]
+- Ordonnance sur la terminologie agricole [@LBV]
+- Loi sur la protection des données [@DSG]
 
 # Clause de non-responsabilité {#sec-disclaimer}
 
@@ -85,6 +92,7 @@ Les personnes qui élaborent les standards eCH restent propriétaires de leurs d
 Les standards élaborés par les groupes d'experts peuvent être utilisés, diffusés et développés gratuitement et de manière illimitée en mentionnant le nom de l'auteur respectif d'eCH.
 
 Les standards eCH sont entièrement documentés et libres de toute restriction de droit de licence et/ou de brevet. La documentation correspondante peut être demandée gratuitement.
+
 Ces dispositions ne s'appliquent toutefois qu'aux standards élaborés par eCH, et non aux standards ou produits de tiers qui font référence aux standards eCH. Les standards contiennent les références correspondantes aux droits de tiers.
 
 # Annexe A - Références {#sec-appendix-a .appendix}

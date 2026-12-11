@@ -14,7 +14,7 @@ This document uses a gender-neutral formulation when referring to persons. This 
 
 ## Status {#sec-status}
 
-In progress: Use is permitted only within the technical group and the Experts’ Committee.
+{{< ech status >}}
 
 ## Field of application {#sec-scope-of-application}
 
@@ -66,7 +66,14 @@ The following code lists define the permitted values of the corresponding attrib
 
 # Safety considerations {#sec-safety-consideration}
 
-Information about the explicitly relevant legal bases or a note that during the implementation the rele-vant legal bases must be observed.
+The following legal bases must be observed during the implementation:
+
+- Animal Diseases Act [@TSG]
+- Animal Diseases Ordinance [@TSV]
+- Ordinance on Identitas AG and the Animal Movement Database [@IdTVD-V]
+- Agriculture Act [@LwG]
+- Agricultural Terminology Ordinance [@LBV]
+- Data Protection Act [@DSG]
 
 # Disclaimer {#sec-disclaimer}
 
@@ -85,6 +92,7 @@ Persons preparing eCH-standards shall remain the owners of their intellectual pr
 The standards prepared by the technical units can be used, distributed and developed further for free and to an unlimited extent by stating the name of the respective author of eCH.
 
 eCH-standards are fully documented and free of any restrictions of licence and/or patent law. The associated documentation can be requested for free.
+
 These provisions shall apply to the standards prepared by eCH only, however, not to any standards or products of third parties which include reference to eCH-standards. The standards include the relevant references to third party rights.
 
 # Annex A - References {#sec-appendix-a .appendix}
